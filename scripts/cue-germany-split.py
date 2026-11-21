@@ -130,6 +130,7 @@ ep = {"id": "germany-split", "series": "REDRAWN", "seriesId": "redrawn", "episod
       "palette": {"start": "#5C6170", "startStroke": "#8C93A8", "ids": {"US": US, "UK": UK, "FR": FR, "SOV": SOV, "WB": WEST, "EB": EBC}},
       "timeline": {"from": "1940-01-01", "to": "1995-01-01", "step": 10}, "counter": False, "legend": False,
       "keywords": ["buy", "billions", "Soviets", "Berlin", "island,", "Wall.", "prison.", "buys", "opens.", "one", "quietly,"],
+      "coverCamera": {"center": [10.9, 51.75], "span": 9.2, "pitch": 58, "yaw": -4},
       "creative": {"direction": "pressure",
                    "thesis": "Same grammar as Poland 1945 (big human stake, the board moves, the human layer, a loop), new device: a push into Berlin as the mid-reel re-hook, and a themed backdrop behind the board.",
                    "opening": "hold", "composition": "country board, cut into the Berlin island twice",

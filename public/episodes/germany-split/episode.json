@@ -65,6 +65,15 @@
   "one",
   "quietly,"
  ],
+ "coverCamera": {
+  "center": [
+   10.9,
+   51.75
+  ],
+  "span": 9.2,
+  "pitch": 58,
+  "yaw": -4
+ },
  "creative": {
   "direction": "pressure",
   "thesis": "Same grammar as Poland 1945 (big human stake, the board moves, the human layer, a loop), new device: a push into Berlin as the mid-reel re-hook, and a themed backdrop behind the board.",

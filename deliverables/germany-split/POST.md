@@ -1,7 +1,7 @@
 # REDRAWN EP 9 — post kit (germany-split)
 
-Video: out/germany-split.mp4 (67 s, virality review 81/100 before the last fixes, 1080×1920, Remotion DA 2 + 4 themed AI backdrops, Nano Banana) · Covers: to do from frame 0
-(title, the two Germanys, "33,755 PEOPLE").
+Video: out/germany-split.mp4 (67 s, virality review 81/100 before the last fixes, 1080×1920, Remotion DA 2 + 4 themed AI backdrops, Nano Banana) · Covers: `cover_9x16.png` (TikTok/Shorts, 1080×1920, frame at 2.4 s in cover mode: title, both Germanies,
+"33,755 PEOPLE" with the PAID stamp) · `cover_3x4.jpg` (Instagram grid crop, same frame).
 
 ## Before posting
 - [ ] Tick the fact lines in `public/episodes/germany-split/SOURCES.md` (33,755 · almost DM 3.5 bn · DM 40,000 at first ·

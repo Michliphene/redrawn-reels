@@ -70,7 +70,9 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
   const crane = (s: Shot, k: number): Shot => ({ ...s, pitch: s.pitch - (s.pitch - 21) * k, yaw: s.yaw + 17 * k, dist: s.dist * (1 - 0.42 * k) });
   const open = crane(keys[0].shot, 1);
   const k0 = cover ? 0 : 1 - ease.inOut3(ramp(t, 0.1, 1.7));
-  let shot = crane(shotAt(t, keys), k0);
+  // cover mode may frame the map its own way (`coverCamera`: {center, span, pitch, yaw}); the video is unaffected
+  const coverShot = cover && sx.coverCamera ? resolveShot(sx.coverCamera, world) : null;
+  let shot = coverShot ?? crane(shotAt(t, keys), k0);
   const back = ease.inOut3(ramp(t, end - 0.62, 0.5));
   if (back > 0) shot = lerpShot(shot, open, back);
   const impacts = sched.actions.filter((a) => a.type === 'shake' || a.type === 'dissolve');
