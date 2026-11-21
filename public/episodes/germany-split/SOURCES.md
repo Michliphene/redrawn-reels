@@ -83,16 +83,18 @@ Other figures on screen: 1945, 1948, 1949, 1961, 1963, 1989, 1990; chapter lines
   and West Berlin. Our areas: West Berlin 484 km², East Berlin 404 km² (published: ~480 / ~403).
 - Land: Natural Earth 1:50m (PD). Derived file `public/data/germany1945.geojson` is GPL-3.0. Script: `scripts/prep-germany.mjs`.
 
-## Images (backdrop)
-- `art/bg-wall.png`: **AI illustration** (Canva generate-image, 21 Nov 2026), prompt: flat editorial illustration of a
-  Cold War border in Berlin at night — watchtower with searchlight, concrete wall with barbed wire, death strip, distant
-  apartment blocks; no text, logos or flags. Canva media id MAHbkQ9sJd8 (1536×2720 in Canva).
-- The Canva credit quota ran out after this first image: only the 112×198 preview could be fetched
-  (`art/bg-wall-src112.png`). `bg-wall.png` is that preview upscaled to 1080×1920 (Lanczos) and blurred (σ 6) — it sits
-  out of focus behind the board. **Replace with the full-resolution export** when credits are back (open the media in
-  Canva → export PNG → same file name, keep a light blur). The other planned backdrops (1945 ruins, airlift, 1989
-  crowd) were refused by the quota; the reel reframes the one image per chapter instead.
-- Not an archive: never captioned or described as a photograph.
+## Images (backdrops)
+Four **AI illustrations** made with Nano Banana in the owner's Gemini (gemini.google.com, 21 Nov 2026), downloaded at
+full size (1536×2752 JPEG), centre-cropped and scaled to 1080×1920. No visible watermark. No text, logos, flags or
+insignia (all stated in each prompt). Shared style: flat editorial illustration, muted navy palette.
+| File | Chapter (cue) | Prompt (summary) |
+|---|---|---|
+| `art/bg-wall.jpg` | hook (frame 0), from "West Berlin is now an island", loop | Berlin border at night: watchtower with searchlight, wall with barbed wire, death strip, apartment blocks |
+| `art/bg-ruins.jpg` | 1945, four zones | a European city in ruins at dusk, smoke, women clearing bricks |
+| `art/bg-airlift.jpg` | 1948 blockade | propeller cargo planes low over damaged rooftops, children waving from rubble (no markings) |
+| `art/bg-1989.jpg` | 9 Nov 1989 → 1990 | crowd on and around the wall at night, hammers, fireworks |
+- They replace the first Canva attempt (only a 112 px preview, upscaled and blurred), which is no longer used.
+- Not archives: never captioned or described as photographs. The pinned comment says the backdrops are AI illustrations.
 
 ## References
 - Bundesregierung, Häftlingsfreikauf: letztes Kapitel: https://www.bundesregierung.de/breg-de/themen/deutsche-einheit/haeftlingsfreikauf-letztes-kapitel-422280
@@ -109,5 +111,5 @@ Other figures on screen: 1945, 1948, 1949, 1961, 1963, 1989, 1990; chapter lines
 - Berlin Ortsteile (open data): https://tsb-opendata.s3.eu-central-1.amazonaws.com/ortsteile/lor_ortsteile.geojson
 
 ## Pinned comment (EN)
-Sources: German federal government (Häftlingsfreikauf: 33,755 political prisoners, 1963–1989, almost DM 3.5 billion); US Office of the Historian (airlift); berlin.de and Berlin Wall Foundation (2.7 million departures 1949–61, at least 140 Wall deaths). Estimates of the total paid vary (DM 3–8 billion, much of it in goods). Map: historical-basemaps 1945 zones + Berlin open data; the backdrop is an AI illustration, not a photo.
+Sources: German federal government (Häftlingsfreikauf: 33,755 political prisoners, 1963–1989, almost DM 3.5 billion); US Office of the Historian (airlift); berlin.de and Berlin Wall Foundation (2.7 million departures 1949–61, at least 140 Wall deaths). Estimates of the total paid vary (DM 3–8 billion, much of it in goods). Map: historical-basemaps 1945 zones + Berlin open data; the backdrops are AI illustrations, not photos.
 👉 Did anyone in your family cross from East to West?

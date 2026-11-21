@@ -89,14 +89,14 @@
    "actions": [
     {
      "type": "backdrop",
-     "src": "episodes/germany-split/art/bg-wall.png",
-     "atTime": 0,
+     "src": "episodes/germany-split/art/bg-wall.jpg",
      "focus": "50% 35%",
      "zoom": [
       1.02,
       1.1
      ],
-     "dim": 0.3
+     "dim": 0.32,
+     "atTime": 0
     },
     {
      "type": "declare",
@@ -207,6 +207,17 @@
     {
      "type": "chapter",
      "text": "four occupation zones",
+     "atWord": "It"
+    },
+    {
+     "type": "backdrop",
+     "src": "episodes/germany-split/art/bg-ruins.jpg",
+     "focus": "50% 40%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.32,
      "atWord": "It"
     },
     {
@@ -404,17 +415,6 @@
      "hold": 2.2
     },
     {
-     "type": "backdrop",
-     "src": "episodes/germany-split/art/bg-wall.png",
-     "atWord": "city",
-     "focus": "30% 30%",
-     "zoom": [
-      1.25,
-      1.35
-     ],
-     "dim": 0.32
-    },
-    {
      "type": "declare",
      "id": "WB",
      "noLabel": true,
@@ -459,6 +459,17 @@
     {
      "type": "chapter",
      "text": "Berlin Blockade, 1948–49",
+     "atWord": "In"
+    },
+    {
+     "type": "backdrop",
+     "src": "episodes/germany-split/art/bg-airlift.jpg",
+     "focus": "50% 25%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.32,
      "atWord": "In"
     },
     {
@@ -627,6 +638,17 @@
    },
    "actions": [
     {
+     "type": "backdrop",
+     "src": "episodes/germany-split/art/bg-wall.jpg",
+     "focus": "40% 40%",
+     "zoom": [
+      1.08,
+      1.2
+     ],
+     "dim": 0.32,
+     "atWord": "West"
+    },
+    {
      "type": "pulse",
      "ids": [
       "WB"
@@ -750,17 +772,6 @@
      "type": "chapter",
      "text": "the Berlin Wall",
      "atWord": "So"
-    },
-    {
-     "type": "backdrop",
-     "src": "episodes/germany-split/art/bg-wall.png",
-     "atWord": "So",
-     "focus": "20% 25%",
-     "zoom": [
-      1.35,
-      1.5
-     ],
-     "dim": 0.25
     },
     {
      "type": "path",
@@ -1092,13 +1103,6 @@
    },
    "actions": [
     {
-     "type": "pulse",
-     "ids": [
-      "EB"
-     ],
-     "atWord": "prison."
-    },
-    {
      "type": "label",
      "text": "East Berlin",
      "at": [
@@ -1130,17 +1134,6 @@
      "type": "chapter",
      "text": "prisoner buyouts",
      "atWord": "From"
-    },
-    {
-     "type": "backdrop",
-     "src": "episodes/germany-split/art/bg-wall.png",
-     "atWord": "From",
-     "focus": "60% 70%",
-     "zoom": [
-      1.15,
-      1.25
-     ],
-     "dim": 0.3
     },
     {
      "type": "pulse",
@@ -1246,14 +1239,14 @@
     },
     {
      "type": "backdrop",
-     "src": "episodes/germany-split/art/bg-wall.png",
-     "atWord": "On",
-     "focus": "50% 20%",
+     "src": "episodes/germany-split/art/bg-1989.jpg",
+     "focus": "50% 45%",
      "zoom": [
-      1.0,
-      1.08
+      1.02,
+      1.1
      ],
-     "dim": 0.15
+     "dim": 0.25,
+     "atWord": "On"
     },
     {
      "type": "path",
@@ -1539,14 +1532,6 @@
      "color": "#F2C14E",
      "quiet": true,
      "atWord": "opens."
-    },
-    {
-     "type": "pulse",
-     "ids": [
-      "WB",
-      "EB"
-     ],
-     "atWord": "opens."
     }
    ]
   },
@@ -1626,6 +1611,17 @@
    },
    "hideDate": true,
    "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/germany-split/art/bg-wall.jpg",
+     "focus": "50% 35%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.32,
+     "atWord": "But"
+    },
     {
      "type": "declare",
      "id": "US",
