@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { AbsoluteFill, Audio, interpolate, staticFile, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Audio, Img, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import type { GeoProjection } from 'd3-geo';
 import type { EpisodeProps } from '../lib/types';
 import { schedule } from '../lib/schedule';
@@ -94,13 +94,16 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
   const headO = cover ? 0 : Math.min(ramp(t, hookEnd, 0.3), 1 - ramp(t, end - 0.5, 0.3)) * (legendOn ? 1 - ramp(t, legendAt!, 0.3) : 1);
   const chapters = useMemo(() => sched.actions.filter((a) => a.type === 'chapter').map((a) => ({ t: a.t, text: (a as any).text as string })), [sched]);
   const musicVol = (f: number) => interpolate(f / FPS, [0, 0.5, end - 3, end], [0.0, 0.22, 0.22, 0.3], { extrapolateRight: 'clamp' });
+  const backdrops = sched.actions.filter((a) => a.type === 'backdrop') as Extract<typeof sched.actions[number], { type: 'backdrop' }>[];
+  const see = backdrops.length > 0;
   const hidden = useMemo(() => Object.fromEntries(spec!.beats.filter((b: any) => b.hideCaptionWords).map((b: any) => [b.id, b.hideCaptionWords])), [spec]);
 
   return (
     <AbsoluteFill style={{ background: pal.bg }}>
-      <PixelStage look={series.look} camera={cam} bg={pal.bg} fog={[shot.dist * 1.12, shot.dist * 3.1]}>
+      {see && <Backdrops items={backdrops} t={t} end={end} bg={pal.bg} />}
+      <PixelStage look={series.look} camera={cam} bg={pal.bg} see={see} fog={see ? [shot.dist * 0.92, shot.dist * 1.75] : [shot.dist * 1.12, shot.dist * 3.1]}>
         <TableLight shot={shot} />
-        <Map3D world={world} geo={geo!} t={t} actions={sched.actions} pal={pal} shot={shot} lift={lift} />
+        <Map3D world={world} geo={geo!} t={t} actions={sched.actions} pal={pal} shot={shot} lift={lift} see={see} />
         <Units3D groups={groups} t={t} />
       </PixelStage>
       <ReadabilityBands bg={pal.bg} />
@@ -130,6 +133,36 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
       <Sfx actions={sched.actions} />
       <Audio src={staticFile(`episodes/${audioId}/voice.wav`)} />
       <Audio src={staticFile(`episodes/${audioId}/music.wav`)} volume={musicVol} />
+    </AbsoluteFill>
+  );
+};
+
+/**
+ * Themed illustrations behind the board (cue `backdrop`). Each one cross-fades in over 0.8 s and pushes in slowly
+ * (Ken Burns), dimmed towards the series background so the board and type stay the loudest things on screen.
+ * The first backdrop is already there on frame 0; the reel returns to it in the last half second (loop).
+ */
+const Backdrops: React.FC<{ items: { src: string; t: number; focus?: string; zoom?: [number, number]; dim?: number }[]; t: number; end: number; bg: string }> = ({ items, t, end, bg }) => {
+  const sorted = [...items].sort((a, b) => a.t - b.t);
+  const back = ramp(t, end - 0.62, 0.5);
+  return (
+    <AbsoluteFill>
+      {sorted.map((b, i) => {
+        const next = sorted[i + 1];
+        if (next && t > next.t + 0.9 && !(i === 0 && back > 0)) return null;
+        if (i > 0 && t < b.t) return null;
+        let o = i === 0 ? 1 : ease.inOut3(ramp(t, b.t, 0.8));
+        if (i > 0) o *= 1 - back;
+        const span = (next?.t ?? end) - b.t;
+        const [z0, z1] = b.zoom ?? [1.04, 1.14];
+        const z = z0 + (z1 - z0) * Math.min(1, Math.max(0, (t - b.t) / Math.max(1, span)));
+        return (
+          <AbsoluteFill key={i} style={{ opacity: o }}>
+            <Img src={staticFile(b.src)} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: b.focus ?? '50% 30%', transform: `scale(${z})`, transformOrigin: b.focus ?? '50% 30%' }} />
+            <AbsoluteFill style={{ background: bg, opacity: b.dim ?? 0.35 }} />
+          </AbsoluteFill>
+        );
+      })}
     </AbsoluteFill>
   );
 };

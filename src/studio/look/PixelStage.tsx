@@ -23,7 +23,7 @@ uniform sampler2D tScene;
 uniform sampler2D tDepth;
 uniform vec2 uRes, uCenter;
 uniform vec3 uFog;
-uniform float uNear, uFar, uFogNear, uFogFar, uLevels, uDither, uScan, uVignette, uOutline;
+uniform float uNear, uFar, uFogNear, uFogFar, uLevels, uDither, uScan, uVignette, uOutline, uAlpha;
 varying vec2 vUv;
 vec3 toSRGB(vec3 c) { return mix(c * 12.92, 1.055 * pow(max(c, vec3(0.0031308)), vec3(1.0 / 2.4)) - 0.055, step(vec3(0.0031308), c)); }
 float bayer4(vec2 p) {
@@ -49,15 +49,18 @@ void main() {
   c = mix(c, c * 0.3, edge * uOutline);
   // light falls off with distance and towards the corners — in steps, stippled, never as a smooth gradient
   float fog = smoothstep(uFogNear, uFogFar, d);
-  c = mix(c, toSRGB(uFog), stipple(fog, b));
+  float fs = stipple(fog, b);
+  c = mix(c, toSRGB(uFog), fs);
   vec2 v = (vUv - uCenter) * vec2(1.0, 1.2);
   c *= 1.0 - stipple(uVignette * smoothstep(0.28, 0.92, length(v)), b);
   c *= 1.0 - uScan * mod(floor(gl_FragCoord.y), 2.0);
-  gl_FragColor = vec4(clamp(c, 0.0, 1.0), 1.0);
+  // see-through mode (a backdrop behind the stage): the far table dissolves into it in stippled steps
+  float a = uAlpha > 0.5 ? 1.0 - fs : 1.0;
+  gl_FragColor = vec4(clamp(c, 0.0, 1.0) * a, a);
 }`;
 const POST_VERT = /* glsl */ `varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }`;
 
-const Finish: React.FC<{ look: Look; w: number; h: number; fog: [number, number]; bg: string }> = ({ look, w, h, fog, bg }) => {
+const Finish: React.FC<{ look: Look; w: number; h: number; fog: [number, number]; bg: string; see?: boolean }> = ({ look, w, h, fog, bg, see }) => {
   const { gl, scene, camera } = useThree();
   const rt = useMemo(() => {
     const t = new THREE.WebGLRenderTarget(w, h, { depthBuffer: true, magFilter: THREE.NearestFilter, minFilter: THREE.NearestFilter });
@@ -71,7 +74,7 @@ const Finish: React.FC<{ look: Look; w: number; h: number; fog: [number, number]
       uniforms: {
         tScene: { value: null }, tDepth: { value: null }, uRes: { value: new THREE.Vector2(w, h) }, uCenter: { value: new THREE.Vector2(0.5, 1 - STAGE_CENTER_Y / H) },
         uFog: { value: new THREE.Color(bg) }, uNear: { value: 0.05 }, uFar: { value: 600 }, uFogNear: { value: 10 }, uFogFar: { value: 40 },
-        uLevels: { value: 6 }, uDither: { value: 1 }, uScan: { value: 0 }, uVignette: { value: 0 }, uOutline: { value: 0 },
+        uLevels: { value: 6 }, uDither: { value: 1 }, uScan: { value: 0 }, uVignette: { value: 0 }, uOutline: { value: 0 }, uAlpha: { value: 0 },
       },
     });
     const s = new THREE.Scene();
@@ -85,8 +88,9 @@ const Finish: React.FC<{ look: Look; w: number; h: number; fog: [number, number]
     const u = post.mat.uniforms, c = camera as THREE.PerspectiveCamera;
     u.tScene.value = rt.texture; u.tDepth.value = rt.depthTexture; u.uNear.value = c.near; u.uFar.value = c.far;
     u.uFog.value.set(bg); u.uFogNear.value = fog[0]; u.uFogFar.value = fog[1];
-    u.uLevels.value = look.levels; u.uDither.value = look.dither; u.uScan.value = look.scan; u.uVignette.value = look.vignette; u.uOutline.value = look.outline;
-    gl.setRenderTarget(rt); gl.clear(); gl.render(scene, camera);
+    u.uLevels.value = look.levels; u.uDither.value = look.dither; u.uScan.value = look.scan; u.uVignette.value = look.vignette; u.uOutline.value = look.outline; u.uAlpha.value = see ? 1 : 0;
+    gl.setRenderTarget(rt); if (see) gl.setClearColor(bg, 1); gl.clear();
+    if (see) gl.setClearColor(bg, 0); gl.render(scene, camera);
     gl.setRenderTarget(null); gl.render(post.scene, post.cam);
   }, 1);
   return null;
@@ -113,20 +117,22 @@ export type PixelStageProps = {
   fog?: [number, number];
   /** 'basic' = hard pixel shadows (default), 'soft' = PCF soft */
   shadows?: 'basic' | 'soft' | false;
+  /** see-through: empty and fogged pixels are transparent, so a layer behind the stage shows */
+  see?: boolean;
   children: React.ReactNode;
 };
 
-export const PixelStage: React.FC<PixelStageProps> = ({ look, camera, bg, fog, shadows = 'basic', children }) => {
+export const PixelStage: React.FC<PixelStageProps> = ({ look, camera, bg, fog, shadows = 'basic', see, children }) => {
   const w = Math.round(W / look.px), h = Math.round(H / look.px);
   return (
-    <div style={{ position: 'absolute', left: 0, top: 0, width: W, height: H, overflow: 'hidden', imageRendering: 'pixelated', background: bg }}>
+    <div style={{ position: 'absolute', left: 0, top: 0, width: W, height: H, overflow: 'hidden', imageRendering: 'pixelated', background: see ? 'transparent' : bg }}>
       <div style={{ width: w, height: h, transform: `scale(${W / w}, ${H / h})`, transformOrigin: '0 0' }}>
         <ThreeCanvas width={w} height={h} dpr={1} flat shadows={shadows === false ? false : shadows === 'soft' ? 'soft' : 'basic'}
-          gl={{ antialias: false, alpha: false, powerPreference: 'default' }}>
+          gl={{ antialias: false, alpha: !!see, premultipliedAlpha: true, powerPreference: 'default' }}>
           <CameraSync cam={camera} />
-          <color attach="background" args={[bg]} />
+          {!see && <color attach="background" args={[bg]} />}
           {children}
-          <Finish look={look} w={w} h={h} fog={fog ?? [1e6, 2e6]} bg={bg} />
+          <Finish look={look} w={w} h={h} fog={fog ?? [1e6, 2e6]} bg={bg} see={see} />
         </ThreeCanvas>
       </div>
     </div>

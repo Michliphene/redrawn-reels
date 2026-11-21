@@ -22,7 +22,7 @@ export type Action =
   | { type: 'flagSwap'; from: string; to: string; x?: number; hold?: number; caption?: string; atWord?: string }
   | { type: 'shake'; amount?: number; atWord?: string }
   | { type: 'ghost'; id: string; label?: string; color?: string; hold?: number; atWord?: string }
-  | { type: 'path'; coords: LonLat[]; from?: number; color?: string; width?: number; dur?: number; hold?: number; label?: string; labelAt?: LonLat; atWord?: string }
+  | { type: 'path'; coords: LonLat[]; from?: number; height?: number; color?: string; width?: number; dur?: number; hold?: number; label?: string; labelAt?: LonLat; atWord?: string }
   | { type: 'bigNumber'; value: number; from?: number; prefix?: string; suffix?: string; decimals?: number; label?: string; y?: number; dur?: number; hold?: number; coins?: boolean; atWord?: string }
   | { type: 'archive'; src: string; caption: string; credit: string; y?: number; w?: number; hold?: number; focus?: string; atWord?: string }
   | { type: 'callout'; text: string; sub?: string; size?: number; y?: number; hold?: number; stamp?: string; stampWord?: string; stampAt?: number; atWord?: string }
@@ -32,7 +32,9 @@ export type Action =
   | { type: 'recolor'; ids: string[]; atWord?: string }
   | { type: 'reveal'; ids: string[]; atWord?: string }
   | { type: 'conceal'; ids: string[]; atWord?: string }
-  | { type: 'pointer'; at: LonLat; text: string; from?: [number, number]; hold?: number; atWord?: string };
+  | { type: 'pointer'; at: LonLat; text: string; from?: [number, number]; hold?: number; atWord?: string }
+  /** themed illustration behind the board (public/<src>); the next backdrop cross-fades over it. The far table dissolves into it. */
+  | { type: 'backdrop'; src: string; focus?: string; zoom?: [number, number]; dim?: number; atWord?: string };
 export type Beat = { id: string; say: string; camera?: Camera; date?: string | null; actions?: Action[]; hideLocator?: boolean; hideChapter?: boolean; hideDate?: boolean; hideTimeline?: boolean };
 export type EpisodeSpec = {
   id: string; series: string; title: string; data: string;

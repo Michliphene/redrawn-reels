@@ -7,6 +7,13 @@
 # timings and music: nothing is synthesised.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+# Windows (Git Bash): `python3` is often the Microsoft Store stub; fall back to `python` for this script and its children
+if [ "$(python3 -c "print(42)" 2>/dev/null)" != 42 ]; then python3() { python "$@"; }; export -f python3; fi
+# Windows: a key stored in the user environment after the app started is not inherited; read it from the registry
+if [ -z "${ELEVENLABS_API_KEY:-}" ] && command -v powershell >/dev/null 2>&1; then
+  ELEVENLABS_API_KEY="$(powershell -NoProfile -Command "[Environment]::GetEnvironmentVariable('ELEVENLABS_API_KEY','User')" | tr -d '\r')"
+  [ -n "$ELEVENLABS_API_KEY" ] && export ELEVENLABS_API_KEY || unset ELEVENLABS_API_KEY
+fi
 ID="${1:?usage: pipeline/render.sh <episode_id> [--force-voice] [--da N] [--crf N] [--skip-validate]}"; shift
 FORCE_VOICE=0; DA=""; CRF=18; VALIDATE=1
 while [ $# -gt 0 ]; do
@@ -22,7 +29,7 @@ done
 EP="public/episodes/$ID"
 [ -f "$EP/episode.json" ] || { echo "!! $EP/episode.json not found" >&2; exit 1; }
 step() { echo "== $*"; }
-CHROME="${REMOTION_CHROME:-$(ls -d /opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell 2>/dev/null | head -1)}"
+CHROME="${REMOTION_CHROME:-$(ls -d /opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell 2>/dev/null | head -1 || true)}"
 
 # 1. pre-flight: unknown cue words, missing data, unsourced figures… before any voice credit is spent
 if [ "$VALIDATE" = 1 ]; then step "pre-flight"; node scripts/validate.mjs "$ID"; fi
@@ -37,6 +44,7 @@ sid = ep.get("seriesId") if ep.get("seriesId") in series else next((k for k, v i
 print(ep.get("composition") or (series[sid]["composition"] if sid else "Episode"), ep.get("audio") or sys.argv[1])
 PY
 )
+AUDIO="${AUDIO%$'\r'}"; COMP="${COMP%$'\r'}"  # Windows python prints CRLF
 AEP="public/episodes/$AUDIO"
 
 # 3. voice
