@@ -97,18 +97,26 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
   const chapters = useMemo(() => sched.actions.filter((a) => a.type === 'chapter').map((a) => ({ t: a.t, text: (a as any).text as string })), [sched]);
   const musicVol = (f: number) => interpolate(f / FPS, [0, 0.5, end - 3, end], [0.0, 0.22, 0.22, 0.3], { extrapolateRight: 'clamp' });
   const backdrops = sched.actions.filter((a) => a.type === 'backdrop') as Extract<typeof sched.actions[number], { type: 'backdrop' }>[];
-  const see = backdrops.length > 0;
+  // Backdrop layout. "see" (EP 9): the board is see-through, land floats over the image.
+  // "band" (`backdropMode: "band"`): the board stays a whole opaque map (sea, neighbours, graticule) and the image only
+  // shows in the top band, fading into the table — the map never sits on top of faces or objects in the picture.
+  const bandMode = backdrops.length > 0 && sx.backdropMode === 'band';
+  const see = backdrops.length > 0 && !bandMode;
+  const band: [number, number] = sx.backdropBand ?? [0.14, 0.42];
+  const bandMask = `linear-gradient(180deg, transparent 0%, transparent ${band[0] * 100}%, black ${band[1] * 100}%, black 100%)`;
   const hidden = useMemo(() => Object.fromEntries(spec!.beats.filter((b: any) => b.hideCaptionWords).map((b: any) => [b.id, b.hideCaptionWords])), [spec]);
 
   return (
     <AbsoluteFill style={{ background: pal.bg }}>
-      {see && <Backdrops items={backdrops} t={t} end={end} bg={pal.bg} />}
-      <PixelStage look={series.look} camera={cam} bg={pal.bg} see={see} fog={see ? [shot.dist * 0.92, shot.dist * 1.75] : [shot.dist * 1.12, shot.dist * 3.1]}>
-        <TableLight shot={shot} />
-        <Map3D world={world} geo={geo!} t={t} actions={sched.actions} pal={pal} shot={shot} lift={lift} see={see} />
-        <Units3D groups={groups} t={t} />
-      </PixelStage>
-      <ReadabilityBands bg={pal.bg} />
+      {backdrops.length > 0 && <Backdrops items={backdrops} t={t} end={end} bg={pal.bg} height={bandMode ? band[1] + 0.06 : 1} />}
+      <AbsoluteFill style={bandMode ? { WebkitMaskImage: bandMask, maskImage: bandMask } : undefined}>
+        <PixelStage look={series.look} camera={cam} bg={pal.bg} see={see} fog={see ? [shot.dist * 0.92, shot.dist * 1.75] : [shot.dist * 1.12, shot.dist * 3.1]}>
+          <TableLight shot={shot} />
+          <Map3D world={world} geo={geo!} t={t} actions={sched.actions} pal={pal} shot={shot} lift={lift} see={see} />
+          <Units3D groups={groups} t={t} />
+        </PixelStage>
+      </AbsoluteFill>
+      <ReadabilityBands bg={pal.bg} top={bandMode ? 0.5 : undefined} />
 
       <GeoTexts t={t} actions={sched.actions} projection={projection} />
       <Labels geo={geo!} projection={projection} t={t} actions={sched.actions} end={end} legend={spec!.legend ?? true} legendTop={ZONES.title.top + 44} legendInset={SAFE.left} declutter legendOut={end - 0.6} />
@@ -144,11 +152,11 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
  * (Ken Burns), dimmed towards the series background so the board and type stay the loudest things on screen.
  * The first backdrop is already there on frame 0; the reel returns to it in the last half second (loop).
  */
-const Backdrops: React.FC<{ items: { src: string; t: number; focus?: string; zoom?: [number, number]; dim?: number }[]; t: number; end: number; bg: string }> = ({ items, t, end, bg }) => {
+const Backdrops: React.FC<{ items: { src: string; t: number; focus?: string; zoom?: [number, number]; dim?: number }[]; t: number; end: number; bg: string; height?: number }> = ({ items, t, end, bg, height = 1 }) => {
   const sorted = [...items].sort((a, b) => a.t - b.t);
   const back = ramp(t, end - 0.62, 0.5);
   return (
-    <AbsoluteFill>
+    <AbsoluteFill style={{ height: `${height * 100}%`, overflow: 'hidden' }}>
       {sorted.map((b, i) => {
         const next = sorted[i + 1];
         if (next && t > next.t + 0.9 && !(i === 0 && back > 0)) return null;

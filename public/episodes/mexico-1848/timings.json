@@ -1,1042 +1,905 @@
 {
- "duration": 62.761,
+ "duration": 66.134,
  "engine": "elevenlabs",
  "beats": [
   {
    "id": "hook",
    "start": 0.25,
-   "end": 1.608,
+   "end": 5.676,
    "words": [
     {
-     "w": "California",
+     "w": "1848.",
      "start": 0.25,
-     "end": 0.807
+     "end": 1.307
     },
     {
-     "w": "strikes",
-     "start": 0.854,
-     "end": 1.156
+     "w": "Mexico",
+     "start": 1.587,
+     "end": 2.017
     },
     {
-     "w": "gold.",
-     "start": 1.202,
-     "end": 1.608
+     "w": "loses",
+     "start": 2.121,
+     "end": 2.435
+    },
+    {
+     "w": "about",
+     "start": 2.481,
+     "end": 2.713
+    },
+    {
+     "w": "half",
+     "start": 2.76,
+     "end": 2.946
+    },
+    {
+     "w": "its",
+     "start": 2.992,
+     "end": 3.108
+    },
+    {
+     "w": "land.",
+     "start": 3.166,
+     "end": 3.584
+    },
+    {
+     "w": "The",
+     "start": 3.864,
+     "end": 3.98
+    },
+    {
+     "w": "US",
+     "start": 4.05,
+     "end": 4.271
+    },
+    {
+     "w": "pays",
+     "start": 4.329,
+     "end": 4.526
+    },
+    {
+     "w": "$15",
+     "start": 4.573,
+     "end": 4.886
+    },
+    {
+     "w": "million.",
+     "start": 4.932,
+     "end": 5.676
     }
    ]
   },
   {
-   "id": "mill",
-   "start": 1.888,
-   "end": 9.95,
+   "id": "before",
+   "start": 5.956,
+   "end": 7.767,
    "words": [
     {
-     "w": "Nine",
-     "start": 1.888,
-     "end": 2.12
+     "w": "This",
+     "start": 5.956,
+     "end": 6.119
     },
     {
-     "w": "days",
-     "start": 2.155,
-     "end": 2.318
-    },
-    {
-     "w": "later,",
-     "start": 2.364,
-     "end": 2.608
+     "w": "is",
+     "start": 6.165,
+     "end": 6.246
     },
     {
      "w": "Mexico",
-     "start": 2.654,
-     "end": 2.968
-    },
-    {
-     "w": "signs",
-     "start": 3.014,
-     "end": 3.246
-    },
-    {
-     "w": "it",
-     "start": 3.293,
-     "end": 3.339
-    },
-    {
-     "w": "away.",
-     "start": 3.374,
-     "end": 3.757
-    },
-    {
-     "w": "At",
-     "start": 4.037,
-     "end": 4.165
-    },
-    {
-     "w": "a",
-     "start": 4.211,
-     "end": 4.234
-    },
-    {
-     "w": "sawmill",
-     "start": 4.316,
-     "end": 4.71
+     "start": 6.328,
+     "end": 6.676
     },
     {
      "w": "in",
-     "start": 4.757,
-     "end": 4.815
+     "start": 6.734,
+     "end": 6.792
     },
     {
-     "w": "Coloma,",
-     "start": 4.873,
-     "end": 5.442
+     "w": "1835.",
+     "start": 6.827,
+     "end": 7.767
+    }
+   ]
+  },
+  {
+   "id": "texas",
+   "start": 8.047,
+   "end": 12.82,
+   "words": [
+    {
+     "w": "Texas",
+     "start": 8.047,
+     "end": 8.453
     },
     {
-     "w": "James",
-     "start": 5.628,
-     "end": 5.964
+     "w": "breaks",
+     "start": 8.5,
+     "end": 8.744
     },
     {
-     "w": "Marshall",
-     "start": 6.022,
-     "end": 6.371
-    },
-    {
-     "w": "spots",
-     "start": 6.417,
-     "end": 6.684
-    },
-    {
-     "w": "something",
-     "start": 6.719,
-     "end": 7.044
-    },
-    {
-     "w": "shining",
-     "start": 7.125,
-     "end": 7.508
+     "w": "away",
+     "start": 8.778,
+     "end": 8.964
     },
     {
      "w": "in",
-     "start": 7.543,
-     "end": 7.59
+     "start": 9.011,
+     "end": 9.069
     },
     {
-     "w": "the",
-     "start": 7.624,
-     "end": 7.694
+     "w": "1836.",
+     "start": 9.104,
+     "end": 10.09
     },
     {
-     "w": "water.",
-     "start": 7.741,
-     "end": 8.159
+     "w": "The",
+     "start": 10.37,
+     "end": 10.486
     },
     {
-     "w": "He",
-     "start": 8.439,
-     "end": 8.543
+     "w": "US",
+     "start": 10.556,
+     "end": 10.893
     },
     {
-     "w": "picks",
-     "start": 8.59,
-     "end": 8.799
+     "w": "annexes",
+     "start": 10.974,
+     "end": 11.415
     },
     {
      "w": "it",
-     "start": 8.845,
-     "end": 8.903
+     "start": 11.473,
+     "end": 11.566
     },
     {
-     "w": "up.",
-     "start": 8.95,
-     "end": 9.205
+     "w": "in",
+     "start": 11.624,
+     "end": 11.717
     },
     {
-     "w": "Gold.",
-     "start": 9.485,
-     "end": 9.95
+     "w": "1845.",
+     "start": 11.763,
+     "end": 12.82
     }
    ]
   },
   {
    "id": "war",
-   "start": 10.23,
-   "end": 16.467,
+   "start": 13.1,
+   "end": 18.441,
    "words": [
     {
-     "w": "Far",
-     "start": 10.23,
-     "end": 10.416
+     "w": "War",
+     "start": 13.1,
+     "end": 13.309
     },
     {
-     "w": "to",
-     "start": 10.474,
-     "end": 10.544
-    },
-    {
-     "w": "the",
-     "start": 10.602,
-     "end": 10.672
-    },
-    {
-     "w": "south,",
-     "start": 10.718,
-     "end": 11.055
-    },
-    {
-     "w": "American",
-     "start": 11.078,
-     "end": 11.461
-    },
-    {
-     "w": "troops",
-     "start": 11.508,
-     "end": 11.786
-    },
-    {
-     "w": "occupy",
-     "start": 11.891,
-     "end": 12.332
-    },
-    {
-     "w": "Mexico",
-     "start": 12.402,
-     "end": 12.761
-    },
-    {
-     "w": "City.",
-     "start": 12.819,
-     "end": 13.261
-    },
-    {
-     "w": "The",
-     "start": 13.541,
-     "end": 13.657
-    },
-    {
-     "w": "two",
-     "start": 13.704,
-     "end": 13.843
-    },
-    {
-     "w": "countries",
-     "start": 13.913,
-     "end": 14.296
-    },
-    {
-     "w": "have",
-     "start": 14.342,
-     "end": 14.482
-    },
-    {
-     "w": "been",
-     "start": 14.516,
-     "end": 14.656
-    },
-    {
-     "w": "at",
-     "start": 14.691,
-     "end": 14.749
-    },
-    {
-     "w": "war",
-     "start": 14.795,
-     "end": 15.05
-    },
-    {
-     "w": "since",
-     "start": 15.12,
-     "end": 15.329
-    },
-    {
-     "w": "1846.",
-     "start": 15.364,
-     "end": 16.467
-    }
-   ]
-  },
-  {
-   "id": "table",
-   "start": 16.747,
-   "end": 23.62,
-   "words": [
-    {
-     "w": "Peace",
-     "start": 16.747,
-     "end": 17.014
-    },
-    {
-     "w": "negotiators",
-     "start": 17.061,
-     "end": 17.757
-    },
-    {
-     "w": "meet",
-     "start": 17.838,
-     "end": 18.024
-    },
-    {
-     "w": "outside",
-     "start": 18.071,
-     "end": 18.431
-    },
-    {
-     "w": "the",
-     "start": 18.454,
-     "end": 18.523
-    },
-    {
-     "w": "capital.",
-     "start": 18.558,
-     "end": 19.104
-    },
-    {
-     "w": "They",
-     "start": 19.325,
-     "end": 19.487
-    },
-    {
-     "w": "are",
-     "start": 19.522,
-     "end": 19.65
-    },
-    {
-     "w": "already",
-     "start": 19.696,
-     "end": 20.033
-    },
-    {
-     "w": "working",
-     "start": 20.079,
-     "end": 20.358
+     "w": "breaks",
+     "start": 13.367,
+     "end": 13.633
     },
     {
      "w": "out",
-     "start": 20.404,
-     "end": 20.509
-    },
-    {
-     "w": "the",
-     "start": 20.544,
-     "end": 20.613
-    },
-    {
-     "w": "terms",
-     "start": 20.66,
-     "end": 20.903
-    },
-    {
-     "w": "of",
-     "start": 20.95,
-     "end": 21.008
-    },
-    {
-     "w": "a",
-     "start": 21.054,
-     "end": 21.089
-    },
-    {
-     "w": "treaty",
-     "start": 21.136,
-     "end": 21.414
-    },
-    {
-     "w": "when",
-     "start": 21.461,
-     "end": 21.612
-    },
-    {
-     "w": "Marshall",
-     "start": 21.658,
-     "end": 21.983
-    },
-    {
-     "w": "makes",
-     "start": 22.041,
-     "end": 22.239
-    },
-    {
-     "w": "his",
-     "start": 22.273,
-     "end": 22.366
-    },
-    {
-     "w": "discovery",
-     "start": 22.413,
-     "end": 22.854
+     "start": 13.68,
+     "end": 13.819
     },
     {
      "w": "in",
-     "start": 22.889,
-     "end": 22.935
+     "start": 13.866,
+     "end": 13.924
     },
     {
-     "w": "California.",
-     "start": 22.982,
-     "end": 23.62
-    }
-   ]
-  },
-  {
-   "id": "signature",
-   "start": 23.9,
-   "end": 29.706,
-   "words": [
-    {
-     "w": "On",
-     "start": 23.9,
-     "end": 24.051
+     "w": "1846.",
+     "start": 13.97,
+     "end": 15.003
     },
     {
-     "w": "February",
-     "start": 24.109,
-     "end": 24.527
+     "w": "In",
+     "start": 15.283,
+     "end": 15.399
     },
     {
-     "w": "second,",
-     "start": 24.597,
-     "end": 25.015
+     "w": "1847,",
+     "start": 15.446,
+     "end": 16.537
     },
     {
-     "w": "1848,",
-     "start": 25.119,
-     "end": 26.048
+     "w": "American",
+     "start": 16.688,
+     "end": 17.071
     },
     {
-     "w": "they",
-     "start": 26.094,
-     "end": 26.257
+     "w": "troops",
+     "start": 17.117,
+     "end": 17.361
     },
     {
-     "w": "sign.",
-     "start": 26.303,
-     "end": 26.733
-    },
-    {
-     "w": "Look",
-     "start": 27.013,
-     "end": 27.198
-    },
-    {
-     "w": "at",
-     "start": 27.245,
-     "end": 27.303
-    },
-    {
-     "w": "the",
-     "start": 27.349,
-     "end": 27.419
-    },
-    {
-     "w": "land",
-     "start": 27.489,
-     "end": 27.756
+     "w": "take",
+     "start": 17.396,
+     "end": 17.582
     },
     {
      "w": "Mexico",
-     "start": 27.825,
-     "end": 28.116
+     "start": 17.64,
+     "end": 17.988
     },
     {
-     "w": "agrees",
-     "start": 28.162,
-     "end": 28.429
-    },
-    {
-     "w": "to",
-     "start": 28.464,
-     "end": 28.522
-    },
-    {
-     "w": "cede",
-     "start": 28.568,
-     "end": 28.743
-    },
-    {
-     "w": "to",
-     "start": 28.766,
-     "end": 28.812
-    },
-    {
-     "w": "the",
-     "start": 28.859,
-     "end": 28.928
-    },
-    {
-     "w": "United",
-     "start": 28.975,
-     "end": 29.219
-    },
-    {
-     "w": "States.",
-     "start": 29.253,
-     "end": 29.706
+     "w": "City.",
+     "start": 18.046,
+     "end": 18.441
     }
    ]
   },
   {
-   "id": "area",
-   "start": 29.95,
-   "end": 37.138,
+   "id": "sign",
+   "start": 18.721,
+   "end": 25.469,
    "words": [
     {
-     "w": "About",
-     "start": 29.95,
-     "end": 30.205
+     "w": "February",
+     "start": 18.721,
+     "end": 19.266
+    },
+    {
+     "w": "1848.",
+     "start": 19.336,
+     "end": 20.288
+    },
+    {
+     "w": "Mexico",
+     "start": 20.568,
+     "end": 20.94
+    },
+    {
+     "w": "signs",
+     "start": 20.998,
+     "end": 21.23
+    },
+    {
+     "w": "the",
+     "start": 21.265,
+     "end": 21.334
+    },
+    {
+     "w": "Treaty",
+     "start": 21.381,
+     "end": 21.613
+    },
+    {
+     "w": "of",
+     "start": 21.659,
+     "end": 21.706
+    },
+    {
+     "w": "Guadalupe",
+     "start": 21.752,
+     "end": 22.681
+    },
+    {
+     "w": "Hidalgo.",
+     "start": 22.751,
+     "end": 23.529
+    },
+    {
+     "w": "American",
+     "start": 23.809,
+     "end": 24.192
+    },
+    {
+     "w": "troops",
+     "start": 24.227,
+     "end": 24.517
+    },
+    {
+     "w": "are",
+     "start": 24.563,
+     "end": 24.691
+    },
+    {
+     "w": "in",
+     "start": 24.726,
+     "end": 24.772
+    },
+    {
+     "w": "its",
+     "start": 24.819,
+     "end": 24.912
+    },
+    {
+     "w": "capital.",
+     "start": 24.958,
+     "end": 25.469
+    }
+   ]
+  },
+  {
+   "id": "cession",
+   "start": 25.749,
+   "end": 32.216,
+   "words": [
+    {
+     "w": "It",
+     "start": 25.749,
+     "end": 25.854
+    },
+    {
+     "w": "gives",
+     "start": 25.9,
+     "end": 26.086
+    },
+    {
+     "w": "up",
+     "start": 26.132,
+     "end": 26.225
+    },
+    {
+     "w": "California,",
+     "start": 26.272,
+     "end": 26.968
+    },
+    {
+     "w": "Nevada,",
+     "start": 27.119,
+     "end": 27.7
+    },
+    {
+     "w": "Utah,",
+     "start": 27.886,
+     "end": 28.455
+    },
+    {
+     "w": "most",
+     "start": 28.64,
+     "end": 28.849
+    },
+    {
+     "w": "of",
+     "start": 28.896,
+     "end": 28.954
+    },
+    {
+     "w": "Arizona",
+     "start": 29.023,
+     "end": 29.476
+    },
+    {
+     "w": "and",
+     "start": 29.523,
+     "end": 29.592
+    },
+    {
+     "w": "New",
+     "start": 29.639,
+     "end": 29.732
+    },
+    {
+     "w": "Mexico,",
+     "start": 29.778,
+     "end": 30.324
+    },
+    {
+     "w": "and",
+     "start": 30.475,
+     "end": 30.614
+    },
+    {
+     "w": "parts",
+     "start": 30.66,
+     "end": 30.881
+    },
+    {
+     "w": "of",
+     "start": 30.916,
+     "end": 30.962
+    },
+    {
+     "w": "Colorado",
+     "start": 31.032,
+     "end": 31.496
+    },
+    {
+     "w": "and",
+     "start": 31.543,
+     "end": 31.612
+    },
+    {
+     "w": "Wyoming.",
+     "start": 31.659,
+     "end": 32.216
+    }
+   ]
+  },
+  {
+   "id": "numbers",
+   "start": 32.496,
+   "end": 37.675,
+   "words": [
+    {
+     "w": "More",
+     "start": 32.496,
+     "end": 32.647
+    },
+    {
+     "w": "than",
+     "start": 32.682,
+     "end": 32.821
     },
     {
      "w": "525,000",
-     "start": 30.275,
-     "end": 31.645
+     "start": 32.926,
+     "end": 34.609
     },
     {
      "w": "square",
-     "start": 31.691,
-     "end": 31.935
+     "start": 34.656,
+     "end": 34.911
     },
     {
      "w": "miles.",
-     "start": 31.97,
-     "end": 32.388
+     "start": 34.957,
+     "end": 35.387
     },
     {
-     "w": "Trace",
-     "start": 32.668,
-     "end": 32.912
+     "w": "And",
+     "start": 35.667,
+     "end": 35.794
     },
     {
-     "w": "it",
-     "start": 32.947,
-     "end": 33.005
+     "w": "Mexico",
+     "start": 35.864,
+     "end": 36.189
     },
     {
-     "w": "from",
-     "start": 33.04,
-     "end": 33.156
+     "w": "accepts",
+     "start": 36.236,
+     "end": 36.572
     },
     {
-     "w": "the",
-     "start": 33.202,
-     "end": 33.272
+     "w": "that",
+     "start": 36.595,
+     "end": 36.723
     },
     {
-     "w": "Pacific",
-     "start": 33.307,
-     "end": 33.678
-    },
-    {
-     "w": "coast",
-     "start": 33.725,
-     "end": 33.957
-    },
-    {
-     "w": "past",
-     "start": 34.003,
-     "end": 34.201
-    },
-    {
-     "w": "Los",
-     "start": 34.247,
-     "end": 34.433
-    },
-    {
-     "w": "Angeles,",
-     "start": 34.503,
-     "end": 34.967
-    },
-    {
-     "w": "across",
-     "start": 35.153,
-     "end": 35.501
-    },
-    {
-     "w": "the",
-     "start": 35.548,
-     "end": 35.617
-    },
-    {
-     "w": "desert",
-     "start": 35.675,
-     "end": 35.977
-    },
-    {
-     "w": "to",
-     "start": 36.024,
-     "end": 36.093
-    },
-    {
-     "w": "what",
-     "start": 36.14,
-     "end": 36.256
+     "w": "Texas",
+     "start": 36.77,
+     "end": 37.095
     },
     {
      "w": "is",
-     "start": 36.291,
-     "end": 36.36
+     "start": 37.141,
+     "end": 37.211
     },
     {
-     "w": "now",
-     "start": 36.407,
-     "end": 36.534
-    },
-    {
-     "w": "Utah.",
-     "start": 36.639,
-     "end": 37.138
+     "w": "gone.",
+     "start": 37.257,
+     "end": 37.675
     }
    ]
   },
   {
    "id": "price",
-   "start": 37.418,
-   "end": 43.142,
+   "start": 37.955,
+   "end": 41.021,
    "words": [
     {
-     "w": "The",
-     "start": 37.418,
-     "end": 37.511
-    },
-    {
-     "w": "United",
-     "start": 37.569,
-     "end": 37.825
-    },
-    {
-     "w": "States",
-     "start": 37.859,
-     "end": 38.092
-    },
-    {
-     "w": "agrees",
-     "start": 38.126,
-     "end": 38.405
-    },
-    {
-     "w": "to",
-     "start": 38.44,
-     "end": 38.486
-    },
-    {
-     "w": "pay",
-     "start": 38.533,
-     "end": 38.66
-    },
-    {
-     "w": "Mexico",
-     "start": 38.73,
-     "end": 39.067
+     "w": "For",
+     "start": 37.955,
+     "end": 38.106
     },
     {
      "w": "$15",
-     "start": 39.125,
-     "end": 39.438
+     "start": 38.152,
+     "end": 38.501
     },
     {
-     "w": "million",
-     "start": 39.473,
-     "end": 40.135
+     "w": "million.",
+     "start": 38.559,
+     "end": 39.371
     },
     {
-     "w": "and",
-     "start": 40.379,
-     "end": 40.564
+     "w": "Under",
+     "start": 39.651,
+     "end": 39.86
     },
     {
-     "w": "take",
-     "start": 40.611,
-     "end": 40.797
+     "w": "five",
+     "start": 39.941,
+     "end": 40.22
     },
     {
-     "w": "on",
-     "start": 40.843,
-     "end": 40.948
+     "w": "cents",
+     "start": 40.255,
+     "end": 40.487
     },
     {
-     "w": "certain",
-     "start": 41.029,
-     "end": 41.308
+     "w": "an",
+     "start": 40.534,
+     "end": 40.603
     },
     {
-     "w": "claims",
-     "start": 41.354,
-     "end": 41.621
-    },
-    {
-     "w": "its",
-     "start": 41.667,
-     "end": 41.749
-    },
-    {
-     "w": "citizens",
-     "start": 41.784,
-     "end": 42.143
-    },
-    {
-     "w": "have",
-     "start": 42.19,
-     "end": 42.341
-    },
-    {
-     "w": "against",
-     "start": 42.376,
-     "end": 42.608
-    },
-    {
-     "w": "Mexico.",
-     "start": 42.654,
-     "end": 43.142
+     "w": "acre.",
+     "start": 40.65,
+     "end": 41.021
     }
    ]
   },
   {
-   "id": "baja",
-   "start": 43.422,
-   "end": 48.939,
+   "id": "people",
+   "start": 41.301,
+   "end": 44.285,
    "words": [
     {
-     "w": "Follow",
-     "start": 43.422,
-     "end": 43.7
-    },
-    {
-     "w": "the",
-     "start": 43.747,
-     "end": 43.817
-    },
-    {
-     "w": "coast",
-     "start": 43.863,
-     "end": 44.072
-    },
-    {
-     "w": "south",
-     "start": 44.118,
-     "end": 44.339
-    },
-    {
-     "w": "from",
-     "start": 44.374,
-     "end": 44.502
-    },
-    {
-     "w": "San",
-     "start": 44.56,
-     "end": 44.711
-    },
-    {
-     "w": "Diego.",
-     "start": 44.757,
-     "end": 45.21
-    },
-    {
-     "w": "That",
-     "start": 45.49,
-     "end": 45.664
-    },
-    {
-     "w": "long",
-     "start": 45.722,
-     "end": 45.919
-    },
-    {
-     "w": "peninsula,",
-     "start": 45.966,
-     "end": 46.546
-    },
-    {
-     "w": "Baja",
-     "start": 46.662,
-     "end": 46.976
-    },
-    {
-     "w": "California?",
-     "start": 47.045,
-     "end": 47.73
-    },
-    {
-     "w": "Mexico",
-     "start": 48.01,
-     "end": 48.393
-    },
-    {
-     "w": "keeps",
-     "start": 48.451,
-     "end": 48.684
-    },
-    {
-     "w": "it.",
-     "start": 48.73,
-     "end": 48.939
-    }
-   ]
-  },
-  {
-   "id": "home",
-   "start": 49.219,
-   "end": 54.909,
-   "words": [
-    {
-     "w": "Now",
-     "start": 49.219,
-     "end": 49.335
-    },
-    {
-     "w": "go",
-     "start": 49.382,
-     "end": 49.463
-    },
-    {
-     "w": "back",
-     "start": 49.51,
-     "end": 49.649
-    },
-    {
-     "w": "to",
-     "start": 49.684,
-     "end": 49.742
-    },
-    {
-     "w": "Los",
-     "start": 49.789,
-     "end": 49.974
-    },
-    {
-     "w": "Angeles.",
-     "start": 50.032,
-     "end": 50.508
-    },
-    {
-     "w": "A",
-     "start": 50.788,
-     "end": 50.846
-    },
-    {
-     "w": "family",
-     "start": 50.927,
-     "end": 51.206
-    },
-    {
-     "w": "can",
-     "start": 51.252,
-     "end": 51.356
-    },
-    {
-     "w": "stay",
-     "start": 51.391,
-     "end": 51.531
-    },
-    {
-     "w": "in",
-     "start": 51.565,
-     "end": 51.612
-    },
-    {
-     "w": "the",
-     "start": 51.647,
-     "end": 51.716
-    },
-    {
-     "w": "same",
-     "start": 51.763,
-     "end": 51.983
-    },
-    {
-     "w": "house",
-     "start": 52.03,
-     "end": 52.274
-    },
-    {
-     "w": "on",
-     "start": 52.308,
-     "end": 52.39
-    },
-    {
-     "w": "the",
-     "start": 52.425,
-     "end": 52.494
-    },
-    {
-     "w": "same",
-     "start": 52.529,
-     "end": 52.738
-    },
-    {
-     "w": "street",
-     "start": 52.773,
-     "end": 53.052
-    },
-    {
-     "w": "and",
-     "start": 53.098,
-     "end": 53.191
-    },
-    {
-     "w": "find",
-     "start": 53.237,
-     "end": 53.4
-    },
-    {
-     "w": "itself",
-     "start": 53.446,
-     "end": 53.702
-    },
-    {
-     "w": "living",
-     "start": 53.771,
-     "end": 53.98
-    },
-    {
-     "w": "in",
-     "start": 54.015,
-     "end": 54.062
+     "w": "Around",
+     "start": 41.301,
+     "end": 41.58
     },
     {
      "w": "a",
-     "start": 54.108,
-     "end": 54.131
+     "start": 41.614,
+     "end": 41.638
     },
     {
-     "w": "different",
-     "start": 54.178,
-     "end": 54.422
+     "w": "hundred",
+     "start": 41.696,
+     "end": 41.928
     },
     {
-     "w": "country.",
-     "start": 54.456,
-     "end": 54.909
+     "w": "thousand",
+     "start": 41.963,
+     "end": 42.253
+    },
+    {
+     "w": "Mexicans",
+     "start": 42.311,
+     "end": 42.682
+    },
+    {
+     "w": "suddenly",
+     "start": 42.729,
+     "end": 43.066
+    },
+    {
+     "w": "live",
+     "start": 43.112,
+     "end": 43.275
+    },
+    {
+     "w": "in",
+     "start": 43.309,
+     "end": 43.356
+    },
+    {
+     "w": "the",
+     "start": 43.379,
+     "end": 43.449
+    },
+    {
+     "w": "United",
+     "start": 43.507,
+     "end": 43.774
+    },
+    {
+     "w": "States.",
+     "start": 43.809,
+     "end": 44.285
+    }
+   ]
+  },
+  {
+   "id": "cities",
+   "start": 44.565,
+   "end": 48.944,
+   "words": [
+    {
+     "w": "Los",
+     "start": 44.565,
+     "end": 44.774
+    },
+    {
+     "w": "Angeles,",
+     "start": 44.832,
+     "end": 45.227
+    },
+    {
+     "w": "San",
+     "start": 45.285,
+     "end": 45.448
+    },
+    {
+     "w": "Francisco,",
+     "start": 45.494,
+     "end": 46.11
+    },
+    {
+     "w": "Santa",
+     "start": 46.353,
+     "end": 46.609
+    },
+    {
+     "w": "Fe:",
+     "start": 46.655,
+     "end": 47.062
+    },
+    {
+     "w": "Mexican",
+     "start": 47.342,
+     "end": 47.702
+    },
+    {
+     "w": "towns,",
+     "start": 47.748,
+     "end": 48.178
+    },
+    {
+     "w": "now",
+     "start": 48.236,
+     "end": 48.375
+    },
+    {
+     "w": "American.",
+     "start": 48.422,
+     "end": 48.944
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "start": 49.224,
+   "end": 54.182,
+   "words": [
+    {
+     "w": "Nine",
+     "start": 49.224,
+     "end": 49.456
+    },
+    {
+     "w": "days",
+     "start": 49.491,
+     "end": 49.653
+    },
+    {
+     "w": "before",
+     "start": 49.7,
+     "end": 49.932
+    },
+    {
+     "w": "the",
+     "start": 49.967,
+     "end": 50.037
+    },
+    {
+     "w": "signature,",
+     "start": 50.083,
+     "end": 50.617
+    },
+    {
+     "w": "a",
+     "start": 50.756,
+     "end": 50.814
+    },
+    {
+     "w": "carpenter",
+     "start": 50.884,
+     "end": 51.29
+    },
+    {
+     "w": "finds",
+     "start": 51.36,
+     "end": 51.604
+    },
+    {
+     "w": "gold",
+     "start": 51.65,
+     "end": 51.859
+    },
+    {
+     "w": "in",
+     "start": 51.894,
+     "end": 51.952
+    },
+    {
+     "w": "California.",
+     "start": 51.999,
+     "end": 52.695
+    },
+    {
+     "w": "Nobody",
+     "start": 52.975,
+     "end": 53.288
+    },
+    {
+     "w": "at",
+     "start": 53.323,
+     "end": 53.369
+    },
+    {
+     "w": "the",
+     "start": 53.404,
+     "end": 53.474
+    },
+    {
+     "w": "table",
+     "start": 53.52,
+     "end": 53.753
+    },
+    {
+     "w": "knows.",
+     "start": 53.787,
+     "end": 54.182
+    }
+   ]
+  },
+  {
+   "id": "gadsden",
+   "start": 54.462,
+   "end": 58.398,
+   "words": [
+    {
+     "w": "In",
+     "start": 54.462,
+     "end": 54.579
+    },
+    {
+     "w": "1853,",
+     "start": 54.625,
+     "end": 55.554
+    },
+    {
+     "w": "the",
+     "start": 55.589,
+     "end": 55.658
+    },
+    {
+     "w": "US",
+     "start": 55.716,
+     "end": 55.937
+    },
+    {
+     "w": "buys",
+     "start": 55.995,
+     "end": 56.204
+    },
+    {
+     "w": "one",
+     "start": 56.308,
+     "end": 56.483
+    },
+    {
+     "w": "more",
+     "start": 56.506,
+     "end": 56.668
+    },
+    {
+     "w": "strip:",
+     "start": 56.703,
+     "end": 57.086
+    },
+    {
+     "w": "$10",
+     "start": 57.33,
+     "end": 57.562
+    },
+    {
+     "w": "million.",
+     "start": 57.609,
+     "end": 58.398
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "start": 58.678,
+   "end": 64.31,
+   "words": [
+    {
+     "w": "By",
+     "start": 58.678,
+     "end": 58.806
+    },
+    {
+     "w": "1855,",
+     "start": 58.887,
+     "end": 59.99
+    },
+    {
+     "w": "California",
+     "start": 60.141,
+     "end": 60.71
+    },
+    {
+     "w": "gold",
+     "start": 60.757,
+     "end": 60.966
+    },
+    {
+     "w": "is",
+     "start": 61.0,
+     "end": 61.07
+    },
+    {
+     "w": "worth",
+     "start": 61.105,
+     "end": 61.291
+    },
+    {
+     "w": "over",
+     "start": 61.337,
+     "end": 61.511
+    },
+    {
+     "w": "two",
+     "start": 61.569,
+     "end": 61.732
+    },
+    {
+     "w": "hundred",
+     "start": 61.79,
+     "end": 62.057
+    },
+    {
+     "w": "million",
+     "start": 62.103,
+     "end": 62.37
+    },
+    {
+     "w": "dollars.",
+     "start": 62.405,
+     "end": 62.846
+    },
+    {
+     "w": "Fifteen",
+     "start": 63.126,
+     "end": 63.474
+    },
+    {
+     "w": "times",
+     "start": 63.521,
+     "end": 63.753
+    },
+    {
+     "w": "the",
+     "start": 63.788,
+     "end": 63.858
+    },
+    {
+     "w": "price.",
+     "start": 63.892,
+     "end": 64.31
     }
    ]
   },
   {
    "id": "loop",
-   "start": 55.189,
-   "end": 62.761,
+   "start": 64.59,
+   "end": 66.134,
    "words": [
     {
-     "w": "And",
-     "start": 55.189,
-     "end": 55.329
+     "w": "All",
+     "start": 64.59,
+     "end": 64.834
     },
     {
-     "w": "back",
-     "start": 55.375,
-     "end": 55.526
+     "w": "of",
+     "start": 64.88,
+     "end": 64.927
     },
     {
-     "w": "at",
-     "start": 55.561,
-     "end": 55.619
+     "w": "it",
+     "start": 64.973,
+     "end": 65.054
     },
     {
-     "w": "the",
-     "start": 55.642,
-     "end": 55.712
+     "w": "began",
+     "start": 65.101,
+     "end": 65.484
     },
     {
-     "w": "sawmill?",
-     "start": 55.747,
-     "end": 56.269
-    },
-    {
-     "w": "Picture",
-     "start": 56.549,
-     "end": 56.897
-    },
-    {
-     "w": "the",
-     "start": 56.932,
-     "end": 57.002
-    },
-    {
-     "w": "water",
-     "start": 57.06,
-     "end": 57.338
-    },
-    {
-     "w": "running",
-     "start": 57.385,
-     "end": 57.629
-    },
-    {
-     "w": "through",
-     "start": 57.675,
-     "end": 57.896
-    },
-    {
-     "w": "James",
-     "start": 57.954,
-     "end": 58.197
-    },
-    {
-     "w": "Marshall’s",
-     "start": 58.244,
-     "end": 58.604
-    },
-    {
-     "w": "fingers.",
-     "start": 58.65,
-     "end": 59.138
-    },
-    {
-     "w": "Think",
-     "start": 59.418,
-     "end": 59.627
-    },
-    {
-     "w": "about",
-     "start": 59.673,
-     "end": 59.894
-    },
-    {
-     "w": "which",
-     "start": 59.94,
-     "end": 60.137
-    },
-    {
-     "w": "country",
-     "start": 60.195,
-     "end": 60.497
-    },
-    {
-     "w": "that",
-     "start": 60.544,
-     "end": 60.671
-    },
-    {
-     "w": "river",
-     "start": 60.753,
-     "end": 60.962
-    },
-    {
-     "w": "belongs",
-     "start": 61.008,
-     "end": 61.345
-    },
-    {
-     "w": "to",
-     "start": 61.391,
-     "end": 61.542
-    },
-    {
-     "w": "on",
-     "start": 61.693,
-     "end": 61.844
-    },
-    {
-     "w": "the",
-     "start": 61.879,
-     "end": 61.949
-    },
-    {
-     "w": "morning",
-     "start": 61.995,
-     "end": 62.262
-    },
-    {
-     "w": "when",
-     "start": 62.308,
-     "end": 62.761
+     "w": "in",
+     "start": 65.565,
+     "end": 66.134
     }
    ]
   }
  ],
- "say_hash": "38e0b2e4512ebb8d"
+ "say_hash": "2808d7a913f3407f"
 }
