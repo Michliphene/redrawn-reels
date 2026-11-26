@@ -13,9 +13,9 @@ Mexico lost half its land for $15 million. Nine days earlier, gold.
 
 ## DESCRIPTION (TikTok / Instagram)
 ```
-In 1848 the US paid Mexico $15 million for over 525,000 square miles. Nine days before the signature, gold was found in California.
+The Mexican-American War ends with the Treaty of Guadalupe Hidalgo: the US pays $15 million for the Mexican Cession. Nine days earlier, gold had been found in California.
 
-#history #mexico #maps
+#history #maps #goldrush
 ```
 
 ## PINNED COMMENT (post it right after publishing, then pin)
