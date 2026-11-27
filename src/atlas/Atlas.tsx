@@ -5,7 +5,7 @@ import type { EpisodeProps } from '../lib/types';
 import { schedule } from '../lib/schedule';
 import { applySkin, setPalette } from '../lib/theme';
 import { FPS, ZONES, SAFE } from '../studio/tokens';
-import { seriesOf } from '../studio/series';
+import { seriesOf, type Look } from '../studio/series';
 import { FONT, loadFonts } from '../studio/fonts';
 import { drift, ease, ramp, shake } from '../studio/motion';
 import { lerpShot, makeCamera, projector, shotAt, type Shot, type ShotKey } from '../studio/three/rig';
@@ -34,7 +34,7 @@ import { Stickers, Pointers } from '../components/Stickers';
  * Optional v2 fields of episode.json: `da: 2`, `whisper` (quiet line under the title), `keywords` (caption
  * words to highlight), `world: {center, thickness}`, and on a camera: `pitch`, `yaw`, `fov`, `roll`, `cut`.
  */
-export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; cover?: boolean; guides?: boolean }> = ({ episodeId, spec, timings, geo, credits, lottieKeys, cover, guides }) => {
+export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; cover?: boolean; guides?: boolean; look?: Partial<Look>; backdropMode?: 'band' | 'see' }> = ({ episodeId, spec, timings, geo, credits, lottieKeys, cover, guides, look: lookProp, backdropMode }) => {
   loadFonts();
   const frame = useCurrentFrame();
   const t = frame / FPS;
@@ -44,6 +44,8 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
   applySkin({ font: `'${FONT.displayCondensed}', '${FONT.legacy}'`, text: pal.ink, muted: pal.muted, accent: pal.accent, radius: 0, shadow: '10px 10px 0 rgba(0,0,0,0.5)', inset: SAFE.left,
     photo: 'print', photoTones: [pal.bg, pal.surfaceEdge, pal.surface, pal.muted, pal.ink] });
   const sx = spec as any;
+  // `look` (episode.json or render props) overrides the series finish, e.g. {"px": 1.5} for a finer world
+  const look: Look = { ...series.look, ...(sx.look ?? {}), ...(lookProp ?? {}) };
   const audioId = sx.audio ?? episodeId;
 
   const sched = useMemo(() => {
@@ -100,7 +102,7 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
   // Backdrop layout. "see" (EP 9): the board is see-through, land floats over the image.
   // "band" (`backdropMode: "band"`): the board stays a whole opaque map (sea, neighbours, graticule) and the image only
   // shows in the top band, fading into the table — the map never sits on top of faces or objects in the picture.
-  const bandMode = backdrops.length > 0 && sx.backdropMode === 'band';
+  const bandMode = backdrops.length > 0 && (backdropMode ?? sx.backdropMode) === 'band';
   const see = backdrops.length > 0 && !bandMode;
   const band: [number, number] = sx.backdropBand ?? [0.14, 0.42];
   const bandMask = `linear-gradient(180deg, transparent 0%, transparent ${band[0] * 100}%, black ${band[1] * 100}%, black 100%)`;
@@ -110,7 +112,7 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
     <AbsoluteFill style={{ background: pal.bg }}>
       {backdrops.length > 0 && <Backdrops items={backdrops} t={t} end={end} bg={pal.bg} height={bandMode ? band[1] + 0.06 : 1} />}
       <AbsoluteFill style={bandMode ? { WebkitMaskImage: bandMask, maskImage: bandMask } : undefined}>
-        <PixelStage look={series.look} camera={cam} bg={pal.bg} see={see} fog={see ? [shot.dist * 0.92, shot.dist * 1.75] : [shot.dist * 1.12, shot.dist * 3.1]}>
+        <PixelStage look={look} camera={cam} bg={pal.bg} see={see} fog={see ? [shot.dist * 0.92, shot.dist * 1.75] : [shot.dist * 1.12, shot.dist * 3.1]}>
           <TableLight shot={shot} />
           <Map3D world={world} geo={geo!} t={t} actions={sched.actions} pal={pal} shot={shot} lift={lift} see={see} />
           <Units3D groups={groups} t={t} />
@@ -138,7 +140,7 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
       {!beat?.hideDate && <DateBlock dates={sched.dates} chapters={beat?.hideChapter ? [] : chapters} t={t} series={series} opacity={headO} />}
       {!cover && <Captions timings={timings!} t={t} accent={pal.accent} ink={pal.ink} keywords={sx.keywords ?? []} hidden={hidden} />}
 
-      <Grain amount={series.look.grain} />
+      <Grain amount={look.grain} />
       {guides && <Guides />}
       <Sfx actions={sched.actions} />
       <Audio src={staticFile(`episodes/${audioId}/voice.wav`)} />

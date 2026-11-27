@@ -37,11 +37,6 @@
   },
   "maxPause": 0.28
  },
- "backdropMode": "band",
- "backdropBand": [
-  0.2,
-  0.31
- ],
  "palette": {
   "start": "#5C6170",
   "startStroke": "#8C93A8",
@@ -109,10 +104,10 @@
      "src": "episodes/mexico-1848/art/bg-plaza.jpg",
      "focus": "50% 45%",
      "zoom": [
-      1.02,
-      1.1
+      1.08,
+      1.16
      ],
-     "dim": 0.22,
+     "dim": 0.32,
      "atTime": 0
     },
     {
@@ -306,10 +301,10 @@
      "src": "episodes/mexico-1848/art/bg-zocalo.jpg",
      "focus": "50% 55%",
      "zoom": [
-      1.02,
-      1.1
+      1.08,
+      1.16
      ],
-     "dim": 0.22,
+     "dim": 0.32,
      "atWord": "War"
     },
     {
@@ -372,10 +367,10 @@
      "src": "episodes/mexico-1848/art/bg-treaty.jpg",
      "focus": "50% 55%",
      "zoom": [
-      1.02,
-      1.1
+      1.08,
+      1.16
      ],
-     "dim": 0.22,
+     "dim": 0.32,
      "atWord": "Mexico"
     },
     {
@@ -407,10 +402,10 @@
      "src": "episodes/mexico-1848/art/bg-zocalo.jpg",
      "focus": "50% 55%",
      "zoom": [
-      1.02,
-      1.1
+      1.08,
+      1.16
      ],
-     "dim": 0.22,
+     "dim": 0.32,
      "atWord": "troops"
     }
    ]
@@ -433,10 +428,10 @@
      "src": "episodes/mexico-1848/art/bg-treaty.jpg",
      "focus": "50% 55%",
      "zoom": [
-      1.02,
-      1.1
+      1.08,
+      1.16
      ],
-     "dim": 0.22,
+     "dim": 0.32,
      "atWord": "gives"
     },
     {
@@ -747,12 +742,12 @@
     {
      "type": "backdrop",
      "src": "episodes/mexico-1848/art/bg-gold.jpg",
-     "focus": "50% 45%",
+     "focus": "72% 45%",
      "zoom": [
       1.02,
       1.1
      ],
-     "dim": 0.15,
+     "dim": 0.25,
      "atWord": "Nine"
     },
     {
@@ -911,10 +906,10 @@
      "src": "episodes/mexico-1848/art/bg-plaza.jpg",
      "focus": "50% 45%",
      "zoom": [
-      1.02,
-      1.1
+      1.08,
+      1.16
      ],
-     "dim": 0.22,
+     "dim": 0.32,
      "atWord": "All"
     },
     {
