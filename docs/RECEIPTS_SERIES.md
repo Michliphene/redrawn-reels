@@ -73,8 +73,9 @@ The source line never leaves the screen (bottom of the caption band, y 1416).
 | 005 | Delta's $8.2B check isn't a ticket | "Delta got $8.2 billion last year. Not from your ticket. From your credit card." | Delta 10-K FY2025 (+ Amex 10-K) — **produced** (`delta-amex`) |
 | 006 | Where your airline ticket goes | "The airline keeps about $9 of every $100." (Delta FY2025: 9.2 % operating margin — reuse `delta-amex` facts) | Delta/United 10-K, A4A |
 | 007 | Where $100 at Amazon goes | AWS share of operating income (verify) | Amazon 10-K |
-| 008 | What a $5 latte really pays for | store costs split (verify) | Starbucks 10-K |
-| 009 | The fee is the business (Live Nation) | ticketing ≈ $3.1B revenue, ≈ $1.1B AOI vs concerts $20.9B revenue, $0.7B AOI (FY2025, verify; AOI is non-GAAP; open DOJ case → neutral wording) | Live Nation 10-K FY2025 |
+| 008 | What a $5 latte really pays for | "Of every $10 you pay Starbucks, they keep 97¢." | Starbucks 10-K FY2026 — **produced** (raea, `starbucks-10`, 62 s, Nano Banana backdrops) |
+| 009 | Where your Spotify money goes | "Spotify keeps €1.28 of every €10 it makes." (operating income ÷ revenue, FY2025) | Spotify 20-F FY2025 — **produced** (raea, `spotify-10`, 67 s). Replaces a Live Nation #009 that was deleted unpublished on 27 Nov 2026 |
+| — | The fee is the business (Live Nation) | dropped by the owner on 27 Nov 2026 | Live Nation 10-K FY2025 |
 Hooks containing a claim are drafts: verify at scripting time, drop the angle if the filing does not support it.
 
 ## Formats beyond the explainer (see `docs/STUDIO.md` §6)
