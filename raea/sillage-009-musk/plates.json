@@ -1,0 +1,41 @@
+{
+ "note": "N°9 plates (musk), kit single photoreal style. Tool: Nano Banana (Gemini app, Chrome), 30 Nov 2026, full-size download 1536x2752. Prompt = 'Generate an image, vertical 9:16. ' + subject + styleSuffix unless marked RAW. Lab and laundry came letterboxed: cropped (*_c.jpg, see setup.sh). Illustrations, never photos of a real lab, chemist, study or person.",
+ "styleSuffix": "Cinematic photoreal still, shot on 35mm film, fine film grain, soft warm light, shallow depth of field, soft creamy bokeh, warm rose, cream and deep plum palette with deep shadows, natural textures, luxury fragrance campaign mood. Vertical 9:16 full-frame composition that fills the whole frame edge to edge, the subject in the middle third and calm, darker space at the top and bottom for type. No painting, no illustration, no cartoon, no 3D render look, no text, no letters, no numbers, no logos, no brand marks, no watermark, no faces, no black bars.",
+ "plates": {
+  "pv_deer": {
+   "used_as": "s_deer.jpg",
+   "beat": "musk",
+   "subject": "A small Siberian musk deer with long curved upper tusks, standing among ferns in a misty Himalayan forest at dawn, seen from the side, soft light through the trees."
+  },
+  "pv_lab": {
+   "used_as": "s_lab.jpg (via pv_lab_c.jpg)",
+   "beat": "tnt",
+   "subject": "A late 19th-century chemistry laboratory bench by gaslight, brass and glass apparatus, a round-bottom flask with pale yellow liquid, old glass bottles, a burner, wooden bench, empty of people. Tall portrait framing."
+  },
+  "pv_crystals": {
+   "used_as": "s_crystals.jpg (pv_crystals.png, choice B of two)",
+   "beat": "smell",
+   "subject": "Macro close-up of a small heap of pale ivory crystals in a shallow antique glass dish on dark velvet, a few loose crystals catching warm side light."
+  },
+  "pv_laundry": {
+   "used_as": "s_laundry.jpg (via pv_laundry_c.jpg)",
+   "beat": "galax",
+   "subject": "A neat stack of freshly washed, softly folded cream and dusty-rose cotton towels and linen on a wooden shelf, morning light from a window, a faint soft steam haze, cosy and clean."
+  },
+  "pv_nose": {
+   "used_as": "s_nose.jpg + cover_9x16 (thumb9.py)",
+   "beat": "name",
+   "subject": "RAW PROMPT (no suffix): extreme close-up of an anonymous human nose in side profile sniffing a white paper perfume testing strip, eyes out of frame, dark plum background, warm rim light, top half empty for a title; 35mm photoreal, rose/cream/plum palette, no text."
+  },
+  "pv_five": {
+   "used_as": "s_five.jpg",
+   "beat": "family",
+   "subject": "Seen from directly above, five small round glass dishes arranged in a vertical zigzag down a dark marble slab, each holding a different pale material: ivory crystals, white powder, translucent amber granules, a clear oil, tiny pearly beads. Soft warm light. Tall narrow vertical portrait framing. (A first wording with the dishes in a row came out landscape: discarded.)"
+  },
+  "pv_hands": {
+   "used_as": "s_hands.jpg",
+   "beat": "friend",
+   "subject": "Two hands in soft light: one hand holds a white paper perfume testing strip out towards the other open hand, against a dark plum background. Only hands and wrists, no faces, no bottle."
+  }
+ }
+}

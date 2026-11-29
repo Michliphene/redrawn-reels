@@ -1,0 +1,122 @@
+{
+ "id": "scent-009-musk",
+ "seriesId": "scent",
+ "series": "SILLAGE",
+ "episode": 9,
+ "da": 2,
+ "composition": "Episode",
+ "title": "The smell some people can't smell",
+ "whisper": "one molecule, nearly one adult in four can't smell it",
+ "data": "data/scent-001-bottle.geojson",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "respell": {
+   "Galaxolide": "guh-LAX-oh-lide",
+   "anosmia": "an-OZ-mee-uh",
+   "OR5AN1": "O R five A N one"
+  },
+  "kokoro_fallback": {
+   "voice": "am_michael",
+   "speed": 1.12
+  },
+  "maxPause": 0.28
+ },
+ "timeline": {
+  "from": "2018-01-01",
+  "to": "2026-01-01"
+ },
+ "counter": false,
+ "legend": false,
+ "renderedWith": "raea/sillage-009-musk on raea/sillage-kit",
+ "keywords": [],
+ "palette": {
+  "start": "#5A3646",
+  "startStroke": "#8A5A6E",
+  "ids": {
+   "FRA": "#EADBB0",
+   "BGR": "#E68FA8",
+   "TUR": "#E68FA8",
+   "HTI": "#93A86C",
+   "MDG": "#C29A6B",
+   "IDN": "#8C6444"
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "say": "There's a smell in your perfume, your soap, even your laundry. And some people can't smell it at all.",
+   "actions": []
+  },
+  {
+   "id": "musk",
+   "say": "It's musk. It used to come from a deer. Today, most musk in perfume is made in a lab.",
+   "actions": []
+  },
+  {
+   "id": "tnt",
+   "say": "And the first one was an accident. In {1888|eighteen eighty-eight}, a chemist was trying to make a better form of TNT.",
+   "actions": []
+  },
+  {
+   "id": "smell",
+   "say": "Instead, his new molecule smelled like musk. And it was cheap to make.",
+   "actions": []
+  },
+  {
+   "id": "galax",
+   "say": "One modern musk is called Galaxolide. It's been in detergents since the late sixties.",
+   "actions": []
+  },
+  {
+   "id": "guess",
+   "say": "So. In one study of adults, how many couldn't detect it at all? Three. Two. One.",
+   "actions": []
+  },
+  {
+   "id": "answer",
+   "say": "Nearly one in four. In a bigger study of teenagers, about one in eight. Sources vary.",
+   "actions": []
+  },
+  {
+   "id": "name",
+   "say": "It's called a specific anosmia. Your nose works fine. Except for that one smell.",
+   "actions": []
+  },
+  {
+   "id": "genes",
+   "say": "And it runs partly in your genes. In twins, about a third of the difference came down to them.",
+   "actions": []
+  },
+  {
+   "id": "receptor",
+   "say": "One receptor in your nose, OR5AN1, changes how strong some musks smell to you.",
+   "actions": []
+  },
+  {
+   "id": "family",
+   "say": "Because musk isn't one molecule. At least five families of molecules smell musky.",
+   "actions": []
+  },
+  {
+   "id": "friend",
+   "say": "So when someone says your perfume smells of nothing, they might be telling the truth.",
+   "actions": []
+  },
+  {
+   "id": "loop",
+   "say": "Some smells are only there for some of us.",
+   "actions": []
+  }
+ ],
+ "remasterOf": "scent-003-rose"
+}

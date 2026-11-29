@@ -1,7 +1,7 @@
 # SILLAGE N°8 — post kit (scent-008-noseblind)
 
 Video: deliverables/scent-008-noseblind/sillage-008-noseblind.mp4 (raea on sillage-kit, 61.6 s, −13.9 LUFS, raea check 0 errors, loop SSIM 0.98; sillage-008-noseblind_phone.mp4 = phone copy)
-Covers: cover_9x16.png (TikTok/Shorts, frame 0.1 s of the video), cover_3x4.jpg (Instagram grid crop)
+Covers: cover_9x16.png (TikTok/Shorts: AI nose photo + hook type, made by scratchpad thumb8.py from raea/sillage-008-noseblind/plates-src/pv_thumb_nose.jpg), cover_3x4.jpg (Instagram grid crop)
 Facts: public/episodes/scent-008-noseblind/SOURCES.md — **tick the ⚠ lines before posting** (especially "50 % in the first minute", one expert's estimate, and the two-week study, read through Discover).
 
 ## TITLE (YouTube Shorts)
