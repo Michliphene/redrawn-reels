@@ -1,0 +1,97 @@
+{
+  "id": "scent-008-noseblind",
+  "number": 8,
+  "juice": "#D98BA0",
+  "juiceGlow": 0.7,
+  "petal": "#C98A9A",
+  "keywords": ["perfume", "nose", "adaptation", "minute", "receptors", "brain", "gas", "burning", "twenty", "weeks", "four", "coffee", "air"],
+
+  "checks": {},
+
+  "flacon": {
+    "level": [["start", 0.86], ["answer:half", 0.45, 1.2], ["steady:switched", 0.06, 1.6], ["back:come", 0.4, 2.0], ["loop-0.3", 0.86, 1.6]],
+    "petals": [],
+    "drop": "spray:spraying-0.3",
+    "sweeps": ["hook:smell", "answer:half", "twenty:twenty", "back:two"]
+  },
+
+  "shots": [
+    { "id": "hook", "petals": false, "kind": "flacon", "camera": "hero", "textFrom": "start-1",
+      "text": [
+        { "t": "title", "v": "You can't\nsmell it.", "gold": "smell it." },
+        { "t": "label", "v": "your own perfume · minutes later" },
+        { "t": "whisper", "v": "everyone else still can", "at": "hook:Everyone" }
+      ] },
+    { "id": "adapt", "petals": false, "at": "adapt-0.12", "kind": "plate", "img": "s_wrist.jpg",
+      "text": [
+        { "t": "title", "v": "Your nose\nquit first", "gold": "first", "at": "adapt:nose" },
+        { "t": "label", "v": "olfactory adaptation", "at": "adapt:Scientists" },
+        { "t": "whisper", "v": "a.k.a. nose blindness", "at": "adapt:adaptation." }
+      ] },
+    { "id": "guess", "petals": false, "kind": "flacon", "camera": "pushIn", "textFrom": "guess:How-0.12",
+      "text": [
+        { "t": "title", "v": "How fast?", "gold": "fast?" },
+        { "t": "label", "v": "until your nose tunes it out" },
+        { "t": "count", "v": "3|2|1", "at": "guess:Three.|guess:Two.|guess:One." }
+      ] },
+    { "id": "answer", "petals": false, "at": "answer-0.04", "kind": "flacon", "camera": "low",
+      "text": [
+        { "t": "stat", "v": "50%", "at": "answer:half" },
+        { "t": "label", "v": "gone in the first minute", "at": "answer:gone" },
+        { "t": "badge", "v": "one scientist's estimate", "at": "answer:scientist" }
+      ] },
+    { "id": "how", "petals": false, "kind": "flacon", "camera": "macroLabel",
+      "text": [
+        { "t": "title", "v": "Nose,\nthen brain", "gold": "brain", "at": "how:First," },
+        { "t": "label", "v": "receptors go quiet", "at": "how:stop" },
+        { "t": "whisper", "v": "the brain filters the rest", "at": "how:filters" }
+      ] },
+    { "id": "change", "petals": false, "kind": "plate", "img": "s_gas.jpg",
+      "text": [
+        { "t": "title", "v": "Built for\nchange", "gold": "change" },
+        { "t": "whisper", "v": "leaking gas · something burning", "at": "change:leaking" }
+      ] },
+    { "id": "steady", "petals": false, "kind": "plate", "img": "s_mist.jpg",
+      "text": [
+        { "t": "title", "v": "No change,\nno smell", "gold": "no smell" },
+        { "t": "label", "v": "switched off", "at": "steady:switched" }
+      ] },
+    { "id": "twenty", "petals": false, "kind": "flacon", "camera": "wide",
+      "text": [
+        { "t": "stat", "v": "20 min", "at": "twenty:twenty" },
+        { "t": "label", "v": "plenty to adapt · one study", "at": "twenty:plenty" }
+      ] },
+    { "id": "sleep", "petals": false, "kind": "plate", "img": "s_bedside.jpg",
+      "text": [
+        { "t": "label", "v": "two weeks by the bed", "at": "sleep:slept" },
+        { "t": "stat", "v": "up to 4×", "at": "sleep:four" },
+        { "t": "whisper", "v": "the dose to notice it", "at": "sleep:dose" }
+      ] },
+    { "id": "back", "petals": false, "kind": "flacon", "camera": "drop",
+      "text": [
+        { "t": "stat", "v": "2 weeks", "at": "back:two" },
+        { "t": "label", "v": "to get their noses back", "at": "back:come" }
+      ] },
+    { "id": "spray", "petals": false, "kind": "plate", "img": "s_elevator.jpg",
+      "text": [
+        { "t": "title", "v": "You adjusted.\nThey didn't.", "gold": "They didn't." },
+        { "t": "whisper", "v": "so you spray more", "at": "spray:spraying" }
+      ] },
+    { "id": "coffee", "petals": false, "kind": "plate", "img": "s_coffee.jpg",
+      "text": [
+        { "t": "title", "v": "Coffee beans?", "gold": "beans?" },
+        { "t": "label", "v": "no better than plain air", "at": "coffee:better" },
+        { "t": "badge", "v": "one study · 2011", "at": "coffee:study," }
+      ] },
+    { "id": "loop", "petals": false, "kind": "flacon", "camera": "return", "returnFrom": "wide", "textFrom": "end-0.8",
+      "text": [
+        { "t": "title", "v": "You can't\nsmell it.", "gold": "smell it." },
+        { "t": "label", "v": "your own perfume · minutes later" }
+      ] }
+  ],
+
+  "sfx": [
+    ["guess:Three.", "pop", 0.3], ["guess:Two.", "pop", 0.3], ["guess:One.", "pop", 0.34],
+    ["answer:half", "boom", 0.3], ["steady:switched", "stamp", 0.3], ["sleep:four", "stamp", 0.35], ["back:two", "pop", 0.3]
+  ]
+}
