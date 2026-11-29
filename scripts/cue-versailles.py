@@ -121,6 +121,7 @@ ep = {"id": "versailles-1919", "series": "REDRAWN", "seriesId": "redrawn", "epis
       "palette": {"start": "#5C6170", "startStroke": "#8C93A8", "ids": {"GER": GER, "EP": GER, "FR": FR, "PL": PL, "SC": SC, "DZ": DZ, "US": US}},
       "timeline": {"from": "1910-01-01", "to": "1945-01-01", "step": 5}, "counter": False, "legend": False,
       "keywords": ["tenth", "Sarajevo.", "Alsace-Lorraine", "Poland", "island.", "Danzig", "coal", "thirteen", "million", "bill.", "billion", "diktat:", "Poland.", "begun."],
+      "thumb": {"kicker": "Versailles, 1919", "main": "What Germany signed away", "mainSize": 120, "mainSizeV": 120, "badge": "1 in 10", "badgeSub": "of its people, signed away", "fit": ["GER", "EP", "FR", "PL", "SC", "DZ", "US"], "mapBoxV": [60, 850, 1020, 1420]},
       "coverCamera": {"center": [13.2, 52.0], "span": 14.5, "pitch": 58, "yaw": -4},
       "creative": {"direction": "pressure",
                    "thesis": "Poland-1945 grammar read backwards: the prequel. A stake in the first words (a tenth of its people), a board that splits, the human/money layer, and a loop that points at 1939. New staging: themed backdrops per chapter in the top band (band mode, as EP 10: the board stays opaque), tight cut-ins on Alsace, the corridor, Danzig and Upper Silesia.",

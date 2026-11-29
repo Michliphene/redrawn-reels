@@ -78,6 +78,29 @@
   "Poland.",
   "begun."
  ],
+ "thumb": {
+  "kicker": "Versailles, 1919",
+  "main": "What Germany signed away",
+  "mainSize": 120,
+  "mainSizeV": 120,
+  "badge": "1 in 10",
+  "badgeSub": "of its people, signed away",
+  "fit": [
+   "GER",
+   "EP",
+   "FR",
+   "PL",
+   "SC",
+   "DZ",
+   "US"
+  ],
+  "mapBoxV": [
+   60,
+   850,
+   1020,
+   1420
+  ]
+ },
  "coverCamera": {
   "center": [
    13.2,
