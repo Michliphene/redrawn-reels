@@ -1,7 +1,7 @@
 # SILLAGE N°9 — post kit (scent-009-musk)
 
 Video: deliverables/scent-009-musk/sillage-009-musk.mp4 (raea on sillage-kit, 65.9 s, −13.9 LUFS, raea check 0 errors, loop SSIM 0.99; sillage-009-musk_phone.mp4 = phone copy)
-Covers: cover_9x16.png (AI nose photo + hook type, scratchpad thumb9.py from raea/sillage-009-musk/plates-src/pv_nose.jpg), cover_3x4.jpg (Instagram grid crop)
+Covers: cover_9x16.png (crystals plate + "Nearly 1 in 4 can't smell this" at the bottom, scratchpad thumb9b.py from raea/sillage-009-musk/plates-src/pv_crystals.png), cover_3x4.jpg (Instagram grid crop)
 Facts: public/episodes/scent-009-musk/SOURCES.md — **tick the ⚠ lines before posting** (especially the 23.5 % / 11.7 % figures: two samples from one study, not a population rate).
 
 ## TITLE (YouTube Shorts)
