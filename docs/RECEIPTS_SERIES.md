@@ -76,6 +76,7 @@ The source line never leaves the screen (bottom of the caption band, y 1416).
 | 008 | What a $5 latte really pays for | "Of every $10 you pay Starbucks, they keep 97¢." | Starbucks 10-K FY2026 — **produced** (raea, `starbucks-10`, 62 s, Nano Banana backdrops) |
 | 009 | Where your Spotify money goes | "Spotify keeps €1.28 of every €10 it makes." (operating income ÷ revenue, FY2025) | Spotify 20-F FY2025 — **produced** (raea, `spotify-10`, 67 s). Replaces a Live Nation #009 that was deleted unpublished on 27 Nov 2026 |
 | 010 | What Ferrari makes on every car | "Ferrari made €155,000 on every car it shipped in 2025." (EBIT ÷ cars shipped) | Ferrari FY2025 results (10 Feb 2026) — **produced** (raea, `ferrari-10`, ~62 s). 20-F not re-read yet |
+| 011 | What Nvidia keeps of every $10 | "Nvidia keeps $6.04 of every $10 it sells." (operating income ÷ revenue, FY2026) | NVIDIA FY2026 results + CFO commentary — **produced** (raea, `nvidia-10`, ~62 s). 10-K not re-read yet |
 | — | The fee is the business (Live Nation) | dropped by the owner on 27 Nov 2026 | Live Nation 10-K FY2025 |
 Hooks containing a claim are drafts: verify at scripting time, drop the angle if the filing does not support it.
 
