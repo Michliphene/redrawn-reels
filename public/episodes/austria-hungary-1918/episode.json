@@ -1,0 +1,1249 @@
+{
+ "id": "austria-hungary-1918",
+ "series": "REDRAWN",
+ "seriesId": "redrawn",
+ "episode": 12,
+ "da": 2,
+ "title": "The empire that vanished",
+ "whisper": "Austria-Hungary, 1918",
+ "data": "data/austria-hungary-1918.geojson",
+ "world": {
+  "center": [
+   17.6,
+   47.2
+  ],
+  "thickness": 0.9
+ },
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "respell": {
+   "Lviv": "Luh-VEEV",
+   "Bukovina": "Boo-ko-VEE-nuh",
+   "Trieste": "Tree-EST"
+  },
+  "kokoro_fallback": {
+   "voice": "am_michael",
+   "speed": 1.12
+  },
+  "maxPause": 0.28
+ },
+ "backdropMode": "band",
+ "backdropBand": [
+  0.2,
+  0.31
+ ],
+ "palette": {
+  "start": "#5C6170",
+  "startStroke": "#8C93A8",
+  "ids": {
+   "AT": "#E0565B",
+   "HU": "#4FB6A8",
+   "CS": "#5B8DEF",
+   "YU": "#8E6BD8",
+   "RO": "#F2994A",
+   "PL": "#F28482",
+   "IT": "#7FC86B"
+  }
+ },
+ "timeline": {
+  "from": "1910-01-01",
+  "to": "1925-01-01",
+  "step": 5
+ },
+ "counter": {
+  "label": "SPLIT INTO",
+  "total": 7
+ },
+ "legend": false,
+ "keywords": [
+  "fifteen",
+  "Habsburgs.",
+  "emperor.",
+  "Karl",
+  "Czechoslovakia.",
+  "Zagreb",
+  "Hungary",
+  "Lviv,",
+  "armistice.",
+  "republic.",
+  "Romania.",
+  "Italy.",
+  "Poland.",
+  "seven",
+  "eighth",
+  "seventh.",
+  "half."
+ ],
+ "thumb": {
+  "kicker": "Austria-Hungary, 1918",
+  "main": "The empire that vanished",
+  "mainSize": 120,
+  "mainSizeV": 120,
+  "badge": "15 days",
+  "badgeSub": "51 million people · 7 states",
+  "fit": [
+   "AT",
+   "HU",
+   "CS",
+   "YU",
+   "RO",
+   "PL",
+   "IT"
+  ],
+  "mapBoxV": [
+   60,
+   850,
+   1020,
+   1420
+  ]
+ },
+ "coverCamera": {
+  "center": [
+   17.6,
+   47.4
+  ],
+  "span": 14.0,
+  "pitch": 58,
+  "yaw": -4
+ },
+ "creative": {
+  "direction": "pressure",
+  "thesis": "A countdown: the empire whole on the board, then one piece leaves per day (day 1, 2, 4, 5, 7, 15) while the tally climbs, then the neighbours take the rest. Sequel to Versailles (EP 11) on the other side of the war.",
+  "opening": "hold",
+  "composition": "the whole empire, cut-ins on Prague, Zagreb, Budapest, Lviv, Vienna, then Transylvania and the Adriatic",
+  "rhythm": "stake, the empire, the war, day-by-day breakaways, the neighbours, the shares, Vienna shrunk, loop",
+  "sound": "automatic"
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "say": "{1918|nineteen eighteen}. An empire of fifty-one million people breaks apart in fifteen days.",
+   "camera": {
+    "center": [
+     17.6,
+     47.2
+    ],
+    "span": 15.5,
+    "pitch": 56
+   },
+   "hideDate": true,
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/austria-hungary-1918/art/bg-vienna.jpg",
+     "focus": "50% 35%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.24,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "AT",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "HU",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "CS",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "YU",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "RO",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "PL",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "IT",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "label",
+     "text": "Austria-Hungary",
+     "at": [
+      17.5,
+      47.6
+     ],
+     "atWord": "empire",
+     "hold": 2.4,
+     "plate": true,
+     "atTime": 0
+    },
+    {
+     "type": "callout",
+     "text": "51 MILLION PEOPLE",
+     "sub": "more than the UK in 1911 · 1910 census",
+     "size": 60,
+     "y": 1010,
+     "atWord": "fifty-one",
+     "hold": 2.2,
+     "atTime": 0
+    },
+    {
+     "type": "dissolve",
+     "atWord": "breaks"
+    },
+    {
+     "type": "bigNumber",
+     "value": 15,
+     "suffix": " days",
+     "label": "28 October → 11 November 1918",
+     "y": 1000,
+     "atWord": "fifteen",
+     "hold": 0.9,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "before",
+   "say": "This is Austria-Hungary in {1914|nineteen fourteen}, ruled from Vienna by the Habsburgs.",
+   "camera": {
+    "center": [
+     17.6,
+     47.2
+    ],
+    "span": 15.5,
+    "pitch": 56,
+    "yaw": -6,
+    "cut": true
+   },
+   "date": "1914",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "the Habsburg empire",
+     "atWord": "This"
+    },
+    {
+     "type": "marker",
+     "text": "Vienna",
+     "at": [
+      16.37,
+      48.21
+     ],
+     "atWord": "Vienna",
+     "hold": 2.6
+    },
+    {
+     "type": "marker",
+     "text": "Budapest",
+     "at": [
+      19.04,
+      47.5
+     ],
+     "atWord": "Habsburgs.",
+     "hold": 1.6
+    }
+   ]
+  },
+  {
+   "id": "peoples",
+   "say": "Germans, Hungarians, Czechs, Poles, Ukrainians, Romanians, Croats, Italians. One emperor.",
+   "camera": {
+    "center": [
+     17.6,
+     47.2
+    ],
+    "span": 15.5,
+    "pitch": 56,
+    "yaw": 6
+   },
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "one empire, many peoples",
+     "atWord": "Germans,"
+    },
+    {
+     "type": "label",
+     "text": "Germans",
+     "at": [
+      14.0,
+      47.4
+     ],
+     "atWord": "Germans,",
+     "hold": 1.2,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "Hungarians",
+     "at": [
+      19.6,
+      47.0
+     ],
+     "atWord": "Hungarians,",
+     "hold": 1.2,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "Czechs",
+     "at": [
+      15.4,
+      49.8
+     ],
+     "atWord": "Czechs,",
+     "hold": 1.2,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "Poles",
+     "at": [
+      20.6,
+      50.0
+     ],
+     "atWord": "Poles,",
+     "hold": 1.2,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "Ukrainians",
+     "at": [
+      24.6,
+      49.0
+     ],
+     "atWord": "Ukrainians,",
+     "hold": 1.2,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "Romanians",
+     "at": [
+      24.2,
+      46.5
+     ],
+     "atWord": "Romanians,",
+     "hold": 1.2,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "Croats",
+     "at": [
+      16.0,
+      45.3
+     ],
+     "atWord": "Croats,",
+     "hold": 1.2,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "Italians",
+     "at": [
+      11.4,
+      46.1
+     ],
+     "atWord": "Italians.",
+     "hold": 1.2,
+     "plate": true
+    },
+    {
+     "type": "callout",
+     "text": "ONE EMPEROR",
+     "sub": "a dozen peoples · two capitals",
+     "size": 60,
+     "y": 1010,
+     "atWord": "One",
+     "hold": 0.9
+    },
+    {
+     "type": "shake",
+     "amount": 8,
+     "atWord": "One"
+    }
+   ]
+  },
+  {
+   "id": "war",
+   "say": "In {1914|nineteen fourteen}, it goes to war. By {1918|nineteen eighteen}, it is losing.",
+   "camera": {
+    "center": [
+     15.2,
+     46.6
+    ],
+    "span": 11.0,
+    "pitch": 52,
+    "yaw": -4
+   },
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/austria-hungary-1918/art/bg-front.jpg",
+     "focus": "50% 40%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.24,
+     "atWord": "In"
+    },
+    {
+     "type": "chapter",
+     "text": "the war",
+     "atWord": "In"
+    },
+    {
+     "type": "callout",
+     "text": "1914 → 1918",
+     "sub": "four years of war",
+     "size": 60,
+     "y": 1010,
+     "atWord": "war.",
+     "hold": 1.4
+    },
+    {
+     "type": "marker",
+     "text": "Italian front",
+     "at": [
+      13.6,
+      46.0
+     ],
+     "atWord": "losing.",
+     "hold": 1.6
+    },
+    {
+     "type": "shake",
+     "amount": 10,
+     "atWord": "losing."
+    }
+   ]
+  },
+  {
+   "id": "karl",
+   "say": "{16 October|October sixteenth}: Emperor Karl offers a federation. Nobody accepts it.",
+   "camera": {
+    "center": [
+     16.6,
+     47.8
+    ],
+    "span": 9.5,
+    "pitch": 50,
+    "yaw": 4
+   },
+   "date": "1918-10-16",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "Karl's last offer",
+     "atWord": "Emperor"
+    },
+    {
+     "type": "callout",
+     "text": "A FEDERATION?",
+     "sub": "Karl's manifesto · 16 October 1918",
+     "size": 60,
+     "y": 1010,
+     "atWord": "federation.",
+     "hold": 1.6,
+     "stamp": "REFUSED",
+     "stampWord": "accepts"
+    }
+   ]
+  },
+  {
+   "id": "cs",
+   "say": "Day one, {28 October|October twenty-eighth}: Prague declares Czechoslovakia.",
+   "camera": {
+    "center": [
+     16.2,
+     49.6
+    ],
+    "span": 7.5,
+    "pitch": 50,
+    "yaw": -8,
+    "cut": true
+   },
+   "date": "1918-10-28",
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/austria-hungary-1918/art/bg-prague.jpg",
+     "focus": "50% 40%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.24,
+     "atWord": "Day"
+    },
+    {
+     "type": "chapter",
+     "text": "day 1",
+     "atWord": "Day"
+    },
+    {
+     "type": "declare",
+     "id": "CS",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": false,
+     "count": true,
+     "atWord": "Czechoslovakia."
+    },
+    {
+     "type": "marker",
+     "text": "Prague",
+     "at": [
+      14.42,
+      50.08
+     ],
+     "atWord": "Prague",
+     "hold": 2.0
+    },
+    {
+     "type": "label",
+     "text": "Czechoslovakia",
+     "at": [
+      17.4,
+      49.2
+     ],
+     "atWord": "Czechoslovakia.",
+     "hold": 1.6,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "yu",
+   "say": "Day two: Zagreb breaks away, for a South Slav state.",
+   "camera": {
+    "fit": "YU",
+    "pitch": 50,
+    "yaw": 8,
+    "pad": 0.28
+   },
+   "date": "1918-10-29",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "day 2",
+     "atWord": "Day"
+    },
+    {
+     "type": "marker",
+     "text": "Zagreb",
+     "at": [
+      15.98,
+      45.81
+     ],
+     "atWord": "Zagreb",
+     "hold": 1.8
+    },
+    {
+     "type": "declare",
+     "id": "YU",
+     "noLabel": true,
+     "color": "#8E6BD8",
+     "quiet": false,
+     "count": true,
+     "atWord": "breaks"
+    },
+    {
+     "type": "label",
+     "text": "South Slav state",
+     "at": [
+      17.6,
+      44.4
+     ],
+     "atWord": "South",
+     "hold": 1.6,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "hu",
+   "say": "Day four: Hungary ends its union with Vienna.",
+   "camera": {
+    "fit": "HU",
+    "pitch": 50,
+    "yaw": -6,
+    "pad": 0.25
+   },
+   "date": "1918-10-31",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "day 4",
+     "atWord": "Day"
+    },
+    {
+     "type": "declare",
+     "id": "HU",
+     "noLabel": true,
+     "color": "#4FB6A8",
+     "quiet": false,
+     "count": true,
+     "atWord": "Hungary"
+    },
+    {
+     "type": "marker",
+     "text": "Budapest",
+     "at": [
+      19.04,
+      47.5
+     ],
+     "atWord": "Hungary",
+     "hold": 1.8
+    },
+    {
+     "type": "label",
+     "text": "Hungary · later borders",
+     "at": [
+      19.8,
+      46.7
+     ],
+     "atWord": "union",
+     "hold": 1.6,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "lviv",
+   "say": "Day five: in Lviv, Ukrainians declare a republic. Poles fight them for the city.",
+   "camera": {
+    "center": [
+     24.2,
+     49.9
+    ],
+    "span": 8.0,
+    "pitch": 46,
+    "yaw": 10
+   },
+   "date": "1918-11-01",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "day 5",
+     "atWord": "Day"
+    },
+    {
+     "type": "marker",
+     "text": "Lviv",
+     "at": [
+      24.03,
+      49.84
+     ],
+     "atWord": "Lviv,",
+     "hold": 2.6
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "PL"
+     ],
+     "atWord": "Ukrainians"
+    },
+    {
+     "type": "callout",
+     "text": "CONTESTED",
+     "sub": "Lviv · November 1918",
+     "size": 60,
+     "y": 1010,
+     "atWord": "fight",
+     "hold": 1.2
+    },
+    {
+     "type": "label",
+     "text": "West Ukrainian republic",
+     "at": [
+      24.9,
+      49.0
+     ],
+     "atWord": "republic.",
+     "hold": 1.6,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "Poles",
+     "at": [
+      22.4,
+      50.2
+     ],
+     "atWord": "Poles",
+     "hold": 1.4,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "armistice",
+   "say": "Day seven: the empire signs an armistice.",
+   "camera": {
+    "center": [
+     17.6,
+     47.2
+    ],
+    "span": 15.5,
+    "pitch": 56,
+    "yaw": -6,
+    "cut": true
+   },
+   "date": "1918-11-03",
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/austria-hungary-1918/art/bg-parliament.jpg",
+     "focus": "50% 40%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.24,
+     "atWord": "Day"
+    },
+    {
+     "type": "chapter",
+     "text": "day 7",
+     "atWord": "Day"
+    },
+    {
+     "type": "callout",
+     "text": "ARMISTICE",
+     "sub": "Villa Giusti · 3 November 1918",
+     "size": 60,
+     "y": 1010,
+     "atWord": "signs",
+     "hold": 1.4
+    }
+   ]
+  },
+  {
+   "id": "karlout",
+   "say": "Day fifteen: Karl steps back from power.",
+   "camera": {
+    "center": [
+     17.6,
+     47.2
+    ],
+    "span": 15.5,
+    "pitch": 56,
+    "yaw": 4
+   },
+   "date": "1918-11-11",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "day 15",
+     "atWord": "Day"
+    },
+    {
+     "type": "callout",
+     "text": "DAY 15",
+     "sub": "Karl withdraws · 11 November 1918",
+     "size": 60,
+     "y": 1010,
+     "atWord": "Karl",
+     "hold": 1.4
+    }
+   ]
+  },
+  {
+   "id": "republic",
+   "say": "The next day, Vienna becomes the capital of a small German-Austrian republic.",
+   "camera": {
+    "center": [
+     15.0,
+     47.9
+    ],
+    "span": 8.0,
+    "pitch": 50,
+    "yaw": -6
+   },
+   "date": "1918-11-12",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "a republic in Vienna",
+     "atWord": "Vienna"
+    },
+    {
+     "type": "declare",
+     "id": "AT",
+     "noLabel": true,
+     "color": "#E0565B",
+     "quiet": false,
+     "count": true,
+     "atWord": "Vienna"
+    },
+    {
+     "type": "marker",
+     "text": "Vienna",
+     "at": [
+      16.37,
+      48.21
+     ],
+     "atWord": "Vienna",
+     "hold": 2.4
+    },
+    {
+     "type": "label",
+     "text": "German-Austria",
+     "at": [
+      14.4,
+      47.4
+     ],
+     "atWord": "small",
+     "hold": 1.8,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "romania",
+   "say": "Next, the neighbours: Transylvania and Bukovina join Romania.",
+   "camera": {
+    "center": [
+     23.8,
+     47.6
+    ],
+    "span": 11.0,
+    "pitch": 54,
+    "yaw": 8,
+    "cut": true
+   },
+   "date": "1918-12-01",
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/austria-hungary-1918/art/bg-mountains.jpg",
+     "focus": "50% 45%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.24,
+     "atWord": "Next,"
+    },
+    {
+     "type": "chapter",
+     "text": "the neighbours",
+     "atWord": "Next,"
+    },
+    {
+     "type": "declare",
+     "id": "RO",
+     "noLabel": true,
+     "color": "#F2994A",
+     "quiet": false,
+     "count": true,
+     "atWord": "Transylvania"
+    },
+    {
+     "type": "label",
+     "text": "→ Romania",
+     "at": [
+      24.6,
+      46.4
+     ],
+     "atWord": "Romania.",
+     "hold": 1.6,
+     "plate": true
+    },
+    {
+     "type": "marker",
+     "text": "Bukovina",
+     "at": [
+      25.6,
+      48.0
+     ],
+     "atWord": "Bukovina",
+     "hold": 1.4
+    }
+   ]
+  },
+  {
+   "id": "italy",
+   "say": "South Tyrol and Trieste go to Italy. Galicia ends up in Poland.",
+   "camera": {
+    "center": [
+     17.6,
+     48.0
+    ],
+    "span": 14.0,
+    "pitch": 52,
+    "yaw": -6,
+    "cut": true
+   },
+   "date": "1919",
+   "actions": [
+    {
+     "type": "declare",
+     "id": "IT",
+     "noLabel": true,
+     "color": "#7FC86B",
+     "quiet": false,
+     "count": true,
+     "atWord": "South"
+    },
+    {
+     "type": "marker",
+     "text": "South Tyrol",
+     "at": [
+      11.35,
+      46.6
+     ],
+     "atWord": "South",
+     "hold": 1.6
+    },
+    {
+     "type": "marker",
+     "text": "Trieste",
+     "at": [
+      13.77,
+      45.65
+     ],
+     "atWord": "Trieste",
+     "hold": 1.4
+    },
+    {
+     "type": "declare",
+     "id": "PL",
+     "noLabel": true,
+     "color": "#F28482",
+     "quiet": false,
+     "count": true,
+     "atWord": "Galicia"
+    },
+    {
+     "type": "label",
+     "text": "Galicia → Poland",
+     "at": [
+      22.3,
+      49.9
+     ],
+     "atWord": "Galicia",
+     "hold": 1.6,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "seven",
+   "say": "By {1920|nineteen twenty}, the empire's land is split among seven states.",
+   "camera": {
+    "center": [
+     17.6,
+     47.2
+    ],
+    "span": 15.5,
+    "pitch": 56,
+    "yaw": -6,
+    "cut": true
+   },
+   "date": "1920",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "seven states",
+     "atWord": "split"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "AT",
+      "HU",
+      "CS",
+      "YU",
+      "RO",
+      "PL",
+      "IT"
+     ],
+     "atWord": "split"
+    },
+    {
+     "type": "bigNumber",
+     "value": 7,
+     "suffix": " states",
+     "label": "on the empire's 1914 land · treaties of 1919–20",
+     "y": 960,
+     "atWord": "seven",
+     "hold": 1.8,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "id": "shares",
+   "say": "Austria keeps an eighth of it. Hungary, a seventh.",
+   "camera": {
+    "center": [
+     17.6,
+     47.2
+    ],
+    "span": 15.5,
+    "pitch": 56,
+    "yaw": 4
+   },
+   "actions": [
+    {
+     "type": "pulse",
+     "ids": [
+      "AT"
+     ],
+     "atWord": "Austria"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "HU"
+     ],
+     "atWord": "Hungary,"
+    },
+    {
+     "type": "label",
+     "text": "≈ 1/8 · our calc.",
+     "at": [
+      14.2,
+      47.5
+     ],
+     "atWord": "eighth",
+     "hold": 1.4,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "≈ 1/7 · our calc.",
+     "at": [
+      19.4,
+      46.9
+     ],
+     "atWord": "seventh.",
+     "hold": 1.0,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "vienna",
+   "say": "Vienna goes from fifty-one million people to six and a half.",
+   "camera": {
+    "center": [
+     17.6,
+     47.2
+    ],
+    "span": 15.5,
+    "pitch": 56,
+    "yaw": -4
+   },
+   "actions": [
+    {
+     "type": "marker",
+     "text": "Vienna",
+     "at": [
+      16.37,
+      48.21
+     ],
+     "atWord": "Vienna",
+     "hold": 3.0
+    },
+    {
+     "type": "conceal",
+     "ids": [
+      "HU",
+      "CS",
+      "YU",
+      "RO",
+      "PL",
+      "IT"
+     ],
+     "atWord": "fifty-one"
+    },
+    {
+     "type": "callout",
+     "text": "51 M → 6.5 M",
+     "sub": "people ruled from Vienna · 1910 → 1923",
+     "size": 60,
+     "y": 1010,
+     "atWord": "fifty-one",
+     "hold": 1.9
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "say": "It all fell apart in",
+   "camera": {
+    "center": [
+     17.6,
+     47.2
+    ],
+    "span": 15.5,
+    "pitch": 56
+   },
+   "hideDate": true,
+   "hideTimeline": true,
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/austria-hungary-1918/art/bg-vienna.jpg",
+     "focus": "50% 35%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.24,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "AT",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "HU",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "CS",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "YU",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "RO",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "PL",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "IT",
+     "noLabel": true,
+     "color": "#D9A441",
+     "quiet": true,
+     "count": false,
+     "atWord": "It"
+    },
+    {
+     "type": "reveal",
+     "ids": [
+      "HU",
+      "CS",
+      "YU",
+      "RO",
+      "PL",
+      "IT"
+     ],
+     "atWord": "It"
+    },
+    {
+     "type": "label",
+     "text": "Austria-Hungary",
+     "at": [
+      17.5,
+      47.6
+     ],
+     "atWord": "It",
+     "hold": 2.0,
+     "plate": true
+    },
+    {
+     "type": "callout",
+     "text": "51 MILLION PEOPLE",
+     "sub": "more than the UK in 1911 · 1910 census",
+     "size": 60,
+     "y": 1010,
+     "atWord": "It",
+     "hold": 1.4
+    }
+   ]
+  }
+ ]
+}
