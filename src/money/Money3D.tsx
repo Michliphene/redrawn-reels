@@ -4,7 +4,7 @@ import * as THREE from 'three';
 import { schedule } from '../lib/schedule';
 import type { Timings } from '../lib/types';
 import { FPS, SAFE, ZONES } from '../studio/tokens';
-import { seriesOf, type SeriesDef } from '../studio/series';
+import { seriesOf, type SeriesDef, type Look } from '../studio/series';
 import { loadFonts } from '../studio/fonts';
 import { drift, ease, hit, hop, life, pop, ramp, shade } from '../studio/motion';
 import { fitShot, lerpShot, makeCamera, projector, shotAt, type Rect, type Shot, type ShotKey, type Vec3 } from '../studio/three/rig';
@@ -29,7 +29,7 @@ import { PRODUCTS } from './props3d';
 type A = { type: string; t: number; beat: string; [k: string]: any };
 type Seg = { id: string; from: number; to: number; kicker?: string };
 type StationProps = { t: number; acts: A[]; def: any; ox: number; from: number; series: SeriesDef };
-export type Money3DProps = { episodeId: string; spec?: any; timings?: Timings; cover?: boolean; guides?: boolean };
+export type Money3DProps = { episodeId: string; spec?: any; timings?: Timings; cover?: boolean; guides?: boolean; look?: Partial<Look> };
 
 const GAP = 22;
 const box = new THREE.BoxGeometry(1, 1, 1);
@@ -259,7 +259,7 @@ const LinesOverlay: React.FC<OverlayProps> = ({ t, acts, series }) => (
 const OVERLAYS: Record<string, React.FC<OverlayProps>> = { product: ProductOverlay, grid: GridOverlay, bars: BarsOverlay, card: CardOverlay, people: PeopleOverlay, lines: LinesOverlay };
 
 /* ------------------------------------------------------------------ composition */
-export const Money3D: React.FC<Money3DProps> = ({ episodeId, spec, timings, cover, guides }) => {
+export const Money3D: React.FC<Money3DProps> = ({ episodeId, spec, timings, cover, guides, look: lookOverride }) => {
   loadFonts();
   const frame = useCurrentFrame();
   const t = frame / FPS;
@@ -323,7 +323,7 @@ export const Money3D: React.FC<Money3DProps> = ({ episodeId, spec, timings, cove
 
   return (
     <AbsoluteFill style={{ background: P.bg }}>
-      <PixelStage look={series.look} camera={cam} bg={P.bg} fog={[shot.dist * 1.25, shot.dist * 3.6]}>
+      <PixelStage look={{ ...series.look, ...lookOverride }} camera={cam} bg={P.bg} fog={[shot.dist * 1.25, shot.dist * 3.6]}>
         <TableLight shot={shot} azimuth={-42} elevation={50} />
         <mesh rotation={[-Math.PI / 2, 0, 0]} position={[shot.target[0], 0, 0]} receiveShadow>
           <planeGeometry args={[900, 900]} />
@@ -370,7 +370,7 @@ export const Money3D: React.FC<Money3DProps> = ({ episodeId, spec, timings, cove
       {/* the source never leaves the screen: it is the promise of the channel */}
       <Mono size={20} color={P.muted} track={0.06} weight={600} style={{ position: 'absolute', left: SAFE.left, top: ZONES.captions.bottom + 6, width: SAFE.railX - SAFE.left, overflow: 'hidden', textOverflow: 'ellipsis' }}>{spec.source}</Mono>
 
-      <Grain amount={series.look.grain} />
+      <Grain amount={lookOverride?.grain ?? series.look.grain} />
       {guides && <Guides />}
       {sfx.map((c, i) => (
         <Sequence key={i} from={Math.max(0, Math.round(c.t * FPS))} durationInFrames={FPS * 3} layout="none"><Audio src={staticFile(`sfx/${c.f}.wav`)} volume={c.v} /></Sequence>

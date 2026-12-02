@@ -39,12 +39,14 @@ const t0 = Date.now();
 const serveUrl = await bundle({ entryPoint: path.join(ROOT, 'src/index.ts'), publicDir: path.join(ROOT, 'public'), onProgress: () => {} });
 const browser = await openBrowser('chrome', { browserExecutable: chrome, chromiumOptions });
 const comp = await selectComposition({ serveUrl, id: composition, inputProps, puppeteerInstance: browser, chromiumOptions, browserExecutable: chrome });
-const files = [];
+const files = [], perFrame = [];
 for (const t of times) {
+  const tf = Date.now();
   const frame = Math.min(comp.durationInFrames - 1, Math.max(0, Math.round(t * FPS)));
   const output = path.join(outDir, `f_${t.toFixed(2).padStart(6, '0')}.jpg`);
   await renderStill({ composition: comp, serveUrl, output, frame, inputProps, scale, imageFormat: 'jpeg', jpegQuality: 88, puppeteerInstance: browser, chromiumOptions, browserExecutable: chrome });
   files.push(output);
+  perFrame.push(Date.now() - tf);
 }
 await browser.close({ silent: true });
 fs.rmSync(serveUrl, { recursive: true, force: true }); // the bundle is a temp folder of a few MB: do not leave one per run
@@ -58,3 +60,6 @@ execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...files.flatMap((f) => ['-i
   '-q:v', '3', sheet], { stdio: 'inherit' });
 console.log(`${files.length} stills (${composition}, ${JSON.stringify(inputProps)}) in ${((Date.now() - t0) / 1000).toFixed(1)}s -> ${path.relative(ROOT, sheet)} [${cols}x${rows}]`);
 console.log(times.map((t) => t.toFixed(2)).join('  '));
+// the first still includes page warm-up (shader compile, fonts): the median of the others is the per-frame cost
+const warm = perFrame.slice(1).sort((a, b) => a - b);
+console.log(`per still: first ${perFrame[0]} ms, median ${warm.length ? warm[warm.length >> 1] : perFrame[0]} ms (scale ${scale})`);

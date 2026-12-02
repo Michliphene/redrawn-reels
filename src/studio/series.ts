@@ -17,6 +17,16 @@ export type Look = {
   /** film grain opacity over the finished frame, 0–1. Off by default in DA 2: the stipple already textures the
    *  picture, and a full-frame noise filter costs render time and bitrate for almost nothing visible. */
   grain: number;
+  /** Optional finish, all off (0) by default so existing episodes render exactly as before.
+   *  shade: the LIGHT on lit surfaces is cut into this many steps per unit (1.0 = an up-facing surface = its exact
+   *  palette colour, which is always a step), with a narrow Bayer stipple at the step transitions only. 0 = smooth light. */
+  shade?: number;
+  /** ink line on creases (two faces meeting at an angle, from a normal pass), 0–1 */
+  crease?: number;
+  /** soft bloom of the brightest pixels (luminance > 0.72), blurred at half of the 1080 master and added on top, 0–1 */
+  glow?: number;
+  /** dotted (1 px out of 2) highlight on faces seen at a grazing angle, 0–1 */
+  rim?: number;
 };
 
 export type SeriesPalette = {

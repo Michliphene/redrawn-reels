@@ -27,6 +27,13 @@ with hard pixels. The finish (`src/studio/look/PixelStage.tsx`) does three thing
 light falloff (distance fog, spotlight) cut into `look.levels` steps and stippled with a 4×4 Bayer matrix;
 a 1-pixel ink line behind every silhouette; an optional scanline. It never touches a flat colour, so palette
 colours stay exact and the file stays cheap to compress. Type, labels and cards are HTML above the canvas.
+Optional finish, all `0` (off) by default so every existing episode renders pixel-identical (checked: PSNR ∞ on
+24 stills): `shade` cuts the LIGHT of lit (Lambert) materials into steps — 1.0 is always a step, so a surface lit
+like the table top keeps its exact palette colour — with a narrow Bayer stipple (±0.13 step) at the transitions only;
+`crease` draws navy ink (`c*0.2 + navy`) where two faces meet (normal pass, dot < 0.6); `rim` dots 1 px out of 2 on
+faces seen edge-on (1 − |n.z| > 0.72, horizontal faces excluded); `glow` blooms pixels above luminance 0.72 on a
+half-resolution target (the canvas then becomes the full 1080×1920 master). Try them on stills without touching
+`series.ts`: `--props '{"look":{"shade":4,"crease":0.9,"glow":0.55,"rim":0.6}}'`.
 Film grain (`look.grain`) is off: a full-frame SVG noise filter multiplied render time by about five on the
 cloud machine (measured) for a texture the stipple already provides.
 
@@ -219,6 +226,7 @@ DA 3 and the old path stays.
 | | Result |
 |---|---|
 | 12 stills + contact sheet at half size | ≈ 45 s |
+| Per frame at render size, current look → full new finish (shade 4, crease .9, glow .55, rim .6) | REDRAWN 1.44 → 1.76 s (1.62 s without glow); RECEIPTS 0.64 → 0.82 s (0.70 s without glow). `px: 4` saves nothing: the HTML layer and the capture dominate, not WebGL |
 | REDRAWN DA 2, 55.8 s reel (`ussr-1991-v2`) | 5 min 43 s, 49 MB at CRF 18 |
 | RECEIPTS DA 2, 46.1 s reel (`costco-hotdog-v2`) | 3 min 4 s, 41 MB (14 min 42 s with film grain on) |
 | DA 1 re-render after the refactor vs the original code | SSIM 0.99, PSNR 44 dB: only text anti-aliasing differs (software-GL setting) |

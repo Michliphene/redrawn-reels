@@ -5,7 +5,7 @@ import type { EpisodeProps } from '../lib/types';
 import { schedule } from '../lib/schedule';
 import { applySkin, setPalette } from '../lib/theme';
 import { FPS, ZONES, SAFE } from '../studio/tokens';
-import { seriesOf } from '../studio/series';
+import { seriesOf, type Look } from '../studio/series';
 import { FONT, loadFonts } from '../studio/fonts';
 import { drift, ease, ramp, shake } from '../studio/motion';
 import { lerpShot, makeCamera, projector, shotAt, type Shot, type ShotKey } from '../studio/three/rig';
@@ -34,7 +34,7 @@ import { Stickers, Pointers } from '../components/Stickers';
  * Optional v2 fields of episode.json: `da: 2`, `whisper` (quiet line under the title), `keywords` (caption
  * words to highlight), `world: {center, thickness}`, and on a camera: `pitch`, `yaw`, `fov`, `roll`, `cut`.
  */
-export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; cover?: boolean; guides?: boolean }> = ({ episodeId, spec, timings, geo, credits, lottieKeys, cover, guides }) => {
+export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; cover?: boolean; guides?: boolean; look?: Partial<Look> }> = ({ episodeId, spec, timings, geo, credits, lottieKeys, cover, guides, look: lookOverride }) => {
   loadFonts();
   const frame = useCurrentFrame();
   const t = frame / FPS;
@@ -98,7 +98,7 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
 
   return (
     <AbsoluteFill style={{ background: pal.bg }}>
-      <PixelStage look={series.look} camera={cam} bg={pal.bg} fog={[shot.dist * 1.12, shot.dist * 3.1]}>
+      <PixelStage look={{ ...series.look, ...lookOverride }} camera={cam} bg={pal.bg} fog={[shot.dist * 1.12, shot.dist * 3.1]}>
         <TableLight shot={shot} />
         <Map3D world={world} geo={geo!} t={t} actions={sched.actions} pal={pal} shot={shot} lift={lift} />
         <Units3D groups={groups} t={t} />
@@ -125,7 +125,7 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
       {!beat?.hideDate && <DateBlock dates={sched.dates} chapters={beat?.hideChapter ? [] : chapters} t={t} series={series} opacity={headO} />}
       {!cover && <Captions timings={timings!} t={t} accent={pal.accent} ink={pal.ink} keywords={sx.keywords ?? []} hidden={hidden} />}
 
-      <Grain amount={series.look.grain} />
+      <Grain amount={lookOverride?.grain ?? series.look.grain} />
       {guides && <Guides />}
       <Sfx actions={sched.actions} />
       <Audio src={staticFile(`episodes/${audioId}/voice.wav`)} />
