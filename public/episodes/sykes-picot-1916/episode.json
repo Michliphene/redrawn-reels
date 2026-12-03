@@ -92,30 +92,30 @@
      "id": "SP_BLUE",
      "color": "#4F86E0",
      "opacity": 0.9,
-     "atTime": 0,
-     "hold": 3.0
+     "atTime": -0.6,
+     "hold": 4.0
     },
     {
      "type": "ghost",
      "id": "SP_RED",
      "color": "#F59A9C",
      "opacity": 0.9,
-     "atTime": 0,
-     "hold": 3.0
+     "atTime": -0.6,
+     "hold": 4.0
     },
     {
      "type": "ghost",
      "id": "SP_BROWN",
      "color": "#C9A54A",
      "opacity": 0.9,
-     "atTime": 0,
-     "hold": 3.0
+     "atTime": -0.6,
+     "hold": 4.0
     },
     {
      "type": "ghost",
      "id": "SP_LINES",
-     "atTime": 0,
-     "hold": 3.0
+     "atTime": -0.6,
+     "hold": 4.0
     }
    ],
    "hideTimeline": true
@@ -257,7 +257,7 @@
       32.0
      ],
      "atWord": "B:",
-     "hold": 2.6,
+     "hold": 1.4,
      "size": "xl"
     },
     {
@@ -317,7 +317,7 @@
      "size": 50,
      "y": 1000,
      "atWord": "publish",
-     "hold": 1.6
+     "hold": 0.7
     }
    ]
   },
@@ -390,20 +390,13 @@
       36.34
      ],
      "atWord": "France",
-     "hold": 3.2
+     "hold": 1.6
     },
     {
      "type": "ghost",
      "id": "SP_LINES",
      "atWord": "France",
      "hold": 2.6
-    },
-    {
-     "type": "pulse",
-     "ids": [
-      "IRQ"
-     ],
-     "atWord": "Mosul."
     },
     {
      "type": "label",
@@ -414,7 +407,7 @@
      ],
      "size": "md",
      "atWord": "France",
-     "hold": 2.6
+     "hold": 1.5
     }
    ]
   },

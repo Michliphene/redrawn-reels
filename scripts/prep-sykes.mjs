@@ -96,8 +96,8 @@ const SUBJECT = [
   ['HATAY', 'Alexandretta', hatay, [36.25, 36.35]],
   ['SYR', 'Syria', syr, [38.6, 35.0]],
   ['LBN', 'Lebanon', byId('422'), [35.85, 33.95]],
-  ['PAL', 'Palestine', pal, [34.95, 31.4]],
-  ['TRJ', 'Transjordan', byId('400'), [36.9, 30.9]],
+  ['PAL', 'Palestine', pal, [34.9, 31.6]],
+  ['TRJ', 'Transjordan', byId('400'), [36.9, 30.7]],
   ['IRQ', 'Iraq', byId('368'), [43.6, 33.0]],
 ];
 const SKIP = new Set(['792', '760', '376', '275', '422', '400', '368']);
