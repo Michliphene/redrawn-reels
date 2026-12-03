@@ -7,20 +7,27 @@ No cause of the wars is claimed: they are dated, not explained.
 
 ## Script (as spoken)
 1. One country. How many did it become? Lock your guess.
-2. This is Yugoslavia in 1990: six republics, one federation.
-3. June 1991: Slovenia and Croatia declare independence.
-4. Wars follow: ten days in Slovenia, years in Croatia.
-5. Later that year, Macedonia. Today: North Macedonia.
-6. 1992: Bosnia and Herzegovina. War again, until 1995.
-7. Serbia and Montenegro keep the name Yugoslavia, then split in 2006.
+2. This is Yugoslavia in 1990: six republics, two autonomous provinces, one federation.
+3. June 1991: Slovenia and Croatia declare independence, on the same day (25 June).
+4. Wars follow: ten days in Slovenia, more than four years in Croatia, until 1995.
+5. Later that year, Macedonia. It leaves without a war. Today it's called North Macedonia.
+6. 1992: Bosnia and Herzegovina. War again, until 1995. Its capital, Sarajevo, is under siege for 1,425 days.
+7. Serbia and Montenegro keep the name Yugoslavia. Then, in 2006, Montenegro votes to leave.
 8. Time's up. Three, two, one.
 9. Six. Or seven.
 10. In 2008, Kosovo declares independence. Some countries recognise it. Serbia does not.
-11. The answer depends on who you ask. And it all began as… → (loop) "One country."
+11. The answer still depends on who you ask. And it all began as… → (loop) "One country."
+
+(Lengthened on 3 Dec 2026 to reach the owner's 60 s minimum.)
 
 ## Facts used
 | Claim (screen / voice) | Value | Source / note |
 |---|---|---|
+| "two autonomous provinces" | Yugoslavia "was set up as a federation of six republics"; "two autonomous provinces were established within Serbia: Vojvodina and Kosovo" (powers reduced by Serbia in 1989–90, still in place) | Wikipedia "Breakup of Yugoslavia"; "Timeline of the Yugoslav Wars" |
+| "more than four years in Croatia, until 1995" | war from 1991 (open JNA attacks Sept 1991); Operation Storm, Aug 1995, "effectively ended the war" | Wikipedia "Timeline of the Yugoslav Wars" |
+| Macedonia "leaves without a war" | "Macedonia declares independence. No wars erupted in this area." | Wikipedia "Timeline of the Yugoslav Wars" |
+| Sarajevo "under siege for 1,425 days" | "Lasting from 5 April 1992 to 29 February 1996 (1,425 days)" | Wikipedia "Siege of Sarajevo" |
+| "in 2006, Montenegro votes to leave" | referendum 21 May 2006 (55.5 % yes); Parliament declares independence 3 June 2006 (date block) | Wikipedia "Independence Day (Montenegro)" |
 | Six republics, one federation (+ two autonomous provinces in Serbia: Vojvodina, Kosovo) | 1990 | Wikipedia "Breakup of Yugoslavia" ("a federation of six republics") |
 | Slovenia and Croatia declare independence | 25 Jun 1991 (date block) | history.state.gov Milestones; Britannica "The third Yugoslavia"; Wikipedia |
 | "ten days in Slovenia" | Ten-Day War, 27 Jun – 7 Jul 1991 | Wikipedia "Ten-Day War"; Britannica |

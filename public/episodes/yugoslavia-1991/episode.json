@@ -87,7 +87,7 @@
   },
   {
    "id": "yugo",
-   "say": "This is Yugoslavia in {1990|nineteen ninety}: six republics, one federation.",
+   "say": "This is Yugoslavia in {1990|nineteen ninety}: six republics, two autonomous provinces, one federation.",
    "camera": {
     "fit": "FOCUS",
     "pad": 0.08,
@@ -128,7 +128,7 @@
   },
   {
    "id": "first",
-   "say": "June {1991|nineteen ninety-one}: Slovenia and Croatia declare independence.",
+   "say": "June {1991|nineteen ninety-one}: Slovenia and Croatia declare independence, on the same day.",
    "camera": {
     "center": [
      15.6,
@@ -169,7 +169,7 @@
   },
   {
    "id": "war",
-   "say": "Wars follow: ten days in Slovenia, years in Croatia.",
+   "say": "Wars follow: ten days in Slovenia, more than four years in Croatia, until {1995|nineteen ninety-five}.",
    "camera": {
     "center": [
      16.2,
@@ -204,7 +204,7 @@
   },
   {
    "id": "mkd",
-   "say": "Later that year, Macedonia. Today: North Macedonia.",
+   "say": "Later that year, Macedonia. It leaves without a war. Today it's called North Macedonia.",
    "camera": {
     "center": [
      21.4,
@@ -247,7 +247,7 @@
   },
   {
    "id": "bih",
-   "say": "{1992|nineteen ninety-two}: Bosnia and Herzegovina. War again, until {1995|nineteen ninety-five}.",
+   "say": "{1992|Nineteen ninety-two}: Bosnia and Herzegovina. War again, until {1995|nineteen ninety-five}. Its capital, Sarajevo, is under siege for {1,425|fourteen hundred and twenty-five} days.",
    "camera": {
     "center": [
      17.9,
@@ -283,12 +283,32 @@
      "atWord": "Herzegovina.",
      "hold": 1.2,
      "dur": 0.4
+    },
+    {
+     "type": "bigNumber",
+     "value": 1425,
+     "label": "DAYS UNDER SIEGE · SARAJEVO",
+     "dur": 0.9,
+     "hold": 2.0,
+     "y": 900,
+     "atWord": "1,425"
+    },
+    {
+     "type": "label",
+     "text": "Sarajevo",
+     "at": [
+      18.41,
+      43.86
+     ],
+     "size": "md",
+     "atWord": "Sarajevo,",
+     "hold": 2.4
     }
    ]
   },
   {
    "id": "fry",
-   "say": "Serbia and Montenegro keep the name Yugoslavia, then split in {2006|two thousand six}.",
+   "say": "Serbia and Montenegro keep the name Yugoslavia. Then, in {2006|two thousand six}, Montenegro votes to leave.",
    "camera": {
     "center": [
      20.2,
@@ -311,17 +331,17 @@
       "SRB_FULL",
       "MNE"
      ],
-     "atWord": "Yugoslavia,"
+     "atWord": "Yugoslavia."
     },
     {
      "type": "date",
      "date": "2006-06-03",
-     "atWord": "split"
+     "atWord": "leave."
     },
     {
      "type": "declare",
      "id": "MNE",
-     "atWord": "split"
+     "atWord": "leave."
     },
     {
      "type": "declare",
@@ -527,7 +547,7 @@
   },
   {
    "id": "loop",
-   "say": "The answer depends on who you ask. And it all began as…",
+   "say": "The answer still depends on who you ask. And it all began as…",
    "camera": {
     "fit": "FOCUS",
     "pad": 0.12,
