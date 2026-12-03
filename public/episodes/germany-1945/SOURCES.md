@@ -10,11 +10,15 @@ Format A (explainer). No cause of the division is claimed: the script sequences 
 4. Millions of Germans there flee or are expelled.
 5. The rest is cut into four zones: American, British, French and Soviet.
 6. Berlin sits deep inside the Soviet zone. It's split four ways too.
-7. In 1949, the three western zones become West Germany. The Soviet zone becomes East Germany.
-8. 1961. East Germany walls off West Berlin.
-9. 1989. The wall opens.
-10. October 3rd, 1990: East Germany joins the West.
-11. Reunited, after 41 years as… → (loop) "One country. Two Germanys."
+7. 1948. The Soviets block every road and railway into West Berlin. For eleven months, Western planes fly in food and coal.
+8. In 1949, the three western zones become West Germany. The Soviet zone becomes East Germany.
+9. By 1961, about 3.5 million East Germans have left for the West.
+10. That August, East Germany walls off West Berlin: over 150 kilometres around the city.
+11. 1989. After 28 years, the wall opens.
+12. Less than a year later, on October 3rd, 1990, East Germany joins the West.
+13. Reunited, after 41 years as… → (loop) "One country. Two Germanys."
+
+(Lengthened on 3 Dec 2026 to reach the owner's 60 s minimum.)
 
 ## Facts used
 | Claim (screen / voice) | Value | Source / note |
@@ -28,6 +32,11 @@ Format A (explainer). No cause of the division is claimed: the script sequences 
 | Berlin inside the Soviet zone, four sectors | — | EBSCO ("Berlin, which lay with the Soviet sector, was divided in turn into four occupation sectors") |
 | West Germany founded | 23 May 1949 (Basic Law) | History.com "Federal Republic of Germany is established"; EBSCO "Germany splits into two republics" |
 | East Germany founded | 7 Oct 1949 | Wikipedia "East Germany"; History.com ("In October 1949…") |
+| Berlin blockade | Soviet forces block rail, road and water access to West Berlin from 24 Jun 1948; lifted 12 May 1949 ("11-month blockade"); the US and UK airlift food and fuel, coal over two-thirds of the tonnage → "eleven months", callout "June 1948 – May 1949" | history.state.gov Milestones "Berlin Airlift"; History.com "Soviet Union lifts its 11-month blockade against West Berlin" (state.gov also says 11 May once: month only on screen) |
+| "about 3.5 million East Germans have left for the West" by 1961 | "The 3.5 million East Germans who had left by 1961 totalled approximately 20% of the entire East German population" | Wikipedia "Berlin Wall" |
+| "over 150 kilometres around the city" | border around West Berlin 155 km (infobox) / 156 km (body, table) → "over 150" | Wikipedia "Berlin Wall" |
+| "After 28 years" | 13 Aug 1961 → 9 Nov 1989 = 28 years (our calculation) | dates above |
+| "Less than a year later" | 9 Nov 1989 → 3 Oct 1990 ≈ 11 months (our calculation) | dates above |
 | Wall | construction begins 13 Aug 1961, built by East Germany | Wikipedia "Berlin Wall" |
 | Wall opens | 9 Nov 1989: the GDR announces that its citizens may cross; demolition 1990–94 | Wikipedia "Berlin Wall" |
 | Reunification | 3 Oct 1990: the GDR accedes to the Federal Republic ("joins the West") | Wikipedia "German reunification" |
@@ -66,6 +75,8 @@ Format A (explainer). No cause of the division is claimed: the script sequences 
 - Wikipedia, Oder–Neisse line: https://en.wikipedia.org/wiki/Oder%E2%80%93Neisse_line
 - Potsdam Conference documents (FRUS): https://history.state.gov/historicaldocuments/frus1945Berlinv01/d513
 - Wikipedia, Potsdam Agreement: https://en.wikipedia.org/wiki/Potsdam_Agreement
+- history.state.gov, Berlin Airlift: https://history.state.gov/milestones/1945-1952/berlin-airlift
+- History.com, Berlin blockade lifted: https://www.history.com/this-day-in-history/berlin-blockade-lifted
 - Wikipedia, Berlin Wall: https://en.wikipedia.org/wiki/Berlin_Wall
 - Wikipedia, German reunification: https://en.wikipedia.org/wiki/German_reunification
 - Wikipedia, East Germany: https://en.wikipedia.org/wiki/East_Germany
