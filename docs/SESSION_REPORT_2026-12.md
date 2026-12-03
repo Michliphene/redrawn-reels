@@ -79,3 +79,16 @@ Raffinerie de Trainer achetée en 2012 (communiqué Delta du 30 avril 2012).
 - **npm test** : les cue sheets réservées à raea faisaient échouer le pré-vol ; elles passent maintenant en
   avertissements (`renderer: "raea/…"`).
 - Le time-box raea (optionnel) n'a pas été fait : la compilation cloud de raea échoue déjà sur ce repo (connu).
+
+## Suite du 3 décembre (réponses d'Ilias)
+- **Durée : 60 s minimum** (STUDIO.md §12 l'emporte). Scripts allongés et sourcés : germany-1945 (blocus de Berlin,
+  3,5 millions de départs, mur de plus de 150 km), yugoslavia-1991 (deux provinces autonomes, siège de Sarajevo
+  1 425 jours, vote du Monténégro), austria-hungary-1918 (51 millions d'habitants, manifeste du 16 oct., 11 nov.,
+  64 % de la population), ireland-1921 (lettre de Lloyd George de 1916, rapport publié en 1969, frontière extérieure
+  de l'UE), airline-100 (82 $ sur 100 viennent des billets, moins de 30 $ de profit par client), sykes-picot-1916 et
+  partition-1947 (nouvelle voix nécessaire : les vidéos de 55 et 52 s rendues plus tôt sont trop courtes).
+  Les remasters gardent leur voix d'origine (54–56 s) : sous la règle, à réécrire si on les veut.
+- Verdict « Partly true » (Irlande) : validé.
+- Remasters : pas de passe d'agents ni de kit (réponse « non »).
+- Live Nation : déjà posté par Ilias ; le dernier reel posté est Ferrari.
+- Portraits Sykes, Picot, Radcliffe : rien sur le PC, et Commons est bloqué depuis le cloud comme depuis le PC.
