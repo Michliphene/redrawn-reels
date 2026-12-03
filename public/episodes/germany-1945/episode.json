@@ -1,0 +1,588 @@
+{
+ "id": "germany-1945",
+ "episode": 13,
+ "series": "REDRAWN",
+ "seriesId": "redrawn",
+ "da": 2,
+ "title": "How Germany split in two",
+ "whisper": "and came back together",
+ "format": "explainer",
+ "data": "data/germany1945.geojson",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "respell": {},
+  "kokoro_fallback": {
+   "voice": "am_michael",
+   "speed": 1.12
+  },
+  "maxPause": 0.28
+ },
+ "timeline": {
+  "from": "1945-01-01",
+  "to": "1991-01-01",
+  "step": 5
+ },
+ "palette": {
+  "start": "#C9A54A",
+  "startStroke": "#E3C676",
+  "ids": {
+   "Z_US": "#4F86E0",
+   "Z_UK": "#3B6CC4",
+   "Z_FR": "#78A6F0",
+   "SAAR": "#78A6F0",
+   "Z_SU": "#D9534F",
+   "BERLIN_W": "#4F86E0",
+   "BERLIN_E": "#D9534F",
+   "LOST_PL": "#E9E2D0",
+   "LOST_SU": "#8E3A3A"
+  },
+  "static": {}
+ },
+ "counter": false,
+ "legend": false,
+ "keywords": [
+  "Germany",
+  "Germanys",
+  "Poland",
+  "Soviet",
+  "American",
+  "British",
+  "French",
+  "Berlin",
+  "wall",
+  "West",
+  "East",
+  "Oder",
+  "Neisse"
+ ],
+ "beats": [
+  {
+   "id": "hook",
+   "say": "One country. Two Germanys.",
+   "camera": {
+    "center": [
+     12.4,
+     51.2
+    ],
+    "span": 11.5
+   },
+   "date": null,
+   "hideTimeline": true,
+   "actions": [
+    {
+     "type": "ghost",
+     "id": "IGB",
+     "color": "#FFC94D",
+     "atTime": 0,
+     "hold": 3.0,
+     "opacity": 1
+    },
+    {
+     "type": "label",
+     "text": "41 years",
+     "at": [
+      10.6,
+      47.0
+     ],
+     "size": "xl",
+     "atTime": 0,
+     "hold": 2.6
+    },
+    {
+     "type": "label",
+     "text": "1949–1990",
+     "at": [
+      10.6,
+      46.2
+     ],
+     "size": "md",
+     "atTime": 0,
+     "hold": 2.6
+    }
+   ]
+  },
+  {
+   "id": "surrender",
+   "say": "May {1945|nineteen forty-five}. Germany surrenders, and the winners take it apart.",
+   "camera": {
+    "center": [
+     14.0,
+     51.6
+    ],
+    "span": 15,
+    "pitch": 52,
+    "yaw": -6
+   },
+   "date": "1945-05-08",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "flag",
+     "text": "The surrender"
+    },
+    {
+     "type": "label",
+     "text": "GERMANY · 1937 BORDERS",
+     "at": [
+      13.2,
+      50.6
+     ],
+     "size": "md",
+     "atWord": "Germany",
+     "hold": 2.4
+    }
+   ]
+  },
+  {
+   "id": "east",
+   "say": "First, the east. The land past the Oder and Neisse rivers goes to Poland, and a slice to the Soviet Union.",
+   "camera": {
+    "center": [
+     16.6,
+     52.6
+    ],
+    "span": 12,
+    "pitch": 48,
+    "yaw": 8
+   },
+   "date": "1945-08-02",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "world_map",
+     "text": "The east"
+    },
+    {
+     "type": "region",
+     "text": "ODER–NEISSE",
+     "at": [
+      14.6,
+      52.0
+     ],
+     "atWord": "Oder",
+     "hold": 2.4
+    },
+    {
+     "type": "declare",
+     "id": "LOST_PL",
+     "atWord": "Poland,",
+     "flag": "pl"
+    },
+    {
+     "type": "declare",
+     "id": "LOST_SU",
+     "atWord": "Soviet",
+     "flag": "su"
+    }
+   ]
+  },
+  {
+   "id": "expel",
+   "say": "Millions of Germans there flee or are expelled.",
+   "camera": {
+    "center": [
+     16.2,
+     52.3
+    ],
+    "span": 10,
+    "pitch": 42,
+    "yaw": -4
+   },
+   "date": "1945",
+   "actions": [
+    {
+     "type": "units",
+     "kind": "crowd",
+     "at": [
+      16.5,
+      52.2
+     ],
+     "count": 16,
+     "spread": 120,
+     "size": 42,
+     "atWord": "Millions",
+     "hold": 3.2,
+     "offset": [
+      -190,
+      10
+     ]
+    },
+    {
+     "type": "label",
+     "text": "estimates vary",
+     "at": [
+      16.6,
+      50.3
+     ],
+     "size": "md",
+     "atWord": "flee",
+     "hold": 2.0
+    }
+   ]
+  },
+  {
+   "id": "zones",
+   "say": "The rest is cut into four zones: American, British, French and Soviet.",
+   "camera": {
+    "center": [
+     10.6,
+     51.2
+    ],
+    "span": 10.5,
+    "pitch": 54,
+    "yaw": 4
+   },
+   "date": "1945",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "scroll",
+     "text": "Four zones"
+    },
+    {
+     "type": "declare",
+     "id": "Z_US",
+     "atWord": "American,",
+     "flag": "us-48"
+    },
+    {
+     "type": "declare",
+     "id": "Z_UK",
+     "atWord": "British,",
+     "flag": "gb"
+    },
+    {
+     "type": "declare",
+     "id": "Z_FR",
+     "atWord": "French",
+     "flag": "fr"
+    },
+    {
+     "type": "declare",
+     "id": "SAAR",
+     "atWord": "French",
+     "noLabel": true
+    },
+    {
+     "type": "declare",
+     "id": "Z_SU",
+     "atWord": "Soviet.",
+     "flag": "su"
+    }
+   ]
+  },
+  {
+   "id": "berlin",
+   "say": "Berlin sits deep inside the Soviet zone. It's split four ways too.",
+   "camera": {
+    "center": [
+     13.3,
+     52.5
+    ],
+    "span": 2.4,
+    "pitch": 46,
+    "yaw": -10,
+    "cut": true
+   },
+   "date": "1945-07",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "cityscape",
+     "text": "Berlin"
+    },
+    {
+     "type": "label",
+     "text": "BERLIN",
+     "at": [
+      13.38,
+      52.78
+     ],
+     "size": "md",
+     "atWord": "Berlin",
+     "hold": 2.0
+    },
+    {
+     "type": "declare",
+     "id": "BERLIN_W",
+     "atWord": "split",
+     "noLabel": true
+    },
+    {
+     "type": "declare",
+     "id": "BERLIN_E",
+     "atWord": "four",
+     "noLabel": true
+    },
+    {
+     "type": "label",
+     "text": "3 western sectors",
+     "at": [
+      13.05,
+      52.25
+     ],
+     "size": "md",
+     "atWord": "four",
+     "hold": 2.2
+    },
+    {
+     "type": "label",
+     "text": "Soviet sector",
+     "at": [
+      13.75,
+      52.35
+     ],
+     "size": "md",
+     "atWord": "too.",
+     "hold": 1.8
+    }
+   ]
+  },
+  {
+   "id": "two",
+   "say": "In {1949|nineteen forty-nine}, the three western zones become West Germany. The Soviet zone becomes East Germany.",
+   "camera": {
+    "center": [
+     10.9,
+     51.2
+    ],
+    "span": 10.5,
+    "pitch": 56,
+    "yaw": 0
+   },
+   "date": "1949-05-23",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "flag",
+     "text": "Two states"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "Z_US",
+      "Z_UK",
+      "Z_FR",
+      "SAAR"
+     ],
+     "atWord": "western"
+    },
+    {
+     "type": "label",
+     "text": "WEST GERMANY",
+     "at": [
+      8.9,
+      50.6
+     ],
+     "size": "md",
+     "atWord": "West",
+     "hold": 2.6
+    },
+    {
+     "type": "date",
+     "date": "1949-10-07",
+     "atWord": "Soviet"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "Z_SU"
+     ],
+     "atWord": "East"
+    },
+    {
+     "type": "label",
+     "text": "EAST GERMANY",
+     "at": [
+      12.6,
+      51.6
+     ],
+     "size": "md",
+     "atWord": "East",
+     "hold": 2.2
+    },
+    {
+     "type": "ghost",
+     "id": "IGB",
+     "color": "#FFC94D",
+     "atWord": "East",
+     "hold": 2.4,
+     "opacity": 1
+    }
+   ]
+  },
+  {
+   "id": "wall",
+   "say": "{1961|nineteen sixty-one}. East Germany walls off West Berlin.",
+   "camera": {
+    "center": [
+     13.3,
+     52.5
+    ],
+    "span": 1.6,
+    "pitch": 40,
+    "yaw": 12,
+    "cut": true
+   },
+   "date": "1961-08-13",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "crossed_swords",
+     "text": "The wall"
+    },
+    {
+     "type": "shake",
+     "amount": 5,
+     "atWord": "walls"
+    },
+    {
+     "type": "ghost",
+     "id": "WALL",
+     "color": "#FFC94D",
+     "atWord": "walls",
+     "hold": 5.5,
+     "opacity": 1
+    },
+    {
+     "type": "label",
+     "text": "WEST BERLIN",
+     "at": [
+      13.22,
+      52.47
+     ],
+     "size": "md",
+     "atWord": "West",
+     "hold": 1.8
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "say": "{1989|nineteen eighty-nine}. The wall opens.",
+   "camera": {
+    "center": [
+     13.3,
+     52.5
+    ],
+    "span": 2.2,
+    "pitch": 44,
+    "yaw": -6
+   },
+   "date": "1989-11-09",
+   "actions": [
+    {
+     "type": "units",
+     "kind": "crowd",
+     "at": [
+      13.42,
+      52.52
+     ],
+     "count": 14,
+     "spread": 90,
+     "size": 40,
+     "atWord": "opens.",
+     "hold": 2.4,
+     "offset": [
+      -140,
+      0
+     ]
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "BERLIN_W",
+      "BERLIN_E"
+     ],
+     "atWord": "opens."
+    }
+   ]
+  },
+  {
+   "id": "unite",
+   "say": "October 3rd, {1990|nineteen ninety}: East Germany joins the West.",
+   "camera": {
+    "fit": "FOCUS",
+    "pad": 0.1,
+    "pitch": 56
+   },
+   "date": "1990-10-03",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "flag",
+     "text": "One state"
+    },
+    {
+     "type": "recolor",
+     "ids": [
+      "Z_US",
+      "Z_UK",
+      "Z_FR",
+      "SAAR",
+      "Z_SU",
+      "BERLIN_W",
+      "BERLIN_E"
+     ],
+     "atWord": "joins"
+    },
+    {
+     "type": "label",
+     "text": "ONE GERMANY",
+     "at": [
+      10.4,
+      51.0
+     ],
+     "size": "xl",
+     "atWord": "West.",
+     "hold": 1.8
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "say": "Reunited, after {41|forty-one} years as…",
+   "camera": {
+    "center": [
+     14.0,
+     51.6
+    ],
+    "span": 14,
+    "pitch": 50
+   },
+   "date": null,
+   "hideDate": true,
+   "actions": [
+    {
+     "type": "label",
+     "text": "GERMANY",
+     "at": [
+      10.4,
+      51.0
+     ],
+     "size": "xl",
+     "atWord": "Reunited,",
+     "hold": 2.0
+    },
+    {
+     "type": "ghost",
+     "id": "IGB",
+     "color": "#FFC94D",
+     "atWord": "as…",
+     "hold": 1.4,
+     "opacity": 0.9
+    }
+   ]
+  }
+ ]
+}
