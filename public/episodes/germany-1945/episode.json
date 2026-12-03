@@ -71,10 +71,11 @@
    "say": "One country. Two Germanys.",
    "camera": {
     "center": [
-     12.4,
-     51.2
+     11.2,
+     51.0
     ],
-    "span": 11.5
+    "span": 12,
+    "pitch": 58
    },
    "date": null,
    "hideTimeline": true,
@@ -83,31 +84,18 @@
      "type": "ghost",
      "id": "IGB",
      "color": "#FFC94D",
-     "atTime": 0,
-     "hold": 3.0,
+     "atTime": -0.6,
+     "hold": 3.6,
      "opacity": 1
     },
     {
-     "type": "label",
-     "text": "41 years",
-     "at": [
-      10.6,
-      47.0
-     ],
-     "size": "xl",
+     "type": "callout",
+     "text": "41 years apart",
+     "sub": "1949–1990",
+     "size": 64,
+     "y": 1010,
      "atTime": 0,
-     "hold": 2.6
-    },
-    {
-     "type": "label",
-     "text": "1949–1990",
-     "at": [
-      10.6,
-      46.2
-     ],
-     "size": "md",
-     "atTime": 0,
-     "hold": 2.6
+     "hold": 2.8
     }
    ]
   },
@@ -286,11 +274,11 @@
    "say": "Berlin sits deep inside the Soviet zone. It's split four ways too.",
    "camera": {
     "center": [
-     13.3,
-     52.5
+     13.35,
+     52.45
     ],
-    "span": 2.4,
-    "pitch": 46,
+    "span": 4.2,
+    "pitch": 52,
     "yaw": -10,
     "cut": true
    },
@@ -305,8 +293,8 @@
      "type": "label",
      "text": "BERLIN",
      "at": [
-      13.38,
-      52.78
+      13.4,
+      53.05
      ],
      "size": "md",
      "atWord": "Berlin",
@@ -328,8 +316,8 @@
      "type": "label",
      "text": "3 western sectors",
      "at": [
-      13.05,
-      52.25
+      12.6,
+      52.0
      ],
      "size": "md",
      "atWord": "four",
@@ -339,8 +327,8 @@
      "type": "label",
      "text": "Soviet sector",
      "at": [
-      13.75,
-      52.35
+      14.1,
+      52.25
      ],
      "size": "md",
      "atWord": "too.",
@@ -427,10 +415,10 @@
    "camera": {
     "center": [
      13.3,
-     52.5
+     52.48
     ],
-    "span": 1.6,
-    "pitch": 40,
+    "span": 2.6,
+    "pitch": 48,
     "yaw": 12,
     "cut": true
    },
@@ -472,11 +460,11 @@
    "say": "{1989|nineteen eighty-nine}. The wall opens.",
    "camera": {
     "center": [
-     13.3,
-     52.5
+     13.35,
+     52.48
     ],
-    "span": 2.2,
-    "pitch": 44,
+    "span": 3.2,
+    "pitch": 50,
     "yaw": -6
    },
    "date": "1989-11-09",
