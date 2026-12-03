@@ -1,0 +1,118 @@
+{
+ "id": "scent-008-noseblind",
+ "seriesId": "scent",
+ "series": "SILLAGE",
+ "episode": 8,
+ "da": 2,
+ "composition": "Episode",
+ "title": "Your nose quit first",
+ "whisper": "a minute to lose half, two weeks to get it back",
+ "data": "data/scent-001-bottle.geojson",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "respell": {},
+  "kokoro_fallback": {
+   "voice": "am_michael",
+   "speed": 1.12
+  },
+  "maxPause": 0.28
+ },
+ "timeline": {
+  "from": "2018-01-01",
+  "to": "2026-01-01"
+ },
+ "counter": false,
+ "legend": false,
+ "renderedWith": "raea/sillage-008-noseblind on raea/sillage-kit",
+ "keywords": [],
+ "palette": {
+  "start": "#5A3646",
+  "startStroke": "#8A5A6E",
+  "ids": {
+   "FRA": "#EADBB0",
+   "BGR": "#E68FA8",
+   "TUR": "#E68FA8",
+   "HTI": "#93A86C",
+   "MDG": "#C29A6B",
+   "IDN": "#8C6444"
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "say": "You spray your perfume. Minutes later, you can barely smell it. Everyone around you still can.",
+   "actions": []
+  },
+  {
+   "id": "adapt",
+   "say": "Your perfume didn't fade. Your nose did. Scientists call it olfactory adaptation.",
+   "actions": []
+  },
+  {
+   "id": "guess",
+   "say": "So. How fast does your nose start tuning it out? Three. Two. One.",
+   "actions": []
+  },
+  {
+   "id": "answer",
+   "say": "One odor scientist puts it at about half the intensity, gone in the first minute.",
+   "actions": []
+  },
+  {
+   "id": "how",
+   "say": "First, the receptors in your nose stop firing. Then your brain filters out the rest.",
+   "actions": []
+  },
+  {
+   "id": "change",
+   "say": "Because your nose isn't built to follow a smell. It's built to catch a new one. Like leaking gas. Or something burning.",
+   "actions": []
+  },
+  {
+   "id": "steady",
+   "say": "A smell that never changes means nothing is wrong. So it gets switched off.",
+   "actions": []
+  },
+  {
+   "id": "twenty",
+   "say": "In one study, twenty minutes was plenty to adapt.",
+   "actions": []
+  },
+  {
+   "id": "sleep",
+   "say": "In another, people slept next to the same scent for two weeks. Some ended up needing four times the dose to notice it.",
+   "actions": []
+  },
+  {
+   "id": "back",
+   "say": "Once it was gone, it took about two weeks for their noses to come back.",
+   "actions": []
+  },
+  {
+   "id": "spray",
+   "say": "That's how you end up spraying more. Your nose adjusted. Everyone else didn't.",
+   "actions": []
+  },
+  {
+   "id": "coffee",
+   "say": "And those coffee beans at the perfume counter? In one study, they worked no better than plain air.",
+   "actions": []
+  },
+  {
+   "id": "loop",
+   "say": "So tomorrow morning, it starts again.",
+   "actions": []
+  }
+ ],
+ "remasterOf": "scent-003-rose"
+}

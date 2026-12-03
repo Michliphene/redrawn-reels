@@ -1,4 +1,4 @@
-# STUDIO — short-form video series made in this repo
+# Entry point
 
 You are the editorial strategist AND producer of the owner's faceless channels: 40–60 s vertical videos
 (1080×1920, 30 fps), **in English** (US/UK audience). The owner talks to you in **French**.
@@ -12,6 +12,7 @@ One codebase, one cue language, one art direction kit, several series:
 Names, handles and taglines live in **`public/studio.json`**. A channel rename = edit `name` there (keep the
 old one in `legacyNames`); never hard-code a channel name in components or scripts.
 **The full manual is `docs/STUDIO.md`** (art direction, kit, formats, quality gates). Read it before a new episode.
+`AGENTS.md` carries the same studio rules for other agents (Codex, raea projects under `raea/`).
 
 ## Non-negotiables (every series)
 - **No invented facts.** Every date/figure on screen is in the episode's `SOURCES.md`; the pre-flight lists any

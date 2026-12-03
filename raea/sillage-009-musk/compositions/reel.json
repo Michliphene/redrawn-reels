@@ -1,0 +1,97 @@
+{
+  "id": "scent-009-musk",
+  "number": 9,
+  "juice": "#E8D9C4",
+  "juiceGlow": 0.6,
+  "petal": "#E8D9C4",
+  "keywords": ["musk", "deer", "lab", "TNT", "Galaxolide", "detergents", "four", "eight", "anosmia", "genes", "receptor", "five", "nothing"],
+
+  "checks": {
+    "sourcesVary": ["answer"]
+  },
+
+  "flacon": {
+    "level": [["start", 0.86], ["answer:Nearly", 0.66, 1.4], ["loop-0.3", 0.86, 1.6]],
+    "petals": [],
+    "sweeps": ["hook:can't", "answer:Nearly", "genes:third", "family:five"]
+  },
+
+  "shots": [
+    { "id": "hook", "petals": false, "kind": "flacon", "camera": "hero", "textFrom": "start-1",
+      "text": [
+        { "t": "title", "v": "Some people\ncan't smell it", "gold": "can't smell it" },
+        { "t": "label", "v": "in your perfume · and your laundry" }
+      ] },
+    { "id": "musk", "petals": false, "at": "musk-0.12", "kind": "plate", "img": "s_deer.jpg",
+      "text": [
+        { "t": "title", "v": "Musk" },
+        { "t": "label", "v": "once from the musk deer", "at": "musk:deer." },
+        { "t": "whisper", "v": "now mostly made in a lab", "at": "musk:Today," }
+      ] },
+    { "id": "tnt", "petals": false, "kind": "plate", "img": "s_lab.jpg",
+      "text": [
+        { "t": "title", "v": "An accident", "gold": "accident", "at": "tnt:accident." },
+        { "t": "stat", "v": "1888", "at": "tnt:1888," },
+        { "t": "label", "v": "trying to improve TNT", "at": "tnt:TNT." }
+      ] },
+    { "id": "smell", "petals": false, "kind": "plate", "img": "s_crystals.jpg",
+      "text": [
+        { "t": "title", "v": "It smelled\nof musk", "gold": "musk", "at": "smell:smelled" },
+        { "t": "whisper", "v": "and it was cheap to make", "at": "smell:cheap" }
+      ] },
+    { "id": "galax", "petals": false, "kind": "plate", "img": "s_laundry.jpg",
+      "text": [
+        { "t": "title", "v": "Galaxolide", "at": "galax:Galaxolide." },
+        { "t": "label", "v": "in detergents since the late 1960s", "at": "galax:detergents" }
+      ] },
+    { "id": "guess", "petals": false, "kind": "flacon", "camera": "pushIn", "textFrom": "guess:In-0.12",
+      "text": [
+        { "t": "title", "v": "How many\ncan't?", "gold": "can't?" },
+        { "t": "label", "v": "one study of adults" },
+        { "t": "count", "v": "3|2|1", "at": "guess:Three.|guess:Two.|guess:One." }
+      ] },
+    { "id": "answer", "petals": false, "at": "answer-0.04", "kind": "flacon", "camera": "low",
+      "text": [
+        { "t": "stat", "v": "23.5%", "at": "answer:Nearly" },
+        { "t": "label", "v": "couldn't detect it · adults", "at": "answer:four." },
+        { "t": "whisper", "v": "11.7% of teenagers in a bigger study", "at": "answer:teenagers," },
+        { "t": "badge", "v": "sources vary", "at": "answer:Sources" }
+      ] },
+    { "id": "name", "petals": false, "kind": "plate", "img": "s_nose.jpg",
+      "text": [
+        { "t": "title", "v": "Specific\nanosmia", "gold": "anosmia", "at": "name:specific" },
+        { "t": "whisper", "v": "blind to one smell only", "at": "name:Except" }
+      ] },
+    { "id": "genes", "petals": false, "kind": "flacon", "camera": "wide",
+      "text": [
+        { "t": "title", "v": "It's in\nyour genes", "gold": "genes", "at": "genes:genes." },
+        { "t": "label", "v": "about a third · twin study", "at": "genes:third" }
+      ] },
+    { "id": "receptor", "petals": false, "kind": "flacon", "camera": "macroLabel",
+      "text": [
+        { "t": "stat", "v": "OR5AN1", "at": "receptor:OR5AN1," },
+        { "t": "label", "v": "one receptor · how strong musk smells", "at": "receptor:changes" }
+      ] },
+    { "id": "family", "petals": false, "kind": "plate", "img": "s_five.jpg", "kb": { "from": [1.0, 0, 0], "to": [1.05, 0, 0] },
+      "text": [
+        { "t": "title", "v": "Not one\nmolecule", "gold": "molecule", "at": "family:molecule." },
+        { "t": "label", "v": "at least 5 families smell musky", "at": "family:five" }
+      ] },
+    { "id": "friend", "petals": false, "kind": "plate", "img": "s_hands.jpg",
+      "text": [
+        { "t": "title", "v": "“It smells\nof nothing”", "gold": "nothing”", "at": "friend:says" },
+        { "t": "whisper", "v": "they might be telling the truth", "at": "friend:telling" }
+      ] },
+    { "id": "loop", "petals": false, "kind": "flacon", "camera": "return", "returnFrom": "wide", "textFrom": "end-0.8",
+      "text": [
+        { "t": "title", "v": "Some people\ncan't smell it", "gold": "can't smell it" },
+        { "t": "label", "v": "in your perfume · and your laundry" }
+      ] }
+  ],
+
+  "sfx": [
+    ["tnt:1888,", "stamp", 0.3],
+    ["guess:Three.", "pop", 0.3], ["guess:Two.", "pop", 0.3], ["guess:One.", "pop", 0.34],
+    ["answer:Nearly", "boom", 0.3], ["genes:third", "stamp", 0.3], ["family:five", "pop", 0.3]
+  ]
+}

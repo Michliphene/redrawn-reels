@@ -6,3 +6,5 @@ data/raw/
 public/episodes/*/voice_raw.wav
 public/episodes/*/.el_*.json
 __pycache__/
+# Local secrets written by `elevenlabs onboard`
+/.env
