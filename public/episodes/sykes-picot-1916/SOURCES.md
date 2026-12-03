@@ -4,19 +4,21 @@ Topic #11 of the REDRAWN bible ("Sykes-Picot didn't draw these borders"), format
 
 ## Script (as spoken)
 1. Two men drew these borders in 1916. That's the myth.
-2. In May 1916, Britain and France secretly carve up the Ottoman Empire's Arab lands.
+2. In May 1916, Britain and France secretly carve up the Ottoman Empire's Arab lands, with Russia's consent.
 3. Mark Sykes and François Georges-Picot sign this map.
 4. Blue for France. Red for Britain. A and B: their zones of influence. Palestine: international.
-5. 1917: Russia's new Bolshevik rulers publish it.
+5. 1917: Russia's new Bolshevik rulers publish it. The secret is out.
 6. Then the plan falls apart.
-7. 1918: France lets Britain have Mosul.
-8. 1920: France gets Syria and Lebanon. Britain gets Iraq, and Palestine too.
+7. 1918: France lets Britain have Mosul, in a verbal deal between their leaders.
+8. 1920: France gets Syria and Lebanon. Britain gets Iraq, and Palestine too. The League of Nations later confirms most of it.
 9. 1921: Britain creates Transjordan. It's not on the map.
 10. 1923: Turkey wins its war. France's northern zone is gone.
 11. 1926: Mosul is confirmed in Iraq.
 12. Lay the plan over the result.
 13. The idea survived: Britain and France split the region. The lines? Mostly not.
 14. Wars, treaties, ten years of deals. Yet the story is still… → (loop) "Two men drew these borders in 1916."
+
+(Lengthened on 3 Dec 2026 to reach the owner's 60 s minimum; the rendered cut of 55 s predates this and needs a new voice.)
 
 ## Facts used
 | Claim | Value | Source / note |
