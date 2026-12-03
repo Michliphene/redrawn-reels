@@ -7,17 +7,21 @@ so this is the RECEIPTS episode of the December session.
 
 ## Script (voice)
 1. Of every $100 Delta takes in, it keeps about $9.
-2. The rest? Biggest slice: not fuel. People.
-3. About $28 pays pilots, crews and everyone else.
-4. Fuel comes next: around $15.
-5. About $9 goes to the planes themselves: owning, renting, repairing.
-6. Delta even owns an oil refinery. That and its other side businesses cost about $9.
-7. Airports, partner airlines, sales and the rest: about $30.
-8. Which leaves about $9.
-9. Across 2025, that's $63.4 billion in, and $5.8 billion of operating profit.
-10. Delta also set aside $1.3 billion to share with its employees.
-11. So almost all of it pays for flying. The profit is the thin slice left over.
-12. Which is why… → (loop) Of every $100 Delta takes in, it keeps about $9.
+2. And only about $82 of that comes from tickets. The rest: cargo, the refinery, and partners like American Express.
+3. Where does it go? Biggest slice: not fuel. People.
+4. About $28 pays pilots, crews and everyone else.
+5. Fuel comes next: around $15.
+6. About $9 goes to the planes themselves: owning, renting, repairing.
+7. Delta even owns an oil refinery. That and its other side businesses cost about $9.
+8. Airports, partner airlines, sales and the rest: about $30.
+9. Which leaves about $9.
+10. Across 2025, that's $63.4 billion in, and $5.8 billion of operating profit.
+11. More than 200 million customers flew Delta. That's under $30 of operating profit each.
+12. Delta also set aside $1.3 billion to share with its employees.
+13. So almost all of it pays for flying. The profit is the thin slice left over.
+14. Which is why… → (loop) Of every $100 Delta takes in, it keeps about $9.
+
+(Lengthened on 3 Dec 2026 to reach the owner's 60 s minimum.)
 
 ## Facts table
 Delta consolidated statement of operations, year ended 31 Dec 2025, GAAP, US$ millions. Read verbatim from the
@@ -28,6 +32,7 @@ Lines sum to the reported totals (revenue 63,364; expense 57,542).
 | Line (10-K / release) | FY2025 | Per $100 of revenue (our calculation) | On screen |
 |---|---|---|---|
 | Total operating revenue | 63,364 | 100.00 | "$63.4B in" |
+| Passenger revenue | 51,768 | 81.70 | "$82 … comes from tickets" (rest: cargo 900, other 10,696 = refinery sales, loyalty/American Express, MRO, other) |
 | Salaries and related costs | 17,520 | 27.65 | "$28 · people" |
 | Aircraft fuel and related taxes | 9,819 | 15.50 | "$15 · fuel" (15.50 rounds to 15 or 16: "around $15") |
 | Depreciation and amortization 2,443 + Aircraft rent 542 + Aircraft maintenance materials and outside repairs 2,432 | 5,417 | 8.55 | "$9 · the planes" |
@@ -40,6 +45,8 @@ Lines sum to the reported totals (revenue 63,364; expense 57,542).
 
 | Other claim | Source |
 |---|---|
+| "More than 200 million customers" | "Delta served more than 200 million customers in 2025" (customers, not passenger count) | Delta FY2025 release, 13 Jan 2026 |
+| "under $30 of operating profit each" | 5,822 / 200 = 29.1 $ per customer, lower with more customers → "under $30" (our calculation) | computed |
 | Delta owns an oil refinery (Trainer, Pennsylvania, via subsidiary Monroe Energy, bought 2012) | Delta press release 30 Apr 2012 "Delta Subsidiary to Acquire Trainer Refinery Complex"; Delta 10-K (refinery segment) |
 | "fiscal 2025" | Delta's fiscal year = calendar year |
 

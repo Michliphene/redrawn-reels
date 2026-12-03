@@ -75,10 +75,23 @@
    ]
   },
   {
+   "id": "tickets",
+   "say": "And only about {$82|eighty-two dollars} of that comes from tickets. The rest: cargo, the refinery, and partners like American Express.",
+   "actions": [
+    {
+     "type": "ghost",
+     "text": "$82",
+     "label": "FROM TICKETS",
+     "atWord": "$82",
+     "hold": 3.6
+    }
+   ]
+  },
+  {
    "id": "people",
    "scene": "hundred",
    "kicker": "Where $100 goes",
-   "say": "The rest? Biggest slice: not fuel. People.",
+   "say": "Where does it go? Biggest slice: not fuel. People.",
    "actions": [
     {
      "type": "callout",
@@ -209,6 +222,29 @@
    ]
   },
   {
+   "id": "customers",
+   "kicker": "Per customer",
+   "say": "More than {200 million|two hundred million} customers flew Delta. That's under {$30|thirty dollars} of operating profit each.",
+   "actions": [
+    {
+     "type": "callout",
+     "text": "200M+ CUSTOMERS",
+     "sub": "2025 · Delta release",
+     "atWord": "200",
+     "hold": 1.6,
+     "size": 52
+    },
+    {
+     "type": "callout",
+     "text": "UNDER $30 EACH",
+     "sub": "operating profit · our calculation",
+     "atWord": "$30",
+     "hold": 1.8,
+     "size": 52
+    }
+   ]
+  },
+  {
    "id": "share",
    "say": "Delta also set aside {$1.3B|one point three billion dollars} to share with its employees.",
    "actions": [
@@ -222,7 +258,8 @@
      "decimals": 1,
      "atWord": "$1.3B"
     }
-   ]
+   ],
+   "kicker": "Fiscal 2025"
   },
   {
    "id": "point",
