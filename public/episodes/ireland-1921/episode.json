@@ -1,0 +1,414 @@
+{
+ "id": "ireland-1921",
+ "episode": 16,
+ "series": "REDRAWN",
+ "seriesId": "redrawn",
+ "da": 2,
+ "title": "Was this border temporary?",
+ "whisper": "Ireland, 1920–1925",
+ "format": "myth-bust",
+ "data": "data/ireland1921.geojson",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "respell": {},
+  "kokoro_fallback": {
+   "voice": "am_michael",
+   "speed": 1.12
+  },
+  "maxPause": 0.28
+ },
+ "timeline": {
+  "from": "1920-01-01",
+  "to": "1926-01-01",
+  "step": 1
+ },
+ "palette": {
+  "start": "#B8A98A",
+  "startStroke": "#D6C9A8",
+  "ids": {
+   "NI": "#6F86B8",
+   "IRL": "#4FA070"
+  },
+  "static": {}
+ },
+ "counter": false,
+ "legend": false,
+ "keywords": [
+  "border",
+  "temporary",
+  "Ireland",
+  "Northern",
+  "Belfast",
+  "Dublin",
+  "Free",
+  "State",
+  "Council",
+  "commission",
+  "partly"
+ ],
+ "beats": [
+  {
+   "id": "hook",
+   "say": "This border was meant to be temporary. Was it?",
+   "camera": {
+    "center": [
+     -7.3,
+     54.2
+    ],
+    "span": 5.5,
+    "pitch": 56
+   },
+   "date": null,
+   "hideTimeline": true,
+   "actions": [
+    {
+     "type": "ghost",
+     "id": "BORDER",
+     "color": "#FFC94D",
+     "atTime": -0.6,
+     "hold": 3.6,
+     "opacity": 1
+    },
+    {
+     "type": "callout",
+     "text": "“Meant to be temporary”",
+     "size": 64,
+     "y": 1010,
+     "atTime": -0.6,
+     "hold": 3.4,
+     "stamp": "?",
+     "stampWord": "it?"
+    }
+   ]
+  },
+  {
+   "id": "act",
+   "say": "In {1920|nineteen twenty}, a British law splits Ireland in two, each part with its own parliament.",
+   "camera": {
+    "center": [
+     -7.9,
+     53.5
+    ],
+    "span": 6.5,
+    "pitch": 50,
+    "yaw": -6
+   },
+   "date": "1920",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "scroll",
+     "text": "The law"
+    },
+    {
+     "type": "ghost",
+     "id": "BORDER",
+     "color": "#FFC94D",
+     "atWord": "splits",
+     "hold": 3.0,
+     "opacity": 1
+    },
+    {
+     "type": "marker",
+     "text": "Dublin",
+     "at": [
+      -6.26,
+      53.35
+     ],
+     "atWord": "parliament.",
+     "hold": 1.8
+    },
+    {
+     "type": "marker",
+     "text": "Belfast",
+     "at": [
+      -5.93,
+      54.6
+     ],
+     "atWord": "parliament.",
+     "hold": 1.8
+    }
+   ]
+  },
+  {
+   "id": "ni",
+   "say": "In May {1921|nineteen twenty-one}, six counties in the northeast become Northern Ireland.",
+   "camera": {
+    "center": [
+     -6.8,
+     54.6
+    ],
+    "span": 5.2,
+    "pitch": 46,
+    "yaw": 8
+   },
+   "date": "1921-05-03",
+   "actions": [
+    {
+     "type": "declare",
+     "id": "NI",
+     "atWord": "Northern"
+    },
+    {
+     "type": "label",
+     "text": "6 counties",
+     "at": [
+      -6.7,
+      54.1
+     ],
+     "size": "md",
+     "atWord": "six",
+     "hold": 1.8
+    }
+   ]
+  },
+  {
+   "id": "council",
+   "say": "But the same law plans a Council of Ireland, and a path back to unity.",
+   "camera": {
+    "center": [
+     -7.6,
+     53.9
+    ],
+    "span": 5.5,
+    "pitch": 50,
+    "yaw": -4
+   },
+   "date": "1921",
+   "actions": [
+    {
+     "type": "callout",
+     "text": "Council of Ireland",
+     "sub": "Government of Ireland Act 1920",
+     "size": 56,
+     "y": 1010,
+     "atWord": "Council",
+     "hold": 2.6
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "NI",
+      "IRL"
+     ],
+     "atWord": "unity."
+    }
+   ]
+  },
+  {
+   "id": "treaty",
+   "say": "That December, a treaty sets up the Irish Free State. The North may opt out.",
+   "camera": {
+    "center": [
+     -8.0,
+     53.3
+    ],
+    "span": 6.5,
+    "pitch": 50,
+    "yaw": 6,
+    "cut": true
+   },
+   "date": "1921-12",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "fountain_pen",
+     "text": "The treaty"
+    },
+    {
+     "type": "declare",
+     "id": "IRL",
+     "atWord": "Free"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "NI"
+     ],
+     "atWord": "North"
+    }
+   ]
+  },
+  {
+   "id": "optout",
+   "say": "In December {1922|nineteen twenty-two}, it does.",
+   "camera": {
+    "center": [
+     -6.9,
+     54.5
+    ],
+    "span": 5.2,
+    "pitch": 46,
+    "yaw": -8
+   },
+   "date": "1922-12-07",
+   "actions": [
+    {
+     "type": "ghost",
+     "id": "BORDER",
+     "color": "#FFC94D",
+     "atWord": "does.",
+     "hold": 2.0,
+     "opacity": 1
+    },
+    {
+     "type": "shake",
+     "amount": 4,
+     "atWord": "does."
+    }
+   ]
+  },
+  {
+   "id": "commission",
+   "say": "A commission is meant to adjust the line. In {1925|nineteen twenty-five}, it suggests small swaps. None happen.",
+   "camera": {
+    "center": [
+     -7.2,
+     54.3
+    ],
+    "span": 5.2,
+    "pitch": 44,
+    "yaw": 10,
+    "cut": true
+   },
+   "date": "1925",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "balance_scale",
+     "text": "The commission"
+    },
+    {
+     "type": "ghost",
+     "id": "BORDER",
+     "color": "#FFC94D",
+     "atWord": "line.",
+     "hold": 5.0,
+     "opacity": 1
+    },
+    {
+     "type": "label",
+     "text": "small swaps proposed",
+     "at": [
+      -7.2,
+      53.8
+     ],
+     "size": "md",
+     "atWord": "swaps.",
+     "hold": 1.6
+    },
+    {
+     "type": "label",
+     "text": "NONE HAPPEN",
+     "at": [
+      -7.2,
+      54.85
+     ],
+     "size": "xl",
+     "atWord": "None",
+     "hold": 1.8
+    }
+   ]
+  },
+  {
+   "id": "today",
+   "say": "{499|Four hundred and ninety-nine} kilometres. The same line, a century later.",
+   "camera": {
+    "center": [
+     -7.3,
+     54.2
+    ],
+    "span": 5,
+    "pitch": 54,
+    "yaw": 0
+   },
+   "date": null,
+   "hideDate": true,
+   "actions": [
+    {
+     "type": "ghost",
+     "id": "BORDER",
+     "color": "#FFC94D",
+     "atWord": "499",
+     "hold": 4.0,
+     "opacity": 1
+    },
+    {
+     "type": "bigNumber",
+     "value": 499,
+     "from": 0,
+     "suffix": " km",
+     "label": "the Irish border",
+     "y": 1000,
+     "atWord": "499",
+     "hold": 2.0,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "id": "verdict",
+   "say": "Temporary? Partly. The law left the door open. The line never moved.",
+   "camera": {
+    "fit": "FOCUS",
+    "pad": 0.1,
+    "pitch": 54
+   },
+   "date": null,
+   "hideDate": true,
+   "actions": [
+    {
+     "type": "callout",
+     "text": "Partly true",
+     "sub": "the door stayed open · the line never moved",
+     "size": 72,
+     "y": 1010,
+     "atWord": "Partly.",
+     "hold": 3.2
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "say": "And yet, people still say…",
+   "camera": {
+    "center": [
+     -7.3,
+     54.2
+    ],
+    "span": 5.5,
+    "pitch": 56
+   },
+   "date": null,
+   "hideDate": true,
+   "actions": [
+    {
+     "type": "recolor",
+     "ids": [
+      "NI",
+      "IRL"
+     ],
+     "atWord": "still"
+    },
+    {
+     "type": "ghost",
+     "id": "BORDER",
+     "color": "#FFC94D",
+     "atWord": "say…",
+     "hold": 1.4,
+     "opacity": 1
+    }
+   ]
+  }
+ ]
+}
