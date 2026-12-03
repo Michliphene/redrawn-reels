@@ -1,0 +1,257 @@
+{
+ "id": "airline-100",
+ "composition": "Money",
+ "series": "RECEIPTS",
+ "seriesId": "receipts",
+ "episode": 12,
+ "da": 2,
+ "title": "Where $100 of airline money goes",
+ "whisper": "the thin slice left over",
+ "source": "Source: Delta Air Lines 10-K, fiscal 2025 (SEC filing)",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "voice_name": "George (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.1
+  },
+  "maxPause": 0.3
+ },
+ "keywords": [
+  "people",
+  "fuel",
+  "planes",
+  "airports",
+  "refinery",
+  "profit",
+  "employees",
+  "margin",
+  "Guess"
+ ],
+ "scenes": {
+  "plane": {
+   "type": "product",
+   "art": "plane",
+   "price": "$9",
+   "tag": "KEPT OF EVERY $100 · 2025",
+   "ghostSafe": true
+  },
+  "hundred": {
+   "type": "grid"
+  },
+  "bars": {
+   "type": "bars",
+   "max": 7
+  },
+  "point": {
+   "type": "lines",
+   "rect": {
+    "top": 930,
+    "bottom": 1150
+   }
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "scene": "plane",
+   "say": "Of every {$100|hundred dollars} Delta takes in, it keeps about {$9|nine dollars}.",
+   "actions": [
+    {
+     "type": "pulse",
+     "target": "price",
+     "atWord": "$9"
+    },
+    {
+     "type": "pulse",
+     "target": "tag",
+     "atWord": "keeps"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "scene": "hundred",
+   "kicker": "Where $100 goes",
+   "say": "The rest? Biggest slice: not fuel. People.",
+   "actions": [
+    {
+     "type": "callout",
+     "text": "NOT FUEL",
+     "atWord": "Not",
+     "hold": 0.8,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "say": "About {$28|twenty-eight dollars} pays pilots, crews and everyone else.",
+   "actions": [
+    {
+     "type": "fill",
+     "count": 28,
+     "color": "#FF6B5E",
+     "amount": "$28",
+     "label": "staff",
+     "atWord": "$28",
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "id": "fuel",
+   "say": "Fuel comes next: around {$15|fifteen dollars}.",
+   "actions": [
+    {
+     "type": "fill",
+     "count": 15,
+     "color": "#FFB648",
+     "amount": "$15",
+     "label": "jet fuel",
+     "atWord": "$15",
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "id": "planes",
+   "say": "About {$9|nine dollars} goes to the planes themselves: owning, renting, repairing.",
+   "actions": [
+    {
+     "type": "fill",
+     "count": 9,
+     "color": "#6FA8FF",
+     "amount": "$9",
+     "label": "the planes",
+     "atWord": "$9",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "refinery",
+   "say": "Delta even owns an oil refinery. That and its other side businesses cost about {$9|nine dollars}.",
+   "actions": [
+    {
+     "type": "fill",
+     "count": 9,
+     "color": "#C9A36B",
+     "amount": "$9",
+     "label": "refinery & co",
+     "atWord": "$9",
+     "dur": 1.2
+    }
+   ],
+   "kicker": "An airline with a refinery"
+  },
+  {
+   "id": "rest",
+   "say": "Airports, partner airlines, sales and the rest: about {$30|thirty dollars}.",
+   "actions": [
+    {
+     "type": "fill",
+     "count": 30,
+     "color": "#8A93A6",
+     "amount": "$30",
+     "label": "airports & the rest",
+     "atWord": "$30",
+     "dur": 1.6
+    }
+   ],
+   "kicker": "Where $100 goes"
+  },
+  {
+   "id": "left",
+   "say": "Which leaves about {$9|nine dollars}.",
+   "actions": [
+    {
+     "type": "hint",
+     "atWord": "Which"
+    },
+    {
+     "type": "rest",
+     "color": "#C8F53C",
+     "amount": "$9",
+     "label": "kept",
+     "atWord": "$9"
+    }
+   ],
+   "kicker": "Where $100 goes"
+  },
+  {
+   "id": "scale",
+   "scene": "bars",
+   "kicker": "Fiscal 2025",
+   "say": "Across {2025|twenty twenty-five}, that's {$63.4B|sixty-three point four billion dollars} in, and {$5.8B|five point eight billion dollars} of operating profit.",
+   "actions": [
+    {
+     "type": "big",
+     "value": "$63.4B",
+     "label": "revenue · fiscal 2025",
+     "atWord": "$63.4B"
+    },
+    {
+     "type": "bar",
+     "label": "Operating profit",
+     "value": 5.822,
+     "color": "#C8F53C",
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 1,
+     "atWord": "$5.8B"
+    }
+   ]
+  },
+  {
+   "id": "share",
+   "say": "Delta also set aside {$1.3B|one point three billion dollars} to share with its employees.",
+   "actions": [
+    {
+     "type": "bar",
+     "label": "Profit sharing",
+     "value": 1.337,
+     "color": "#FF6B5E",
+     "prefix": "$",
+     "suffix": "B",
+     "decimals": 1,
+     "atWord": "$1.3B"
+    }
+   ]
+  },
+  {
+   "id": "point",
+   "scene": "point",
+   "kicker": "The thin slice",
+   "say": "So almost all of it pays for flying. The profit is the thin slice left over.",
+   "actions": [
+    {
+     "type": "line",
+     "small": "PAYS FOR FLYING",
+     "text": "$91",
+     "atWord": "pays",
+     "size": 150
+    },
+    {
+     "type": "line",
+     "small": "LEFT OVER",
+     "text": "$9",
+     "size": 150,
+     "color": "#C8F53C",
+     "atWord": "left"
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "scene": "plane",
+   "say": "Which is why…",
+   "actions": []
+  }
+ ]
+}
