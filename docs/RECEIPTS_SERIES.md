@@ -72,7 +72,7 @@ The source line never leaves the screen (bottom of the caption band, y 1416).
 | 004 | The iPhone is a storefront | "Spend $1,000 on Apple devices, and about $390 is left once they're built." | Apple 10-K FY2026 — **produced** (DA 2) |
 | 005 | Delta's $8.2B check isn't a ticket | "Delta got $8.2 billion last year. Not from your ticket. From your credit card." | Delta 10-K FY2025 (+ Amex 10-K) — **produced** (`delta-amex`) |
 | 006 | Inside a Chipotle bill | "You pay Chipotle $10. The food? Under $3." | Chipotle 10-K FY2025 — **produced** (`chipotle-10`, raea) |
-| 006b | Where your airline ticket goes | "The airline keeps about $9 of every $100." (Delta FY2025: 9.2 % operating margin — reuse `delta-amex` facts) | Delta/United 10-K, A4A |
+| 006b | Where your airline ticket goes | "The airline keeps about $9 of every $100." (Delta FY2025: 9.2 % operating margin — reuse `delta-amex` facts) | Delta 10-K FY2025 — **scripted, voice pending** (`airline-100`, #012) |
 | 007 | Where $100 at Amazon goes | "Amazon took in $717 billion last year. Most of the profit came from something you never see." (AWS: $18 of $100, 57 % of operating income) | Amazon 10-K FY2025 — **in production** (`amazon-100`, raea 0.1.8-rc11) |
 | 008 | What a $5 latte really pays for | "Of every $10 you pay Starbucks, they keep 97¢." | Starbucks 10-K FY2026 — **produced** (raea, `starbucks-10`, 62 s, Nano Banana backdrops) |
 | 009 | Where your Spotify money goes | "Spotify keeps €1.28 of every €10 it makes." (operating income ÷ revenue, FY2025) | Spotify 20-F FY2025 — **produced** (raea, `spotify-10`, 67 s). Replaces a Live Nation #009 that was deleted unpublished on 27 Nov 2026 |

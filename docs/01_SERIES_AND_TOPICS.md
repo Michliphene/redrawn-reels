@@ -18,17 +18,17 @@ The name on screen comes from `public/studio.json` (series id `redrawn`).
 |---|---|---|---|---|
 | 1 | How 1 country became 15 (USSR, 1990–91) | "The largest country on Earth…" | "…Russia is still —" | Low (Natural Earth) — **produced** |
 | 2 | How 13 colonies became 50 states | "This was the whole United States." | "…and it all started with just —" (13 colonies) | Medium (Newberry AHCB) |
-| 3 | How the Louisiana Purchase doubled the US (1803) | "This land cost about 3 cents an acre." | "…all for roughly —" | Medium (contested western limit!) |
-| 4 | How Alaska went from Russian to American (1867) | "Russia sold this for $7.2 million." | "…which is why —" | Low |
+| 3 | How the Louisiana Purchase doubled the US (1803) | "This land cost about 3 cents an acre." | "…all for roughly —" | Medium (contested western limit!) | — **produced** (`louisiana-1803`; DA 2 remaster `louisiana-1803-v2`, Dec 2026)
+| 4 | How Alaska went from Russian to American (1867) | "Russia sold this for $7.2 million." | "…which is why —" | Low | — **produced** (`alaska-1867`; DA 2 remaster `alaska-1867-v2`, Dec 2026)
 | 5 | How Texas was its own country (1836–45) | "Texas was a country for nine years." | "…and for nine years, —" | Medium (claimed vs controlled area) |
 | 6 | How Poland vanished for 123 years (1795–1918) | "Poland disappeared from the map." | "…until one day, —" | Medium |
 | 7 | How Germany became one country (1815–1871) | "In 1815 there were 39 Germanies." | "…before that, —" | Medium |
-| 8 | How Germany split in two — and reunited (1945–90) | "One country. Two Germanys." | "…for 41 years: —" | Low |
-| 9 | How Yugoslavia became 6 — or 7 — countries | "Six countries. Or seven." | "…depending on who you ask: —" (Kosovo, neutral) | Low, but **contested** |
-| 10 | How Austria-Hungary broke apart in 1918 | "This empire vanished in a week." | "…in a single —" | Medium |
-| 11 | How the Ottoman Empire became the modern Middle East | "Sykes-Picot didn't draw these borders." | myth-bust loop | Medium–High, contested |
-| 12 | How British India became India, Pakistan and Bangladesh | "One line. Fifteen million people moved." (figure range — cite as "10 to 20 million") | — | Medium, **sensitive** |
-| 13 | How Ireland was partitioned (1921) | "This border was meant to be temporary." | — | Low, **sensitive (UK)** |
+| 8 | How Germany split in two — and reunited (1945–90) | "One country. Two Germanys." | "…for 41 years: —" | Low | — **scripted, voice pending** (`germany-1945`, EP 13)
+| 9 | How Yugoslavia became 6 — or 7 — countries | "Six countries. Or seven." | "…depending on who you ask: —" (Kosovo, neutral) | Low, but **contested** | — **scripted, voice pending** (`yugoslavia-1991`, EP 14)
+| 10 | How Austria-Hungary broke apart in 1918 | "This empire vanished in a week." | "…in a single —" | Medium | — **scripted, voice pending** (`austria-hungary-1918`, EP 15)
+| 11 | How the Ottoman Empire became the modern Middle East | "Sykes-Picot didn't draw these borders." | myth-bust loop | Medium–High, contested | — **produced** (`sykes-picot-1916`, EP 11)
+| 12 | How British India became India, Pakistan and Bangladesh | "One line. Fifteen million people moved." (figure range — cite as "10 to 20 million") | — | Medium, **sensitive** | — **produced** (`partition-1947`, EP 12)
+| 13 | How Ireland was partitioned (1921) | "This border was meant to be temporary." | — | Low, **sensitive (UK)** | — **scripted, voice pending** (`ireland-1921`, EP 16)
 | 14 | How Korea was split at the 38th parallel (1945) | "Two officers. One map. Thirty minutes." (cite Rusk account) | — | Low |
 | 15 | How Africa was carved up (1870–1914) | "Most of these borders were drawn in Europe." | myth-bust Berlin Conference | High (approximate) |
 | 16 | How Antarctica got 7 claims — and none count | "Seven countries claim this ice." | "…and yet, —" | Low (official claim lines) |
