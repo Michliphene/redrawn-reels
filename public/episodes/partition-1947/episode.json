@@ -309,7 +309,7 @@
   },
   {
    "id": "empire",
-   "say": "This is British India, home to some {400 million|four hundred million} people.",
+   "say": "This is British India, home to some {400 million|four hundred million} people: Hindus, Muslims, Sikhs and many more.",
    "camera": {
     "fit": "FOCUS",
     "pad": 0.06,
@@ -338,7 +338,7 @@
   },
   {
    "id": "leave",
-   "say": "In {1947|nineteen forty-seven}, Britain leaves, and splits it in two: India, and a new Muslim-majority state, Pakistan.",
+   "say": "In June {1947|nineteen forty-seven}, Britain announces it will leave, and split it in two: India, and a new Muslim-majority state, Pakistan.",
    "camera": {
     "center": [
      78,
@@ -400,14 +400,14 @@
       23.5
      ],
      "size": "md",
-     "atWord": "splits",
+     "atWord": "split",
      "hold": 1.9
     }
    ]
   },
   {
    "id": "radcliffe",
-   "say": "A British lawyer, Cyril Radcliffe, gets about five weeks to draw the border. He has never been to India.",
+   "say": "A British lawyer, Cyril Radcliffe, gets about five weeks to draw the border. He arrives in July, and he has never been to India.",
    "camera": {
     "center": [
      82,
@@ -644,7 +644,7 @@
   },
   {
    "id": "wings",
-   "say": "Pakistan comes in two pieces, nearly a thousand miles apart.",
+   "say": "Pakistan comes in two pieces, nearly a thousand miles apart, with India in between.",
    "camera": {
     "center": [
      80,
@@ -743,7 +743,7 @@
   },
   {
    "id": "published",
-   "say": "The line itself is made public two days later.",
+   "say": "The line itself is made public two days later, on {August 17|August seventeenth}.",
    "camera": {
     "center": [
      82.0,
@@ -988,7 +988,7 @@
   },
   {
    "id": "split",
-   "say": "It cuts Punjab and Bengal in half.",
+   "say": "It cuts two provinces, Punjab and Bengal, in half.",
    "camera": {
     "center": [
      82,
@@ -1168,7 +1168,7 @@
   },
   {
    "id": "bangla",
-   "say": "And in {1971|nineteen seventy-one}, East Pakistan breaks away: Bangladesh.",
+   "say": "And in {1971|nineteen seventy-one}, after a war, East Pakistan breaks away and becomes Bangladesh.",
    "camera": {
     "center": [
      89.6,
