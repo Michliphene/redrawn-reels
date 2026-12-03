@@ -390,7 +390,7 @@
      ],
      "size": "md",
      "atWord": "Pakistan.",
-     "hold": 1.6
+     "hold": 0.9
     }
    ]
   },
@@ -399,10 +399,10 @@
    "say": "A British lawyer, Cyril Radcliffe, gets about five weeks to draw the border. He has never been to India.",
    "camera": {
     "center": [
-     78,
-     26
+     82,
+     25.5
     ],
-    "span": 26,
+    "span": 29,
     "pitch": 46,
     "yaw": -10
    },
@@ -678,13 +678,19 @@
      "color": "#FFC94D",
      "width": 6,
      "dur": 1.0,
-     "hold": 2.2,
-     "label": "~1,000 mi",
-     "labelAt": [
-      81.5,
-      29.6
-     ],
+     "hold": 1.2,
      "atWord": "thousand"
+    },
+    {
+     "type": "label",
+     "text": "~1,000 mi",
+     "at": [
+      81.5,
+      28.0
+     ],
+     "size": "md",
+     "atWord": "thousand",
+     "hold": 1.3
     }
    ]
   },
@@ -748,7 +754,7 @@
      "type": "path",
      "color": "#FFC94D",
      "width": 4,
-     "hold": 7.6,
+     "hold": 9.4,
      "atWord": "line",
      "coords": [
       [
@@ -802,7 +808,7 @@
      "type": "path",
      "color": "#FFC94D",
      "width": 4,
-     "hold": 7.6,
+     "hold": 9.4,
      "atWord": "line",
      "coords": [
       [
@@ -961,11 +967,11 @@
      "text": "public 17 Aug · after independence",
      "at": [
       80.0,
-      20.5
+      18.5
      ],
      "size": "md",
      "atWord": "public",
-     "hold": 2.0
+     "hold": 1.2
     }
    ]
   },
@@ -1020,6 +1026,11 @@
    "date": "1947",
    "actions": [
     {
+     "type": "chapter",
+     "emoji": "busts_in_silhouette",
+     "text": "The exodus"
+    },
+    {
      "type": "units",
      "kind": "crowd",
      "at": [
@@ -1068,7 +1079,7 @@
      "type": "label",
      "text": "10–20 million uprooted",
      "at": [
-      74.0,
+      73.2,
       29.4
      ],
      "size": "md",
@@ -1169,7 +1180,7 @@
      "ids": [
       "PAK_E"
      ],
-     "atWord": "breaks"
+     "atWord": "Bangladesh."
     },
     {
      "type": "reveal",
@@ -1197,8 +1208,59 @@
    "date": null,
    "actions": [
     {
-     "type": "allLabels",
-     "atWord": "three"
+     "type": "label",
+     "text": "Pakistan",
+     "at": [
+      69.0,
+      28.5
+     ],
+     "size": "md",
+     "atWord": "three",
+     "hold": 1.5
+    },
+    {
+     "type": "label",
+     "text": "India",
+     "at": [
+      78.6,
+      21.5
+     ],
+     "size": "md",
+     "atWord": "three",
+     "hold": 1.5
+    },
+    {
+     "type": "label",
+     "text": "Bangladesh",
+     "at": [
+      90.3,
+      23.8
+     ],
+     "size": "md",
+     "atWord": "three",
+     "hold": 1.5
+    },
+    {
+     "type": "label",
+     "text": "Kashmir (disputed)",
+     "at": [
+      75.6,
+      35.0
+     ],
+     "size": "md",
+     "atWord": "three",
+     "hold": 1.5
+    },
+    {
+     "type": "label",
+     "text": "10–20 million",
+     "at": [
+      79.5,
+      21.0
+     ],
+     "size": "xl",
+     "atWord": "down",
+     "hold": 1.2
     },
     {
      "type": "path",
