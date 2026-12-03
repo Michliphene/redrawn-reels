@@ -1,0 +1,771 @@
+{
+ "id": "louisiana-1803-v2",
+ "episode": 3,
+ "series": "REDRAWN",
+ "title": "How the US doubled in size",
+ "data": "data/louisiana1803.geojson",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.08
+  },
+  "maxPause": 0.34,
+  "respell": {
+   "Ildefonso": "Ill-deh-FON-so"
+  },
+  "kokoro_fallback": {
+   "voice": "am_michael",
+   "speed": 1.12
+  }
+ },
+ "timeline": {
+  "from": "1800-01-01",
+  "to": "1825-01-01",
+  "step": 5
+ },
+ "palette": {
+  "start": "#D9822B",
+  "startStroke": "#F2A65A",
+  "ids": {
+   "LOUISIANA": "#3C6FB4"
+  },
+  "static": {
+   "US1803": "#2F5A94"
+  }
+ },
+ "counter": false,
+ "legend": false,
+ "locator": true,
+ "beats": [
+  {
+   "id": "hook",
+   "say": "America tried to buy New Orleans.",
+   "camera": {
+    "center": [
+     -90.3,
+     30.3
+    ],
+    "span": 22,
+    "pitch": 18,
+    "yaw": -12
+   },
+   "date": null,
+   "hideLocator": true,
+   "actions": [
+    {
+     "type": "marker",
+     "text": "New Orleans",
+     "at": [
+      -90.07,
+      29.95
+     ],
+     "atTime": 0,
+     "hold": 2.2
+    }
+   ]
+  },
+  {
+   "id": "offer",
+   "say": "France offered all of this.",
+   "camera": {
+    "fit": "FOCUS",
+    "pad": 0.06,
+    "dur": 0.9,
+    "pitch": 30,
+    "yaw": 14
+   },
+   "hideLocator": true,
+   "actions": [
+    {
+     "type": "pulse",
+     "ids": [
+      "LOUISIANA"
+     ],
+     "atWord": "all"
+    },
+    {
+     "type": "pointer",
+     "at": [
+      -100,
+      42
+     ],
+     "text": "828,000 SQ MI",
+     "from": [
+      200,
+      -230
+     ],
+     "atWord": "all",
+     "hold": 0.6
+    }
+   ]
+  },
+  {
+   "id": "river",
+   "say": "In {1803|eighteen-oh-three}, the United States ends at the Mississippi.",
+   "camera": {
+    "center": [
+     -89,
+     38.5
+    ],
+    "span": 42,
+    "pitch": 36,
+    "yaw": -8
+   },
+   "date": "1803",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "world_map",
+     "text": "The border"
+    },
+    {
+     "type": "region",
+     "text": "United States",
+     "at": [
+      -82,
+      38
+     ],
+     "atWord": "United",
+     "hold": 3.0
+    },
+    {
+     "type": "path",
+     "coords": [
+      [
+       -95.2,
+       47.24
+      ],
+      [
+       -93.26,
+       44.98
+      ],
+      [
+       -91.2,
+       43.0
+      ],
+      [
+       -90.2,
+       38.6
+      ],
+      [
+       -89.18,
+       37.0
+      ],
+      [
+       -90.05,
+       35.15
+      ],
+      [
+       -90.9,
+       32.35
+      ],
+      [
+       -91.19,
+       30.45
+      ],
+      [
+       -90.07,
+       29.95
+      ],
+      [
+       -89.25,
+       29.15
+      ]
+     ],
+     "color": "#7FD3FF",
+     "width": 8,
+     "dur": 1.2,
+     "hold": 3.0,
+     "label": "Mississippi",
+     "labelAt": [
+      -87.6,
+      35.5
+     ],
+     "atWord": "ends"
+    }
+   ]
+  },
+  {
+   "id": "port",
+   "say": "Its farm trade floats down the river to New Orleans. And Spain has secretly handed all of Louisiana back to France.",
+   "camera": {
+    "center": [
+     -91,
+     34
+    ],
+    "span": 30,
+    "pitch": 30,
+    "yaw": 10
+   },
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "anchor",
+     "text": "The port"
+    },
+    {
+     "type": "marker",
+     "text": "New Orleans",
+     "at": [
+      -90.07,
+      29.95
+     ],
+     "atWord": "New",
+     "hold": 2.6
+    },
+    {
+     "type": "callout",
+     "text": "Spain → France",
+     "sub": "secret treaty, 1800",
+     "y": 880,
+     "size": 64,
+     "hold": 2.6,
+     "atWord": "Spain"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "LOUISIANA"
+     ],
+     "atWord": "Louisiana"
+    },
+    {
+     "type": "label",
+     "text": "LOUISIANA",
+     "at": [
+      -96.5,
+      40.5
+     ],
+     "size": "xl",
+     "atWord": "Louisiana",
+     "hold": 1.1
+    }
+   ]
+  },
+  {
+   "id": "budget",
+   "say": "Jefferson sends James Monroe to Paris, ready to pay up to ten million dollars for New Orleans and Florida.",
+   "camera": {
+    "center": [
+     -40,
+     56
+    ],
+    "span": 95,
+    "pitch": 36,
+    "yaw": -14
+   },
+   "hideLocator": true,
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "money_bag",
+     "text": "The plan"
+    },
+    {
+     "type": "portrait",
+     "key": "jefferson_bust",
+     "name": "Thomas Jefferson",
+     "role": "U.S. President",
+     "side": "left",
+     "y": 620,
+     "small": true,
+     "focus": "50% 30%",
+     "atWord": "Jefferson",
+     "hold": 2.4
+    },
+    {
+     "type": "portrait",
+     "key": "monroe",
+     "name": "James Monroe",
+     "role": "U.S. envoy",
+     "side": "right",
+     "y": 620,
+     "small": true,
+     "focus": "55% 35%",
+     "zoom": 1.3,
+     "atWord": "Monroe",
+     "hold": 2.2
+    },
+    {
+     "type": "path",
+     "coords": [
+      [
+       -77.04,
+       38.9
+      ],
+      [
+       2.35,
+       48.86
+      ]
+     ],
+     "color": "#FFC94D",
+     "width": 7,
+     "dur": 1.2,
+     "hold": 2.6,
+     "label": "≈ 3,800 miles",
+     "labelAt": [
+      -38,
+      50
+     ],
+     "atWord": "Paris,"
+    },
+    {
+     "type": "marker",
+     "text": "Paris",
+     "at": [
+      2.35,
+      48.86
+     ],
+     "atWord": "Paris,",
+     "hold": 2.6
+    },
+    {
+     "type": "bigNumber",
+     "value": 10000000,
+     "prefix": "up to $",
+     "label": "FOR NEW ORLEANS + FLORIDA",
+     "dur": 0.9,
+     "hold": 2.1,
+     "y": 820,
+     "atWord": "ten"
+    },
+    {
+     "type": "marker",
+     "text": "Florida (Spanish)",
+     "at": [
+      -84.5,
+      30.4
+     ],
+     "atWord": "Florida.",
+     "hold": 0.7
+    }
+   ]
+  },
+  {
+   "id": "napoleon",
+   "say": "But Napoleon's army has been wrecked in Haiti, and a new war with Britain is coming.",
+   "camera": {
+    "center": [
+     -82,
+     30
+    ],
+    "span": 42,
+    "pitch": 30,
+    "yaw": 8
+   },
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "crossed_swords",
+     "text": "Twist"
+    },
+    {
+     "type": "portrait",
+     "key": "napoleon_bust",
+     "name": "Napoleon Bonaparte",
+     "role": "First Consul of France",
+     "side": "right",
+     "y": 620,
+     "small": true,
+     "focus": "50% 30%",
+     "atWord": "Napoleon's",
+     "hold": 2.6
+    },
+    {
+     "type": "marker",
+     "text": "Haiti (Saint-Domingue)",
+     "at": [
+      -72.3,
+      19.0
+     ],
+     "atWord": "Haiti,",
+     "hold": 1.9
+    }
+   ]
+  },
+  {
+   "id": "ask",
+   "say": "On April 11, France asks: what would you pay for all of Louisiana?",
+   "camera": {
+    "fit": "FOCUS",
+    "pad": 0.08,
+    "pitch": 36,
+    "yaw": -12
+   },
+   "date": "1803-04-11",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "world_map",
+     "text": "The offer"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "LOUISIANA"
+     ],
+     "atWord": "all"
+    },
+    {
+     "type": "callout",
+     "text": "All of Louisiana?",
+     "y": 900,
+     "size": 72,
+     "hold": 1.1,
+     "atWord": "all"
+    }
+   ]
+  },
+  {
+   "id": "deal",
+   "say": "Nineteen days later, the deal is signed: fifteen million dollars.",
+   "date": "1803-04-30",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "scroll",
+     "text": "The deal"
+    },
+    {
+     "type": "bigNumber",
+     "value": 15000000,
+     "prefix": "$",
+     "label": "$11.25M + $3.75M IN CLAIMS",
+     "coins": true,
+     "coinsCount": 14,
+     "dur": 0.9,
+     "hold": 1.3,
+     "y": 900,
+     "atWord": "fifteen"
+    }
+   ]
+  },
+  {
+   "id": "acre",
+   "say": "Under three cents an acre.",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "coin3d",
+     "text": "The price"
+    },
+    {
+     "type": "bigNumber",
+     "value": 2.8,
+     "decimals": 1,
+     "prefix": "≈ ",
+     "suffix": "¢",
+     "label": "PER ACRE · 828,000 SQ MI",
+     "dur": 0.6,
+     "hold": 1.25,
+     "y": 900
+    }
+   ]
+  },
+  {
+   "id": "legal",
+   "say": "Jefferson isn't even sure it's constitutional. He buys it anyway.",
+   "date": "1803-10-20",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "classical_building",
+     "text": "Is it legal?"
+    },
+    {
+     "type": "portrait",
+     "key": "jefferson_bust",
+     "name": "Thomas Jefferson",
+     "role": "wanted an amendment",
+     "side": "left",
+     "y": 620,
+     "small": true,
+     "focus": "50% 30%",
+     "atWord": "Jefferson",
+     "hold": 3.3
+    },
+    {
+     "type": "callout",
+     "text": "Senate: 24 – 7",
+     "sub": "October 20, 1803",
+     "y": 900,
+     "size": 72,
+     "hold": 0.8,
+     "atWord": "buys"
+    },
+    {
+     "type": "callout",
+     "text": "Constitutional?",
+     "sub": "Jefferson drafted an amendment",
+     "y": 900,
+     "size": 64,
+     "atWord": "sure",
+     "hold": 1.1
+    }
+   ]
+  },
+  {
+   "id": "double",
+   "say": "The United States doubles in size.",
+   "date": "1803-12-20",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "star3d",
+     "text": "Twice as big"
+    },
+    {
+     "type": "declare",
+     "id": "LOUISIANA",
+     "atWord": "doubles",
+     "noLabel": true
+    },
+    {
+     "type": "callout",
+     "text": "×2",
+     "sub": "handover: New Orleans, Dec 20, 1803",
+     "y": 880,
+     "size": 110,
+     "hold": 1.0,
+     "atWord": "doubles"
+    }
+   ],
+   "camera": {
+    "center": [
+     -92,
+     39
+    ],
+    "span": 44,
+    "pitch": 36,
+    "yaw": -14
+   }
+  },
+  {
+   "id": "borders",
+   "say": "But nobody knows where the borders are. The treaty doesn't say.",
+   "camera": {
+    "fit": "FOCUS",
+    "pad": 0.12,
+    "pitch": 30,
+    "yaw": 8
+   },
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "red_question_mark",
+     "text": "Borders?"
+    },
+    {
+     "type": "region",
+     "text": "Spanish lands",
+     "at": [
+      -108,
+      34
+     ],
+     "atWord": "borders",
+     "hold": 1.9
+    },
+    {
+     "type": "region",
+     "text": "British lands",
+     "at": [
+      -112,
+      47.6
+     ],
+     "atWord": "borders",
+     "hold": 1.9
+    },
+    {
+     "type": "callout",
+     "text": "Shown as settled 1818–19",
+     "size": 40,
+     "y": 940,
+     "hold": 1.2,
+     "atWord": "treaty"
+    }
+   ],
+   "hideChapter": true,
+   "hideDate": true
+  },
+  {
+   "id": "natives",
+   "say": "And the land is home to many Native nations, who never agreed to the sale.",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "mountain",
+     "text": "Native nations"
+    },
+    {
+     "type": "region",
+     "text": "Mandan",
+     "at": [
+      -101.2,
+      47.3
+     ],
+     "atWord": "many",
+     "hold": 2.3
+    },
+    {
+     "type": "region",
+     "text": "Lakota",
+     "at": [
+      -101.5,
+      44.3
+     ],
+     "atWord": "many",
+     "hold": 2.3
+    },
+    {
+     "type": "region",
+     "text": "Crow",
+     "at": [
+      -107.5,
+      45.6
+     ],
+     "atWord": "Native",
+     "hold": 2.0
+    },
+    {
+     "type": "region",
+     "text": "Pawnee",
+     "at": [
+      -98.5,
+      41.3
+     ],
+     "atWord": "Native",
+     "hold": 2.0
+    },
+    {
+     "type": "region",
+     "text": "Osage",
+     "at": [
+      -94.8,
+      37.6
+     ],
+     "atWord": "nations,",
+     "hold": 1.8
+    },
+    {
+     "type": "region",
+     "text": "Caddo",
+     "at": [
+      -93.8,
+      32.6
+     ],
+     "atWord": "nations,",
+     "hold": 1.8
+    },
+    {
+     "type": "callout",
+     "text": "Approximate areas, c. 1803",
+     "size": 36,
+     "y": 980,
+     "hold": 0.8,
+     "atWord": "agreed"
+    }
+   ]
+  },
+  {
+   "id": "today",
+   "say": "Today, that's all or part of fifteen states.",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "world_map",
+     "text": "Today"
+    },
+    {
+     "type": "ghost",
+     "id": "STATES_TODAY",
+     "atWord": "Today,",
+     "hold": 2.0
+    },
+    {
+     "type": "callout",
+     "text": "15 states",
+     "sub": "all or part",
+     "y": 900,
+     "size": 90,
+     "hold": 0.8,
+     "atWord": "fifteen"
+    }
+   ],
+   "hideDate": true
+  },
+  {
+   "id": "loop",
+   "say": "All because…",
+   "camera": {
+    "center": [
+     -90.3,
+     30.3
+    ],
+    "span": 22,
+    "dur": 1.0,
+    "pitch": 18,
+    "yaw": -8
+   },
+   "hideLocator": true,
+   "hideChapter": true,
+   "actions": [
+    {
+     "type": "recolor",
+     "ids": [
+      "LOUISIANA"
+     ],
+     "atWord": "All"
+    },
+    {
+     "type": "marker",
+     "text": "New Orleans",
+     "at": [
+      -90.07,
+      29.95
+     ],
+     "atWord": "All",
+     "hold": 1.6
+    }
+   ],
+   "hideDate": true
+  }
+ ],
+ "thumb": {
+  "kicker": "France offered",
+  "main": "All of this",
+  "badge": "$15M",
+  "badgeSub": "under 3¢ an acre",
+  "fit": [
+   "LOUISIANA",
+   "US1803"
+  ],
+  "mapBox": [
+   860,
+   60,
+   1880,
+   1020
+  ]
+ },
+ "da": 2,
+ "seriesId": "redrawn",
+ "audio": "louisiana-1803",
+ "remasterOf": "louisiana-1803",
+ "whisper": "and doubled a country overnight",
+ "keywords": [
+  "Louisiana",
+  "Napoleon",
+  "Jefferson",
+  "France",
+  "Spain",
+  "Mississippi",
+  "New Orleans",
+  "doubled"
+ ]
+}
