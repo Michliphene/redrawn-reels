@@ -1,0 +1,95 @@
+{
+ "composition": "Money",
+ "series": "RECEIPTS",
+ "seriesId": "receipts",
+ "da": 2,
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "voice_name": "George (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.04
+  },
+  "maxPause": 0.3
+ },
+ "id": "ferrari-10",
+ "episode": 10,
+ "title": "What Ferrari makes on every car",
+ "whisper": "every cent from the 2025 results",
+ "source": "Ferrari FY2025 results · per car, per €10: our calc.",
+ "renderer": "raea/ferrari-3d (this cue sheet holds the voice text; the picture is the raea composition)",
+ "keywords": [
+  "fewer",
+  "purpose",
+  "left",
+  "profit",
+  "more"
+ ],
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Ferrari made {€155,000|a hundred and fifty-five thousand euros} on every car it shipped in 2025.",
+   "actions": []
+  },
+  {
+   "id": "twist",
+   "say": "And it shipped fewer cars than the year before. On purpose.",
+   "actions": []
+  },
+  {
+   "id": "total",
+   "say": "{13,640|Thirteen thousand six hundred and forty} cars, {112|a hundred and twelve} fewer. Yet sales grew to {€7.1B|seven point one billion euros}.",
+   "actions": []
+  },
+  {
+   "id": "order",
+   "say": "And the order book already runs to the end of {2027|twenty twenty-seven}.",
+   "actions": []
+  },
+  {
+   "id": "cost",
+   "say": "Now follow {€10|ten euros} of what Ferrari makes. {€4.83|Four euros eighty-three} goes into making what it sells.",
+   "actions": []
+  },
+  {
+   "id": "company",
+   "say": "Research, for the road and the track: {€1.29|one euro twenty-nine}. Selling, admin and the rest: {93¢|ninety-three cents}.",
+   "actions": []
+  },
+  {
+   "id": "keep",
+   "say": "What's left is {€2.95|two euros ninety-five}. That's {€2.1B|two point one billion euros} of operating profit, up {12%|twelve percent}.",
+   "actions": []
+  },
+  {
+   "id": "brand",
+   "say": "Sponsors, Formula 1 and the brand added {€820M|eight hundred and twenty million euros}, up {22%|twenty-two percent}.",
+   "actions": []
+  },
+  {
+   "id": "percar",
+   "say": "Cars and parts brought in about {€440,000|four hundred and forty thousand euros} per car shipped, up {6%|six percent}.",
+   "actions": []
+  },
+  {
+   "id": "point",
+   "say": "Ferrari doesn't sell more cars. It sells every car for more.",
+   "actions": []
+  },
+  {
+   "id": "ask",
+   "say": "Would you join the waiting list? Tell me in the comments.",
+   "actions": []
+  },
+  {
+   "id": "loop",
+   "say": "So next time a Ferrari drives past, remember:",
+   "actions": []
+  }
+ ]
+}

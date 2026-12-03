@@ -1,0 +1,101 @@
+{
+ "composition": "Money",
+ "series": "RECEIPTS",
+ "seriesId": "receipts",
+ "da": 2,
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "voice_name": "George (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.04
+  },
+  "maxPause": 0.3
+ },
+ "id": "nvidia-10",
+ "episode": 11,
+ "title": "What Nvidia keeps of every $10",
+ "whisper": "every cent from the fiscal 2026 results",
+ "source": "NVIDIA FY2026 results · per $10: our calc.",
+ "renderer": "raea/nvidia-3d (this cue sheet holds the voice text; the picture is the raea composition)",
+ "keywords": [
+  "keeps",
+  "twice",
+  "gamers",
+  "left",
+  "profit",
+  "shovels"
+ ],
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Nvidia keeps {$6.04|six dollars and four cents} of every {$10|ten dollars} it sells.",
+   "actions": []
+  },
+  {
+   "id": "twist",
+   "say": "That's twice what Ferrari keeps.",
+   "actions": []
+  },
+  {
+   "id": "total",
+   "say": "In the year to January 2026, it sold {$215.9B|two hundred and sixteen billion dollars} of chips and systems, up {65%|sixty-five percent}.",
+   "actions": []
+  },
+  {
+   "id": "gaming",
+   "say": "It started out making graphics cards for gamers. Now gamers bring in just {74¢|seventy-four cents} of every {$10|ten dollars}.",
+   "actions": []
+  },
+  {
+   "id": "dc",
+   "say": "Almost {$9|nine dollars} comes from data centers: the chips that train and run AI.",
+   "actions": []
+  },
+  {
+   "id": "cost",
+   "say": "Now follow {$10|ten dollars}. Building the chips and systems: {$2.89|two dollars eighty-nine}.",
+   "actions": []
+  },
+  {
+   "id": "company",
+   "say": "Research: {86¢|eighty-six cents}. Selling and admin: {21¢|twenty-one cents}.",
+   "actions": []
+  },
+  {
+   "id": "keep",
+   "say": "What's left is {$6.04|six dollars and four cents}. That's {$130B|a hundred and thirty billion dollars} of operating profit.",
+   "actions": []
+  },
+  {
+   "id": "day",
+   "say": "About {$358M|three hundred and fifty-eight million dollars} a day.",
+   "actions": []
+  },
+  {
+   "id": "who",
+   "say": "In its last quarter, the big cloud companies were just over half of its data center sales.",
+   "actions": []
+  },
+  {
+   "id": "point",
+   "say": "Nvidia doesn't dig for AI gold. It sells the shovels.",
+   "actions": []
+  },
+  {
+   "id": "ask",
+   "say": "Would you rather own the shovel or the gold? Tell me in the comments.",
+   "actions": []
+  },
+  {
+   "id": "loop",
+   "say": "So next time you ask an AI something, remember:",
+   "actions": []
+  }
+ ]
+}

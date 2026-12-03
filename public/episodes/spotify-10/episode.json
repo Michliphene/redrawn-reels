@@ -1,0 +1,94 @@
+{
+ "composition": "Money",
+ "series": "RECEIPTS",
+ "seriesId": "receipts",
+ "da": 2,
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "voice_name": "George (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.04
+  },
+  "maxPause": 0.3
+ },
+ "id": "spotify-10",
+ "episode": 9,
+ "title": "Where your Spotify money goes",
+ "whisper": "every cent from the 2025 annual report",
+ "source": "Spotify 20-F FY2025 (SEC) · per €10: our calc.",
+ "renderer": "raea/spotify-3d (this cue sheet holds the voice text; the picture is the raea composition)",
+ "keywords": [
+  "keeps",
+  "profit",
+  "royalties",
+  "left"
+ ],
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Spotify keeps {€1.28|one euro twenty-eight} of every {€10|ten euros} it makes.",
+   "actions": []
+  },
+  {
+   "id": "twist",
+   "say": "And until 2024, it had never made a net profit in a full year.",
+   "actions": []
+  },
+  {
+   "id": "total",
+   "say": "In 2025, it took in {€17.2B|seventeen point two billion euros}. Almost nine euros in ten came from subscriptions.",
+   "actions": []
+  },
+  {
+   "id": "arpu",
+   "say": "Family plans, students and cheaper countries bring the average subscriber down to {€4.63|four euros sixty-three} a month.",
+   "actions": []
+  },
+  {
+   "id": "music",
+   "say": "Now follow {€10|ten euros}. {€6.80|Six euros eighty} goes straight back out: mostly royalties to labels, publishers and artists, plus the cost of streaming.",
+   "actions": []
+  },
+  {
+   "id": "company",
+   "say": "Building the app: {81¢|eighty-one cents}. Marketing: {83¢|eighty-three cents}. Offices and admin: {28¢|twenty-eight cents}.",
+   "actions": []
+  },
+  {
+   "id": "keep",
+   "say": "What's left is {€1.28|one twenty-eight}. That's {€2.2B|two point two billion euros} of operating profit, its best year yet.",
+   "actions": []
+  },
+  {
+   "id": "ads",
+   "say": "The free tier? Ads brought in {€1.8B|one point eight billion}, but {82¢|eighty-two cents} of every euro went to costs.",
+   "actions": []
+  },
+  {
+   "id": "you",
+   "say": "So of your {€4.63|four sixty-three} a month, about {€3|three euros} pays for what you play.",
+   "actions": []
+  },
+  {
+   "id": "point",
+   "say": "Spotify doesn't own the music. It rents it, and keeps the change.",
+   "actions": []
+  },
+  {
+   "id": "ask",
+   "say": "Would you pay more for Spotify? Tell me in the comments.",
+   "actions": []
+  },
+  {
+   "id": "loop",
+   "say": "So next time you press play, remember:",
+   "actions": []
+  }
+ ]
+}
