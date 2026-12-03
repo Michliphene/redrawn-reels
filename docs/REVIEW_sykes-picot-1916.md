@@ -228,3 +228,82 @@ The "nothing" in the first hook applies only to the Anatolian zone. Voice it as 
 - **YouTube Shorts:** the first second decides "viewed vs swiped". Use the coloured frame 0 (fix 1).
   - Title: "Sykes-Picot didn't draw most of the Middle East's borders". This is the hedged form, true per SOURCES.
   - Shorts loops automatically, so the seam fix (3) also helps here.
+
+## Reel review — pass 2 (2026-12-03)
+
+Render `out/sykes-picot-1916.mp4` from 15:27 runs 55.2 s; the voice ends at 54.57 s. `npm run validate` gives `[ ok ]`: no ✗ and no !.
+Evidence:
+- All 14 regenerated beat sheets and cues.md.
+- Frames 0–11 one by one.
+- Extra frames at 3.0, 3.3, 3.6, 11.0 (card crop at full res), 17.6, 22.4, 47.8, 54.5, 54.8, 54.9 and 55.0 s.
+- I ran no stills or render, because the CPU is busy with partition-1947.
+
+### Verdict: 8/10. Postable: yes. No P1 is left.
+All six P1s from pass 1 are fixed. The overlay → payoff → loop run is now the strongest stretch of the reel.
+I still recommend one more render before posting, for the five P2s below. Four are cue-only changes; P2-5 needs a prep-script data fix.
+
+**3 biggest problems left**
+1. **Frame 0 is still the brown slab.** The hook ghosts start at `atTime: 0` and `Map3D` fades them in over 0.4 s while they shrink from 1.6× scale. Frame 0, which is the default cover on some platforms, has no colour. Frames 1–5 show a lavender wash. The virality fix #1 therefore never reaches frame 0, and the loop seam is still coloured 1926 → brown.
+2. **The MYTH stamp lands just as the coloured plan disappears.** The ghosts' hold of 3.0 means they fade out over 3.0–3.5 s, and the stamp lands at 3.22 s. At 3.6 s, MYTH sits on bare brown. The contradiction (stamp on the plan) is lost.
+3. **Leaks across beats.**
+   - The "Printed in Izvestia & Pravda" callout runs 1.0 s past the cut into `fall`, over "Then the plan…". Callouts are not in the cut clamp.
+   - In `zones`, "B · British" still covers "international" at 17.4–17.8 s.
+   - In `mosul`, the marker and the "zone A · French" label run about 1.4 s into the 1920 header.
+
+### Status of pass-1 items
+| # | Item | Status |
+|---|---|---|
+| 1 | payoff callout "Mostly not" | ✓ It is up 49.35–51.95 s, at y≈1065–1165, and clears the loop labels. |
+| 2 | Nov 1917 | ✓ The date block shows NOV 1917. |
+| 3 | GEORGES-PICOT caption cut | ✓ It wraps onto its own line. |
+| 4 | archive card | ✓ It spans x 170–910 and y 360–1140, and the captions are clear. The credit is ~22 px: readable, small (P3-3). |
+| 5 | title/date overlap at the loop | ✓ The date block is gone before the title returns, and 54.8 s is clean. |
+| 6 | MYTH stamp | ◐ It is bigger and readable for ~0.6 s, but it lands on a fading plan (P2-2). |
+| 7 | ghost opacity | ✓ Blue and red now read as blue and pink. |
+| 8 | A · French / B · British | ✓ The labels are added, but they collide with "international" (P2-4). |
+| 9 | overlay / payoff | ✓ The "1916 plan" label, the pink SP_RED and the payoff pulses are in. |
+| 10 | SP_BLUE_N / Lausanne | ◐ The northern-zone ghost is correct. "Turkey wins its war" on 24 JUL 1923 is still unnamed (P3-1). |
+| 11 | leak: Petrograd + Izvestia, no emoji | ✓ But the callout leaks into `fall` (P2-3). |
+| 12 | mosul | ◐ The zone-A label is added. The IRQ pulse (modern Iraq in 1918) and the 3.2 s marker hold remain (P2-5). |
+| 13 | Palestine/Transjordan labels touch | ✗ They still overlap at 50.7–55 s (P2-6). |
+| 14 | SOURCES script | ✓ It matches the `say` lines. Row 29 still says "date block 23 Nov 1917": change it to "November 1917". |
+| 15 | OTTOMAN EMPIRE through the card | ✗ It is still visible at 9.21 s (P3-2). |
+| 16 | trj "not on the map" | ✗ The SP_LINES ghost is barely visible at 35.7 s and nothing on screen says "zone B" (P3-1). |
+| 17 | frame 0 / seam | ◐ The hook now shows colour, but not at frame 0 (P2-1). |
+
+### Fixes (priority order)
+1. **[P2] hook · frame 0 · No colour on frame 0, and the loop seam does not match.** Start the ghosts before frame 0 so they are fully in at t=0. A negative `atTime` is accepted by `schedule.ts:25`. With −0.6, the fade-in ends at −0.2 and the scale is ≈1.02 at t=0. Apply this to all four hook ghosts:
+   `{"type":"ghost","id":"SP_BLUE","color":"#4F86E0","opacity":0.9,"atTime":-0.6,"hold":4.0}` (same for SP_RED, SP_BROWN and SP_LINES).
+   They then hold until 3.4 s and fade out over 3.4–3.9 s, under the stamp and into the cut to `deal` (fixes P2-2 too).
+   The loop end already shows the same three ghosts, so the seam becomes ghosts → ghosts.
+   Component alternative: in `Map3D.tsx:144`, skip the ramp when `g.t <= 0` (`const o = g.t <= 0 ? 1 - ramp(t, g.t + hold, 0.5) : …`, with `s = 1`).
+2. **[P2] hook · 3.0–3.6 s · MYTH lands on bare brown.** Fixed by #1 (hold 4.0 from −0.6).
+   - The stamp's rotated corner reaches x≈935 at y≈880–1000, just inside the right-hand platform zone.
+   - Component: `Overlays.tsx:84` `right: -30` → `right: 10`.
+3. **[P2] leak→fall · 21.86–22.65 s · The Izvestia callout survives the cut.** It sits over the `fall` map and "Then the plan".
+   - Episode fix: `"hold": 0.7` on the callout (21.05 + 0.7 = 21.75 s, before the cut). It still has 0.5 s after "publish it."
+   - Component (optional): add `callout: 2` to the `HOLD` map in `Atlas.tsx:54` so every cut clamps callouts.
+4. **[P2] zones · 16.7–17.8 s · "B · British" (hold 2.6) overlaps "international".** In `zones`, change the B label to `"hold": 1.4` (ends 16.63 s, before Palestine).
+   - Optionally move the international label off the B area: `"at": [32.6, 31.2]`.
+5. **[P2] mosul → mandates · 25.64–27.8 s · Leftovers from pass 1, #12.**
+   - Remove `{"type":"pulse","ids":["IRQ"],"atWord":"Mosul."}`: it outlines modern Iraq in 1918.
+   - Marker `"hold": 1.6` (ends 26.2 s).
+   - "zone A · French" label `"hold": 1.5`.
+   - Nothing pinned to Mosul should sit under the "25 APR 1920" header.
+6. **[P2] loop · 50.7–55.2 s · "Palestine" and "Transjordan" overlap in the cover-worthy end state.** This is a data fix in `scripts/prep-sykes.mjs`: TRJ `properties.label` → `[36.9, 30.7]`, PAL → `[34.9, 31.6]`.
+   - At 54.8 s, "Lebanon" also touches the brown ghost. The PAL move helps.
+   - It matters because this is the frame the loop lands on.
+7. **[P3] turkey · 37.9 s · "Turkey wins its war" over 24 JUL 1923.** Name what the date is: `{"type":"chapter","emoji":"scroll","text":"Treaty of Lausanne","atWord":"1923:"}`.
+   - That also replaces the stale "The rewrite" whisper for one beat.
+   - Then restore "The rewrite" in `mosul2`: `{"type":"chapter","emoji":"oil_drum","text":"The rewrite","atWord":"1926:"}`.
+8. **[P3] trj · 35.7 s · "It's not on the map" has nothing to show.** `{"type":"label","text":"1916: inside zone B","at":[37.2,30.4],"size":"md","atWord":"map","hold":0.6}`.
+9. **[P3] deal→map · 9.2 s · "OTTOMAN EMPIRE" shows through the fading-in card.** Region `"hold": 1.8`.
+10. **[P3] map · 9.2–12.4 s · The archive credit is ~22 px.** Component: `Overlays.tsx` credit `fontSize: 26`. Its 3.4 s with nothing new on screen is acceptable for a real artefact.
+11. **[P3] hook · frame 0 · The whisper "it wasn't two men in 1916" is absent on frame 0 and fades in over frames 1–3.** In `Header`, start the whisper at full opacity when `t < hookEnd`, as the title already does.
+12. **[P3] loop · 51.1–53.9 s · 2.7 s with nothing new after the pulse.** Optional: an earlier `"atWord":"deals."` on one ghost (SP_LINES, hold 2.6) gives the hinge to the 1916 plan.
+
+### Accuracy re-check (on screen vs SOURCES.md)
+All on-screen dates match SOURCES.md: MAY 1916, 8 May 1916, NOV 1917, DEC 1918, 25 APR 1920, APR 1921, 24 JUL 1923, 5 JUN 1926.
+The callouts and labels are also covered: "Izvestia & Pravda", "A · French", "B · British", "zone A · French", "1916 plan", "Mostly not", and Alexandretta in Syria in 1926.
+- "Turkey wins its war" on the 1923 date stays loose: the Anatolian zone was lost in 1921 (Ankara agreement) and the war ended in 1922. Fix #7 makes the 1923 date the treaty.
+- Owner still to tick: 25 Apr 1920 and Apr 1921.

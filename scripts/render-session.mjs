@@ -76,7 +76,13 @@ export async function openRenderSession(id, extra = {}, compositionOverride) {
   const registry = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/studio.json'), 'utf8')).series;
   const composition = compositionOverride ?? spec.composition ?? registry[spec.seriesId]?.composition ?? 'Episode';
   const chromiumOptions = { gl: process.env.REMOTION_GL ?? (process.platform === 'linux' ? 'swangle' : 'angle') };
-  const browserExecutable = process.env.REMOTION_CHROME;
+  // the pre-installed headless shell (cloud containers have no route to Remotion's download host)
+  const browserExecutable = process.env.REMOTION_CHROME ?? (() => {
+    const base = '/opt/pw-browsers';
+    if (process.platform !== 'linux' || !fs.existsSync(base)) return undefined;
+    const d = fs.readdirSync(base).find((x) => x.startsWith('chromium_headless_shell-'));
+    return d ? path.join(base, d, 'chrome-headless-shell-linux64/chrome-headless-shell') : undefined;
+  })();
   const inputProps = { requireWebgl: true, ...extra, episodeId: id };
   const server = await serveLocal(serveUrl);
   let browser;
