@@ -337,6 +337,43 @@
    ]
   },
   {
+   "id": "blockade",
+   "say": "{1948|Nineteen forty-eight}. The Soviets block every road and railway into West Berlin. For eleven months, Western planes fly in food and coal.",
+   "camera": {
+    "center": [
+     13.35,
+     52.47
+    ],
+    "span": 5.0,
+    "pitch": 46,
+    "yaw": 8
+   },
+   "date": "1948-06-24",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "flag",
+     "text": "The blockade"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "BERLIN_W"
+     ],
+     "atWord": "block"
+    },
+    {
+     "type": "callout",
+     "text": "Berlin Airlift",
+     "sub": "June 1948 – May 1949",
+     "size": 60,
+     "y": 1000,
+     "atWord": "eleven",
+     "hold": 2.6
+    }
+   ]
+  },
+  {
    "id": "two",
    "say": "In {1949|nineteen forty-nine}, the three western zones become West Germany. The Soviet zone becomes East Germany.",
    "camera": {
@@ -410,8 +447,46 @@
    ]
   },
   {
+   "id": "exodus",
+   "say": "By {1961|nineteen sixty-one}, about {3.5 million|three and a half million} East Germans have left for the West.",
+   "camera": {
+    "center": [
+     11.6,
+     51.4
+    ],
+    "span": 10.5,
+    "pitch": 52,
+    "yaw": -4
+   },
+   "date": "1961",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "flag",
+     "text": "The exodus"
+    },
+    {
+     "type": "bigNumber",
+     "value": 3500000,
+     "label": "LEFT EAST GERMANY BY 1961",
+     "dur": 0.9,
+     "hold": 2.2,
+     "y": 900,
+     "atWord": "3.5"
+    },
+    {
+     "type": "ghost",
+     "id": "IGB",
+     "color": "#FFC94D",
+     "atWord": "East",
+     "hold": 2.4,
+     "opacity": 1
+    }
+   ]
+  },
+  {
    "id": "wall",
-   "say": "{1961|nineteen sixty-one}. East Germany walls off West Berlin.",
+   "say": "That August, East Germany walls off West Berlin: over {150|a hundred and fifty} kilometres around the city.",
    "camera": {
     "center": [
      13.3,
@@ -452,12 +527,23 @@
      "size": "md",
      "atWord": "West",
      "hold": 1.8
+    },
+    {
+     "type": "label",
+     "text": "over 150 km",
+     "at": [
+      13.05,
+      52.62
+     ],
+     "size": "md",
+     "atWord": "kilometres",
+     "hold": 1.8
     }
    ]
   },
   {
    "id": "fall",
-   "say": "{1989|nineteen eighty-nine}. The wall opens.",
+   "say": "{1989|Nineteen eighty-nine}. After {28|twenty-eight} years, the wall opens.",
    "camera": {
     "center": [
      13.35,
@@ -498,7 +584,7 @@
   },
   {
    "id": "unite",
-   "say": "October 3rd, {1990|nineteen ninety}: East Germany joins the West.",
+   "say": "Less than a year later, on October 3rd, {1990|nineteen ninety}, East Germany joins the West.",
    "camera": {
     "fit": "FOCUS",
     "pad": 0.1,
