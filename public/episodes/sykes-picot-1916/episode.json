@@ -122,7 +122,7 @@
   },
   {
    "id": "deal",
-   "say": "In {May 1916|May, nineteen sixteen}, Britain and France secretly carve up the Ottoman Empire's Arab lands.",
+   "say": "In {May 1916|May, nineteen sixteen}, Britain and France secretly carve up the Ottoman Empire's Arab lands, with Russia's consent.",
    "camera": {
     "center": [
      40.2,
@@ -283,7 +283,7 @@
   },
   {
    "id": "leak",
-   "say": "{1917|Nineteen seventeen}: Russia's new Bolshevik rulers publish it.",
+   "say": "{1917|Nineteen seventeen}: Russia's new Bolshevik rulers publish it. The secret is out.",
    "camera": {
     "center": [
      31.5,
@@ -365,7 +365,7 @@
   },
   {
    "id": "mosul",
-   "say": "{1918|Nineteen eighteen}: France lets Britain have Mosul.",
+   "say": "{1918|Nineteen eighteen}: France lets Britain have Mosul, in a verbal deal between their leaders.",
    "camera": {
     "center": [
      43.6,
@@ -413,7 +413,7 @@
   },
   {
    "id": "mandates",
-   "say": "{1920|Nineteen twenty}: France gets Syria and Lebanon. Britain gets Iraq, and Palestine too.",
+   "say": "{1920|Nineteen twenty}: France gets Syria and Lebanon. Britain gets Iraq, and Palestine too. The League of Nations later confirms most of it.",
    "camera": {
     "center": [
      39.6,
