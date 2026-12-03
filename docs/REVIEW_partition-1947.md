@@ -262,3 +262,34 @@ stories instead of a Kashmir argument. Moderate early and hide slurs. Do not rep
   the map to chase that reach.
 
 **VIRALITY SCORE: 84/100 (8.4/10) — can break out**
+
+## Reel review — pass 3 (2026-12-03, render 51.2 s)
+
+**Verdict: 8.0/10, postable (no P1).** Every date and figure on screen matches SOURCES.md; Kashmir is never coloured
+for either side (grey on "joins", xl DISPUTED on "rejects", "Kashmir (disputed)" in the loop). Validate: 0 ✗, 0 !.
+Previous items: P1 #1 and #2 fixed; hook #4 fixed (number and Bengal ribbon on frame 0); #5, #6, #8, #9, #10, #13 fixed.
+Still open: #7 callout sub-line ≈20 px, #11 "today's flag" ≈22 px and the conceal not visible, #12 timeline marker at 1947.
+
+Fixes applied after this pass (cue sheet only, no new voice):
+1. loop: allLabels replaced by four labels that end before "down" + the frame-0 "10–20 million" back on "down" (loop seam; SSIM was 0.80 on stills).
+2. published: Radcliffe paths held 9.4 s so the line stays under "flee across it" and the death toll.
+3. exodus: "10–20 million uprooted" moved west off the crowd; chapter "The exodus".
+4. published: "public 17 Aug" label lower, 1.2 s, ends before PUNJAB.
+5. wings: "~1,000 mi" as a md label (readable), path hold 1.2 s.
+6. radcliffe: wider camera so the Bengal ribbon is inside the frame.
+7. leave: PAKISTAN label 0.9 s (no linger under the 8 JUL date).
+8. bangla: conceal of East Pakistan moved to "Bangladesh." (on the reveal).
+Not done (shared code, would change other episodes): minimum 28 px for callout sub-lines and flag notes, timeline marker.
+
+## Virality review — pass 4 (2026-12-03, render 51.8 s after reel pass 3)
+
+**89/100 · 8.9/10 — strong breakout odds (+5 vs 84).** A 23/25 · B 22/25 · C 10/10 (SSIM 0.874) · D 12/15 · E 10/10 ·
+F 12/15. 2.81 w/s, 6.9 cues/10 s, −14.3 LUFS.
+Applied after this pass: "THE PLAN: SPLIT IN TWO" over the 6.5–10 s plateau; "line published 17 Aug · AFTER
+independence"; hook lines end before "This is British India"; BENGAL ends before the exodus close-up (button zone);
+duplicate "Bangladesh" label removed from the loop; hook numbers moved off the Bengal line.
+Not applied: London–Rome scale anchor (needs a sourced distance row), Radcliffe portrait (needs a cleared photo),
+dropping the whisper.
+- Cover: 1.0 s. Caption: "A lawyer who had never been to India got about five weeks to draw this line. It was made public after independence, and 10–20 million people were uprooted." #Partition1947 #history #maps
+- YouTube title: "How one line split British India (Partition 1947)"
+- Platform note: the neutral Kashmir map may get reach limits in India; do not change the map for reach.
