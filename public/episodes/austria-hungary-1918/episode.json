@@ -1,0 +1,471 @@
+{
+ "id": "austria-hungary-1918",
+ "episode": 15,
+ "series": "REDRAWN",
+ "seriesId": "redrawn",
+ "da": 2,
+ "title": "How an empire broke apart",
+ "whisper": "Austria-Hungary, autumn 1918",
+ "format": "explainer",
+ "data": "data/austriahungary1918.geojson",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "respell": {},
+  "kokoro_fallback": {
+   "voice": "am_michael",
+   "speed": 1.12
+  },
+  "maxPause": 0.28
+ },
+ "timeline": {
+  "from": "1918-10-01",
+  "to": "1920-07-01",
+  "step": 1
+ },
+ "palette": {
+  "start": "#C9A54A",
+  "startStroke": "#E3C676",
+  "ids": {
+   "CSK": "#4F86E0",
+   "YUG": "#7FB069",
+   "HUN": "#3E9C8F",
+   "AUT": "#C94A4A",
+   "POL": "#E9E2D0",
+   "ROU": "#E0B23A",
+   "ITA": "#8FB8A8"
+  },
+  "static": {}
+ },
+ "counter": false,
+ "legend": false,
+ "keywords": [
+  "empire",
+  "Austria-Hungary",
+  "Czechoslovakia",
+  "Prague",
+  "Hungary",
+  "Austria",
+  "Vienna",
+  "Budapest",
+  "Poland",
+  "Romania",
+  "Italy",
+  "Yugoslavia",
+  "Serbia",
+  "Slavs"
+ ],
+ "beats": [
+  {
+   "id": "hook",
+   "say": "In two weeks of {1918|nineteen eighteen}, this empire fell apart.",
+   "camera": {
+    "fit": "FOCUS",
+    "pad": 0.1,
+    "pitch": 56
+   },
+   "date": null,
+   "hideTimeline": true,
+   "actions": [
+    {
+     "type": "callout",
+     "text": "Two weeks",
+     "sub": "28 Oct – 12 Nov 1918",
+     "size": 80,
+     "y": 1010,
+     "atTime": 0,
+     "hold": 3.2
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "CSK",
+      "YUG",
+      "HUN",
+      "AUT",
+      "POL",
+      "ROU",
+      "ITA"
+     ],
+     "atWord": "apart."
+    }
+   ]
+  },
+  {
+   "id": "empire",
+   "say": "Austria-Hungary: one emperor, two capitals, Vienna and Budapest.",
+   "camera": {
+    "fit": "FOCUS",
+    "pad": 0.06,
+    "pitch": 50,
+    "yaw": -6
+   },
+   "date": "1918-10",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "crown",
+     "text": "The empire"
+    },
+    {
+     "type": "marker",
+     "text": "Vienna",
+     "at": [
+      16.37,
+      48.21
+     ],
+     "atWord": "Vienna",
+     "hold": 2.0
+    },
+    {
+     "type": "marker",
+     "text": "Budapest",
+     "at": [
+      19.04,
+      47.5
+     ],
+     "atWord": "Budapest.",
+     "hold": 1.6
+    }
+   ]
+  },
+  {
+   "id": "war",
+   "say": "October {1918|nineteen eighteen}. The war is nearly over, and the peoples of the empire move first.",
+   "camera": {
+    "fit": "FOCUS",
+    "pad": 0.04,
+    "pitch": 46,
+    "yaw": 6
+   },
+   "date": "1918-10",
+   "actions": [
+    {
+     "type": "shake",
+     "amount": 5,
+     "atWord": "move"
+    }
+   ]
+  },
+  {
+   "id": "csk",
+   "say": "October 28th: Prague takes charge. Czechoslovakia is born.",
+   "camera": {
+    "center": [
+     17.0,
+     48.6
+    ],
+    "span": 13,
+    "pitch": 50,
+    "yaw": -8,
+    "cut": true
+   },
+   "date": "1918-10-28",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "flag",
+     "text": "The break-up"
+    },
+    {
+     "type": "marker",
+     "text": "Prague",
+     "at": [
+      14.42,
+      50.09
+     ],
+     "atWord": "Prague",
+     "hold": 1.6
+    },
+    {
+     "type": "declare",
+     "id": "CSK",
+     "atWord": "Czechoslovakia"
+    }
+   ]
+  },
+  {
+   "id": "scs",
+   "say": "The next day, the South Slavs break away. Within weeks, they join Serbia.",
+   "camera": {
+    "center": [
+     17.2,
+     45.6
+    ],
+    "span": 13,
+    "pitch": 50,
+    "yaw": 8
+   },
+   "date": "1918-10-29",
+   "actions": [
+    {
+     "type": "declare",
+     "id": "YUG",
+     "atWord": "break"
+    },
+    {
+     "type": "date",
+     "date": "1918-12-01",
+     "atWord": "Serbia."
+    },
+    {
+     "type": "label",
+     "text": "→ Kingdom of Serbs, Croats and Slovenes",
+     "at": [
+      17.0,
+      43.3
+     ],
+     "size": "md",
+     "atWord": "Serbia.",
+     "hold": 1.8
+    }
+   ]
+  },
+  {
+   "id": "hun",
+   "say": "October 31st: Hungary ends its union with Austria.",
+   "camera": {
+    "center": [
+     19.0,
+     47.0
+    ],
+    "span": 13,
+    "pitch": 50,
+    "yaw": -4
+   },
+   "date": "1918-10-31",
+   "actions": [
+    {
+     "type": "declare",
+     "id": "HUN",
+     "atWord": "Hungary"
+    }
+   ]
+  },
+  {
+   "id": "aut",
+   "say": "November 12th: Vienna declares a small republic, German-Austria.",
+   "camera": {
+    "center": [
+     15.6,
+     47.4
+    ],
+    "span": 13,
+    "pitch": 50,
+    "yaw": 6
+   },
+   "date": "1918-11-12",
+   "actions": [
+    {
+     "type": "declare",
+     "id": "AUT",
+     "atWord": "republic,"
+    }
+   ]
+  },
+  {
+   "id": "rest",
+   "say": "Poland, Romania and Italy take the rest.",
+   "camera": {
+    "fit": "FOCUS",
+    "pad": 0.06,
+    "pitch": 52
+   },
+   "date": "1918",
+   "actions": [
+    {
+     "type": "declare",
+     "id": "POL",
+     "atWord": "Poland,"
+    },
+    {
+     "type": "declare",
+     "id": "ROU",
+     "atWord": "Romania"
+    },
+    {
+     "type": "declare",
+     "id": "ITA",
+     "atWord": "Italy"
+    },
+    {
+     "type": "label",
+     "text": "1918–1920 · dates vary",
+     "at": [
+      18.5,
+      42.4
+     ],
+     "size": "md",
+     "atWord": "rest.",
+     "hold": 1.8
+    }
+   ]
+  },
+  {
+   "id": "treaties",
+   "say": "Peace treaties lock it in. Hungary loses {72|seventy-two} percent of its kingdom.",
+   "camera": {
+    "center": [
+     19.2,
+     46.8
+    ],
+    "span": 14,
+    "pitch": 46,
+    "yaw": 10,
+    "cut": true
+   },
+   "date": "1920-06-04",
+   "actions": [
+    {
+     "type": "chapter",
+     "emoji": "scroll",
+     "text": "The treaties"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "HUN"
+     ],
+     "atWord": "Hungary"
+    },
+    {
+     "type": "bigNumber",
+     "value": 72,
+     "from": 0,
+     "suffix": "%",
+     "label": "of the Kingdom of Hungary's land",
+     "y": 1000,
+     "atWord": "loses",
+     "hold": 2.4,
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "id": "seven",
+   "say": "Seven countries share the pieces.",
+   "camera": {
+    "fit": "FOCUS",
+    "pad": 0.06,
+    "pitch": 54,
+    "yaw": -4
+   },
+   "date": null,
+   "hideDate": true,
+   "actions": [
+    {
+     "type": "label",
+     "text": "Austria",
+     "at": [
+      14.6,
+      47.6
+     ],
+     "size": "md",
+     "atWord": "Seven",
+     "hold": 2.0
+    },
+    {
+     "type": "label",
+     "text": "Hungary",
+     "at": [
+      19.3,
+      47.1
+     ],
+     "size": "md",
+     "atWord": "Seven",
+     "hold": 2.0
+    },
+    {
+     "type": "label",
+     "text": "Czechoslovakia",
+     "at": [
+      17.0,
+      49.3
+     ],
+     "size": "md",
+     "atWord": "Seven",
+     "hold": 2.0
+    },
+    {
+     "type": "label",
+     "text": "Yugoslavia",
+     "at": [
+      17.0,
+      44.6
+     ],
+     "size": "md",
+     "atWord": "Seven",
+     "hold": 2.0
+    },
+    {
+     "type": "label",
+     "text": "Poland",
+     "at": [
+      22.0,
+      49.9
+     ],
+     "size": "md",
+     "atWord": "Seven",
+     "hold": 2.0
+    },
+    {
+     "type": "label",
+     "text": "Romania",
+     "at": [
+      24.3,
+      46.6
+     ],
+     "size": "md",
+     "atWord": "Seven",
+     "hold": 2.0
+    },
+    {
+     "type": "label",
+     "text": "Italy",
+     "at": [
+      12.4,
+      46.2
+     ],
+     "size": "md",
+     "atWord": "Seven",
+     "hold": 2.0
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "say": "Not over decades. It was gone…",
+   "camera": {
+    "fit": "FOCUS",
+    "pad": 0.1,
+    "pitch": 56
+   },
+   "date": null,
+   "hideDate": true,
+   "actions": [
+    {
+     "type": "recolor",
+     "ids": [
+      "CSK",
+      "YUG",
+      "HUN",
+      "AUT",
+      "POL",
+      "ROU",
+      "ITA"
+     ],
+     "atWord": "gone…"
+    }
+   ]
+  }
+ ]
+}
