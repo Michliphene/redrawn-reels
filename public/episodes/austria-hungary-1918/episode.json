@@ -102,7 +102,7 @@
   },
   {
    "id": "empire",
-   "say": "Austria-Hungary: one emperor, two capitals, Vienna and Budapest.",
+   "say": "Austria-Hungary: over {51 million|fifty-one million} people, more than a dozen languages, one emperor, two capitals, Vienna and Budapest.",
    "camera": {
     "fit": "FOCUS",
     "pad": 0.06,
@@ -135,12 +135,21 @@
      ],
      "atWord": "Budapest.",
      "hold": 1.6
+    },
+    {
+     "type": "bigNumber",
+     "value": 51390223,
+     "label": "PEOPLE · 1910 ESTIMATE",
+     "dur": 0.9,
+     "hold": 1.8,
+     "y": 900,
+     "atWord": "51"
     }
    ]
   },
   {
    "id": "war",
-   "say": "October {1918|nineteen eighteen}. The war is nearly over, and the peoples of the empire move first.",
+   "say": "October {1918|nineteen eighteen}. The war is nearly over. On October 16th, Emperor Charles offers to turn it into a federation. The peoples of the empire move first.",
    "camera": {
     "fit": "FOCUS",
     "pad": 0.04,
@@ -213,11 +222,6 @@
      "atWord": "break"
     },
     {
-     "type": "date",
-     "date": "1918-12-01",
-     "atWord": "Serbia."
-    },
-    {
      "type": "label",
      "text": "→ Kingdom of Serbs, Croats and Slovenes",
      "at": [
@@ -253,7 +257,7 @@
   },
   {
    "id": "aut",
-   "say": "November 12th: Vienna declares a small republic, German-Austria.",
+   "say": "November 11th: Emperor Charles gives up his part in government. The next day, Vienna declares a small republic, German-Austria.",
    "camera": {
     "center": [
      15.6,
@@ -263,12 +267,17 @@
     "pitch": 50,
     "yaw": 6
    },
-   "date": "1918-11-12",
+   "date": "1918-11-11",
    "actions": [
     {
      "type": "declare",
      "id": "AUT",
      "atWord": "republic,"
+    },
+    {
+     "type": "date",
+     "date": "1918-11-12",
+     "atWord": "next"
     }
    ]
   },
@@ -312,7 +321,7 @@
   },
   {
    "id": "treaties",
-   "say": "Peace treaties lock it in. Hungary loses {72|seventy-two} percent of its kingdom.",
+   "say": "Peace treaties lock it in. Hungary loses {72|seventy-two} percent of its kingdom, and {64|sixty-four} percent of its people.",
    "camera": {
     "center": [
      19.2,
@@ -352,7 +361,7 @@
   },
   {
    "id": "seven",
-   "say": "Seven countries share the pieces.",
+   "say": "Seven countries share the pieces. Two are brand new: Czechoslovakia and the South Slav kingdom.",
    "camera": {
     "fit": "FOCUS",
     "pad": 0.06,
