@@ -81,11 +81,11 @@
      "text": "“Two men drew these borders”",
      "size": 58,
      "y": 1000,
-     "atWord": "Two",
-     "hold": 3.6,
+     "hold": 4.45,
      "stamp": "MYTH",
      "stampWord": "myth.",
-     "stampSize": 64
+     "stampSize": 64,
+     "atTime": -0.6
     },
     {
      "type": "ghost",
@@ -477,6 +477,17 @@
      "id": "SP_LINES",
      "atWord": "map",
      "hold": 2.2
+    },
+    {
+     "type": "label",
+     "text": "1916: inside zone B",
+     "at": [
+      37.2,
+      30.4
+     ],
+     "size": "md",
+     "atWord": "map",
+     "hold": 0.6
     }
    ]
   },
@@ -495,6 +506,12 @@
    },
    "date": "1923-07-24",
    "actions": [
+    {
+     "type": "chapter",
+     "emoji": "scroll",
+     "text": "Treaty of Lausanne",
+     "atWord": "1923:"
+    },
     {
      "type": "declare",
      "id": "TUR",
@@ -524,6 +541,12 @@
    },
    "date": "1926-06-05",
    "actions": [
+    {
+     "type": "chapter",
+     "emoji": "oil_drum",
+     "text": "The rewrite",
+     "atWord": "1926:"
+    },
     {
      "type": "marker",
      "text": "Mosul",

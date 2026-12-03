@@ -307,3 +307,19 @@ All on-screen dates match SOURCES.md: MAY 1916, 8 May 1916, NOV 1917, DEC 1918, 
 The callouts and labels are also covered: "Izvestia & Pravda", "A · French", "B · British", "zone A · French", "1916 plan", "Mostly not", and Alexandretta in Syria in 1926.
 - "Turkey wins its war" on the 1923 date stays loose: the Anatolian zone was lost in 1921 (Ankara agreement) and the war ended in 1922. Fix #7 makes the 1923 date the treaty.
 - Owner still to tick: 25 Apr 1920 and Apr 1921.
+
+## Virality review — pass 3 (2026-12-03, render 55.2 s after reel-review pass 2)
+
+**82/100 · 8.2/10 — "can break out" (+8 vs 74).** A 20/25 (frame 0 now coloured) · B 21/25 (7.8 cues/10 s, loop
+hold 2.7 s, payoff 2.6 s) · C 9/10 (SSIM 0.83) · D 13/15 · E 9/10 · F 10/15 (emoji chip gone). −14.1 LUFS.
+
+Applied after this pass (cue sheet only): hook callout from frame 0 (`atTime -0.6`), "Treaty of Lausanne" chapter on
+1923 and "The rewrite" back on 1926, "1916: inside zone B" label in `trj`.
+Not applied: recolour of the loop to 1916 brown (modern labels would sit on a 1916 map; needs a way to hide
+allLabels first); portraits of Sykes and Georges-Picot (need confirmed public-domain photos: owner/asset step);
+stamp position in `Overlays.tsx` (shared component).
+
+- Cover: 47.8 s (1926 map with the 1916 plan overlay). Fallback: frame 0.
+- Caption: "Two men didn't draw the Middle East's borders in 1916. Lay the signed Sykes-Picot map over 1926 and see how few of its lines survived." #SykesPicot #MiddleEast #MapHistory
+- YouTube title: "Sykes-Picot didn't draw most of the Middle East's borders"
+- Pinned comment: SOURCES.md text, last line "Before this, who did you think drew these borders?"
