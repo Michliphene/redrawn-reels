@@ -2,6 +2,7 @@
   "id": "getaway-003-monalisa",
   "channel": "getaway",
   "da": 2,
+  "renderer": "raea/monalisa-3d (this cue sheet holds the voice text; the picture is the raea composition)",
   "episode": 3,
   "title": "Stolen from the Louvre",
   "whisper": "The Mona Lisa theft · Paris · 1911",

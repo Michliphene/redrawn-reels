@@ -187,6 +187,11 @@ export function validate(id) {
     if (def.camera?.dur !== undefined && (!Number.isFinite(def.camera.dur) || def.camera.dur < 0 || def.camera.dur > 5)) E(`scene ${scene}: camera.dur must be 0–5 seconds`);
     if (def.camera?.cut !== undefined && typeof def.camera.cut !== 'boolean') E(`scene ${scene}: camera.cut must be boolean`);
   }
+  // a cue sheet whose picture is a raea composition (renderer: "raea/<project> …") only feeds the voice:
+  // Remotion-side gaps (scenes, actions the Remotion engine does not know) are reported, not fatal
+  if (typeof spec.renderer === 'string' && spec.renderer.startsWith('raea/')) {
+    return { id, errors: [], warnings: [...errors.map((m) => `(raea picture) ${m}`), ...warnings], series: sid, composition: comp, da: spec.da ?? 1 };
+  }
   return { id, errors, warnings, series: sid, composition: comp, da: spec.da ?? 1 };
 }
 
