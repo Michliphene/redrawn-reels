@@ -142,7 +142,7 @@
   },
   {
    "id": "ni",
-   "say": "In May {1921|nineteen twenty-one}, six counties in the northeast become Northern Ireland.",
+   "say": "In May {1921|nineteen twenty-one}, six counties in the northeast become Northern Ireland. Its parliament first meets in June.",
    "camera": {
     "center": [
      -6.8,
@@ -270,7 +270,7 @@
   },
   {
    "id": "commission",
-   "say": "A commission is meant to adjust the line. In {1925|nineteen twenty-five}, it suggests small swaps. None happen.",
+   "say": "A commission is meant to adjust the line. In {1925|nineteen twenty-five}, it suggests small swaps. None happen. Its full report isn't published until {1969|nineteen sixty-nine}.",
    "camera": {
     "center": [
      -7.2,
@@ -317,12 +317,23 @@
      "size": "xl",
      "atWord": "None",
      "hold": 1.8
+    },
+    {
+     "type": "label",
+     "text": "report published 1969",
+     "at": [
+      -7.3,
+      54.0
+     ],
+     "size": "md",
+     "atWord": "1969",
+     "hold": 1.0
     }
    ]
   },
   {
    "id": "today",
-   "say": "{499|Four hundred and ninety-nine} kilometres. The same line, a century later.",
+   "say": "{499|Four hundred and ninety-nine} kilometres. The same line, a century later. Since Brexit, it's also a border between the EU and a country outside it.",
    "camera": {
     "center": [
      -7.3,
@@ -358,7 +369,7 @@
   },
   {
    "id": "verdict",
-   "say": "Temporary? Partly. The law left the door open. The line never moved.",
+   "say": "Temporary? Partly. The law left the door open. But in {1916|nineteen sixteen}, Lloyd George wrote to the unionist leader, Edward Carson, that Ulster's exclusion should not be temporary. And the line never moved.",
    "camera": {
     "fit": "FOCUS",
     "pad": 0.1,
@@ -367,6 +378,15 @@
    "date": null,
    "hideDate": true,
    "actions": [
+    {
+     "type": "callout",
+     "text": "Lloyd George to Carson",
+     "sub": "letter, 29 May 1916",
+     "size": 56,
+     "y": 1000,
+     "atWord": "wrote",
+     "hold": 2.6
+    },
     {
      "type": "callout",
      "text": "Partly true",
