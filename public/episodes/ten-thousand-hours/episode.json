@@ -1,0 +1,111 @@
+{
+ "id": "ten-thousand-hours",
+ "composition": "Hours",
+ "engine": "raea",
+ "seriesId": "ungraded",
+ "series": "UNGRADED",
+ "da": 2,
+ "episode": 9,
+ "title": "It was never\n10,000 hours.",
+ "whisper": "Ask the man who counted.",
+ "source": "Ericsson & Pool, Peak, 2016 · Macnamara et al., 2014",
+ "keywords": [
+  "expert.",
+  "found.",
+  "Berlin.",
+  "twenty.",
+  "average.",
+  "hadn't",
+  "promising.",
+  "hundred.",
+  "practice.",
+  "kind",
+  "feedback",
+  "four",
+  "counts.",
+  "wrong,",
+  "hours?"
+ ],
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "maxPause": 0.28,
+  "respell": {}
+ },
+ "creative": {
+  "direction": "Hour counter",
+  "thesis": "10,000 hours was an average of promising students, not a finish line; the kind of practice matters more than the count.",
+  "opening": "a big mechanical hour counter rolls up to 10,000 in a practice room",
+  "composition": "a practice room: a giant mechanical hour counter (rolling digit drums), ten small violinist figures on a riser, a metronome, a paper chart",
+  "rhythm": "counter to 10,000, half the violinists grey out, counter rolls to 20,000 then down to 1,100, the practice card, the chart bars, the rule card",
+  "payoff": "the counter is switched off; one short focused block replaces the hours",
+  "sound": "counter clicks, a metronome tick, a stamp on 'average'"
+ },
+ "_note": "Rendered in raea (raea/ungraded-009-hours): an hour counter in a practice room; cues live in the composition.",
+ "beats": [
+  {
+   "id": "hook",
+   "scene": "room",
+   "say": "Ten thousand hours of practice, and you're an expert. The scientist behind that number said: that's not what we found."
+  },
+  {
+   "id": "book",
+   "scene": "room",
+   "say": "The rule: a {2008|two thousand eight} bestseller. The number: a {1993|nineteen ninety-three} study of violin students in Berlin."
+  },
+  {
+   "id": "study",
+   "scene": "room",
+   "say": "The best ones had practised about ten thousand hours by age twenty."
+  },
+  {
+   "id": "avg",
+   "scene": "room",
+   "say": "But that was an average. Half of them hadn't reached it."
+  },
+  {
+   "id": "masters",
+   "scene": "room",
+   "say": "And at twenty, they weren't masters. Just promising. Top pianists win around thirty, after twenty thousand hours or more."
+  },
+  {
+   "id": "beatles",
+   "scene": "room",
+   "say": "The book's other example: the Beatles, ten thousand hours in Hamburg. A biographer counts about eleven hundred. And a gig isn't practice."
+  },
+  {
+   "id": "kind",
+   "scene": "room",
+   "say": "What the study measured was a kind of practice: alone, just past what you can do, with feedback on every mistake."
+  },
+  {
+   "id": "meta",
+   "scene": "room",
+   "say": "And even that isn't everything. A {2014|twenty fourteen} review of eleven thousand people: practice explained a fifth of the differences in music. In school, four percent."
+  },
+  {
+   "id": "school",
+   "scene": "room",
+   "say": "At school, more hours sounds like progress. Out here, it's the kind of hour that counts."
+  },
+  {
+   "id": "do",
+   "scene": "room",
+   "say": "So tonight, skip the hour of rereading. Do twenty minutes on what you keep getting wrong, and check every answer."
+  },
+  {
+   "id": "loop",
+   "scene": "room",
+   "say": "Ericsson said it himself: there's nothing magic about ten thousand. So why are you still counting hours?"
+  }
+ ]
+}
