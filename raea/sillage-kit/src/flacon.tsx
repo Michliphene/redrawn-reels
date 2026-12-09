@@ -147,7 +147,32 @@ function Sweep({ t, at }: { t: number; at: number[] }) {
   return <PointLight transform={Transform.fromXyz(lerp(-3.2, 3.2, k), 2.6 + 0.6 * k, 2.4)} intensity={2600000 * Math.sin(Math.PI * k)} color="#FFF3E0" range={6} />;
 }
 
-export type FlaconState = { level: number; petals: PetalTimes; drop?: number; sweeps: number[] };
+/** layers (bottom → top, e.g. base, heart, top notes): stacked liquids, each with its own colour and level (0–1 of the
+ *  inner height). When present they replace the single juice: the flacon becomes a stacked bar chart that can drain
+ *  one band at a time (N°10, evaporation). */
+export type FlaconLayer = { color: string; glow?: number; level: number };
+/** stacked liquids, unit cuboids scaled in y (a mesh keeps its first-frame geometry); a thin gold line on each surface */
+function Layers({ layers }: { layers: FlaconLayer[] }) {
+  let y = INNER.floor;
+  const out: React.ReactNode[] = [];
+  layers.forEach((L, i) => {
+    const lv = clamp01(L.level), h = Math.max(0.004, INNER.h * lv), yc = y + h / 2;
+    y += INNER.h * lv;
+    out.push(
+      <Mesh3d key={`l${i}`} name={`layer-${i}`} allowOverlap transform={Transform.fromXyz(0, yc, 0).withScale([1, h, 1])}>
+        <Cuboid half_size={[INNER.w / 2 - 0.002 * i, 0.5, INNER.d / 2 - 0.002 * i]} />
+        <StandardMaterial base_color={L.color} perceptual_roughness={0.1} reflectance={0.55} emissive={glow(L.color, L.glow ?? 0.5)} />
+      </Mesh3d>,
+      <Mesh3d key={`m${i}`} name={`layer-line-${i}`} allowOverlap transform={Transform.fromXyz(0, yc + h / 2 + 0.003, 0).withScale([lv > 0.01 ? 1 : 0.001, 1, 1])}>
+        <Cuboid half_size={[INNER.w / 2, 0.003, INNER.d / 2]} />
+        <M c="#F3C46A" r={0.05} e={0.9} />
+      </Mesh3d>,
+    );
+  });
+  return <>{out}</>;
+}
+
+export type FlaconState = { level: number; petals: PetalTimes; drop?: number; sweeps: number[]; layers?: FlaconLayer[] };
 
 export function FlaconSet({ t, n, juice, juiceGlow = 0.4, petal, state }: { t: number; n: string | number; juice: string; juiceGlow?: number; petal: string; state: FlaconState }) {
   const lv = clamp01(state.level);
@@ -164,11 +189,13 @@ export function FlaconSet({ t, n, juice, juiceGlow = 0.4, petal, state }: { t: n
 
       {/* liquid + meniscus, then the glass around it */}
       {/* unit-height cuboid scaled in y: raea keeps a mesh's first-frame geometry in a continuous render */}
-      <Mesh3d name="juice" allowOverlap transform={Transform.fromXyz(0, yJ, 0).withScale([1, hJ, 1])}>
-        <Cuboid half_size={[INNER.w / 2, 0.5, INNER.d / 2]} />
-        <StandardMaterial base_color={juice} perceptual_roughness={0.08} reflectance={0.6} emissive={glow(juice, juiceGlow)} />
-      </Mesh3d>
-      <Mesh3d name="meniscus" allowOverlap transform={Transform.fromXyz(0, yJ + hJ / 2 + 0.004, 0)}><Cuboid half_size={[INNER.w / 2, 0.004, INNER.d / 2]} /><M c="#F3C46A" r={0.05} e={1.1} /></Mesh3d>
+      {state.layers ? <Layers layers={state.layers} /> : (<>
+        <Mesh3d name="juice" allowOverlap transform={Transform.fromXyz(0, yJ, 0).withScale([1, hJ, 1])}>
+          <Cuboid half_size={[INNER.w / 2, 0.5, INNER.d / 2]} />
+          <StandardMaterial base_color={juice} perceptual_roughness={0.08} reflectance={0.6} emissive={glow(juice, juiceGlow)} />
+        </Mesh3d>
+        <Mesh3d name="meniscus" allowOverlap transform={Transform.fromXyz(0, yJ + hJ / 2 + 0.004, 0)}><Cuboid half_size={[INNER.w / 2, 0.004, INNER.d / 2]} /><M c="#F3C46A" r={0.05} e={1.1} /></Mesh3d>
+      </>)}
       <Mesh3d name="glass-base" allowOverlap shape={BASE} transform={Transform.fromXyz(0, SOCLE_H + 0.12, 0)}><Glass tint="#F6E9EC" /></Mesh3d>
       <Mesh3d name="glass" allowOverlap shape={GLASS} transform={Transform.fromXyz(0, BOT_Y, 0)}><Glass /></Mesh3d>
       <Mesh3d name="label" allowOverlap transform={Transform.fromXyz(0, LABY, BOT.d / 2 + 0.006)}><Cuboid half_size={[0.5, 0.3125, 0.004]} /><StandardMaterial base_color="#FFFFFF" base_color_texture={labelSvg(n)} perceptual_roughness={0.32} clearcoat={0.6} /></Mesh3d>

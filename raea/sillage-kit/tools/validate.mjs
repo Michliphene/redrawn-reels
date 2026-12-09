@@ -39,6 +39,8 @@ for (const [a] of R.flacon?.petals ?? []) at(a, "flacon.petals");
 for (const a of R.flacon?.sweeps ?? []) at(a, "flacon.sweeps");
 if (R.flacon?.drop) at(R.flacon.drop, "flacon.drop");
 for (const [a] of R.sfx ?? []) at(a, "sfx");
+(R.flacon?.layers ?? []).forEach((L, i) => { for (const [a] of L.level) at(a, `flacon.layers[${i}]`); });
+for (const s of R.shots) for (const x of [...(s.scale?.bands ?? []), ...(s.scale?.marks ?? [])]) if (x.at !== undefined) at(x.at, `shot ${s.id} scale "${x.label}"`);
 for (let i = 1; i < shots.length; i++) if (!(shots[i].from > shots[i - 1].from)) bad(`shot ${shots[i].id} starts before ${shots[i - 1].id}`);
 if (!errors) ok("every anchor resolves, shots in order");
 
@@ -82,9 +84,11 @@ for (const id of R.checks?.sourcesVary ?? []) {
   else ok(`shot ${id}: SOURCES VARY badge`);
 }
 
-/* ---------- figures on screen are in SOURCES.md */
+/* ---------- figures on screen are in SOURCES.md (title stacks + scale labels and ticks) */
+const scaleText = R.shots.flatMap((s) => s.scale ? [...s.scale.bands.map((b) => ({ shot: s.id, v: `${b.label} ${b.from} ${b.to}` })), ...(s.scale.marks ?? []).map((m) => ({ shot: s.id, v: `${m.label} ${m.v}` })), ...(s.scale.ticks ?? []).map((v) => ({ shot: s.id, v: String(v) }))] : []);
+for (const s of R.shots) for (const m of s.scale?.marks ?? []) if (m.v < s.scale.min || m.v > s.scale.max) bad(`shot ${s.id}: scale mark "${m.label}" (${m.v}) outside ${s.scale.min}–${s.scale.max}`);
 if (!SRC) warn("no SOURCES.md for this id yet");
-else for (const e of screen) for (const n of numbersIn(e.v.replace(/[–-]/g, " "))) {
+else for (const e of [...screen, ...scaleText]) for (const n of numbersIn(e.v.replace(/[–-]/g, " "))) {
   if (n < 10 && !/\d/.test(e.v)) continue;
   const forms = [String(n), n.toLocaleString("en-US"), n.toFixed(2)];
   if (!forms.some((f) => SRC.includes(f))) warn(`shot ${e.shot}: "${e.v}" — ${n} not found in SOURCES.md`);
@@ -137,6 +141,9 @@ const first = R.shots[0], last = R.shots[R.shots.length - 1];
 if (last.kind !== first.kind || (last.kind === "flacon" && last.camera !== "return")) bad(`loop: the last shot must return to the first (kind ${first.kind}, camera "return")`);
 const lv = R.flacon?.level ?? [];
 if (lv.length && Math.abs(lv[lv.length - 1][1] - lv[0][1]) > 1e-6) bad(`loop: the flacon ends at level ${lv[lv.length - 1][1]}, starts at ${lv[0][1]}`);
+(R.flacon?.layers ?? []).forEach((L, i) => { const kf = L.level; if (Math.abs(kf[kf.length - 1][1] - kf[0][1]) > 1e-6) bad(`loop: layer ${i} ends at ${kf[kf.length - 1][1]}, starts at ${kf[0][1]}`); });
+const sumMax = (R.flacon?.layers ?? []).reduce((a, L) => a + Math.max(...L.level.map((k) => k[1])), 0);
+if (sumMax > 1.0001) warn(`layers: the highest levels add up to ${sumMax.toFixed(2)} > 1 (the stack can overflow the flacon)`);
 const pk = R.flacon?.petals ?? [];
 if (pk.length && pk[pk.length - 1][1] !== 0) bad(`loop: petals must lift away before the end (last petals keyframe → 0)`);
 

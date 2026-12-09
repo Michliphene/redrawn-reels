@@ -1,0 +1,611 @@
+{
+ "id": "scent-010-layers",
+ "number": 10,
+ "juice": "#E9CF73",
+ "juiceGlow": 0.5,
+ "petal": "#E9CF73",
+ "keywords": [
+  "three",
+  "top",
+  "heart",
+  "bottom",
+  "base",
+  "Poucher",
+  "strips",
+  "score",
+  "bergamot",
+  "notes",
+  "Piesse",
+  "octave",
+  "music",
+  "judging",
+  "later"
+ ],
+ "checks": {
+  "sourcesVary": [
+   "hook",
+   "loop"
+  ]
+ },
+ "flacon": {
+  "level": [
+   [
+    "start",
+    0.86
+   ]
+  ],
+  "layers": [
+   {
+    "color": "#7A5236",
+    "glow": 0.35,
+    "level": [
+     [
+      "start",
+      0.34
+     ]
+    ]
+   },
+   {
+    "color": "#E68FA8",
+    "glow": 0.45,
+    "level": [
+     [
+      "start",
+      0.28
+     ]
+    ]
+   },
+   {
+    "color": "#E9CF73",
+    "glow": 0.6,
+    "level": [
+     [
+      "start",
+      0.24
+     ],
+     [
+      "hook:later,",
+      0.0,
+      1.5
+     ],
+     [
+      "three:three,",
+      0.24,
+      1.1
+     ],
+     [
+      "you:leaves",
+      0.0,
+      1.3
+     ],
+     [
+      "loop:later.",
+      0.24,
+      1.2
+     ]
+    ]
+   }
+  ],
+  "petals": [],
+  "sweeps": [
+   "hook:later,",
+   "three:three,",
+   "answer:Six.",
+   "bands:Fifteen",
+   "you:leaves"
+  ]
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "hero",
+   "textFrom": "start-1",
+   "text": [
+    {
+     "t": "title",
+     "v": "Your perfume\nchanges",
+     "gold": "changes"
+    },
+    {
+     "t": "label",
+     "v": "the top is gone in ~15 min",
+     "at": "hook:Fifteen"
+    },
+    {
+     "t": "badge",
+     "v": "sources vary",
+     "at": "hook:later,"
+    }
+   ]
+  },
+  {
+   "id": "three",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "pushIn",
+   "text": [
+    {
+     "t": "title",
+     "v": "Three smells,\none bottle",
+     "gold": "Three smells,"
+    },
+    {
+     "t": "label",
+     "v": "base · heart · top",
+     "at": "three:three,"
+    },
+    {
+     "t": "whisper",
+     "v": "and they leave in order",
+     "at": "three:leave"
+    }
+   ]
+  },
+  {
+   "id": "top",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_citrus.jpg",
+   "text": [
+    {
+     "t": "title",
+     "v": "Top",
+     "gold": "Top"
+    },
+    {
+     "t": "label",
+     "v": "small, light molecules",
+     "at": "top:small,"
+    },
+    {
+     "t": "whisper",
+     "v": "citrus · bergamot · lavender",
+     "at": "top:Citrus,"
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_flowers.jpg",
+   "text": [
+    {
+     "t": "title",
+     "v": "Heart",
+     "gold": "Heart"
+    },
+    {
+     "t": "whisper",
+     "v": "rose · orange blossom",
+     "at": "heart:Flowers,"
+    },
+    {
+     "t": "label",
+     "v": "takes over as the top fades",
+     "at": "heart:take"
+    }
+   ]
+  },
+  {
+   "id": "base",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_woods.jpg",
+   "text": [
+    {
+     "t": "title",
+     "v": "Base",
+     "gold": "Base"
+    },
+    {
+     "t": "label",
+     "v": "big, heavy molecules",
+     "at": "base:big,"
+    },
+    {
+     "t": "whisper",
+     "v": "vanilla · sandalwood · patchouli · musk",
+     "at": "base:Vanilla,"
+    },
+    {
+     "t": "label",
+     "v": "some last more than a day",
+     "at": "base:Some"
+    }
+   ]
+  },
+  {
+   "id": "poucher",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_desk.jpg",
+   "text": [
+    {
+     "t": "stat",
+     "v": "1955",
+     "at": "poucher:1955,"
+    },
+    {
+     "t": "label",
+     "v": "perfumer W. A. Poucher",
+     "at": "poucher:William"
+    },
+    {
+     "t": "whisper",
+     "v": "put numbers on it",
+     "at": "poucher:numbers"
+    }
+   ]
+  },
+  {
+   "id": "strips",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_strips.jpg",
+   "kb": {
+    "from": [
+     1.02,
+     0,
+     0
+    ],
+    "to": [
+     1.1,
+     0,
+     -20
+    ]
+   },
+   "text": [
+    {
+     "t": "title",
+     "v": "Dip. Smell.\nWait.",
+     "gold": "Wait."
+    },
+    {
+     "t": "label",
+     "v": "every hour · then 4 a day",
+     "at": "strips:Every"
+    },
+    {
+     "t": "whisper",
+     "v": "for days",
+     "at": "strips:days."
+    }
+   ]
+  },
+  {
+   "id": "score",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "wide",
+   "scale": {
+    "min": 1,
+    "max": 100,
+    "y": 1080,
+    "ticks": [
+     1,
+     100
+    ],
+    "bands": [],
+    "title": "Poucher's score · on paper strips"
+   },
+   "text": [
+    {
+     "t": "title",
+     "v": "A score,\n1 to 100",
+     "gold": "1 to 100"
+    },
+    {
+     "t": "label",
+     "v": "1 = gone in under a day",
+     "at": "score:Gone"
+    },
+    {
+     "t": "label",
+     "v": "100 = his cap",
+     "at": "score:hundred."
+    }
+   ]
+  },
+  {
+   "id": "guess",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "orbit",
+   "textFrom": "guess-0.1",
+   "scale": {
+    "min": 1,
+    "max": 100,
+    "y": 1080,
+    "ticks": [
+     1,
+     100
+    ],
+    "bands": [],
+    "title": "Poucher's score · on paper strips"
+   },
+   "text": [
+    {
+     "t": "title",
+     "v": "Bergamot?",
+     "gold": "?"
+    },
+    {
+     "t": "count",
+     "v": "3|2|1",
+     "at": "guess:Three.|guess:Two.|guess:One."
+    }
+   ]
+  },
+  {
+   "id": "answer",
+   "petals": false,
+   "at": "answer-0.04",
+   "kind": "flacon",
+   "camera": "low",
+   "scale": {
+    "min": 1,
+    "max": 100,
+    "y": 1080,
+    "ticks": [
+     1,
+     100
+    ],
+    "bands": [],
+    "title": "Poucher, 1955 · on paper strips",
+    "marks": [
+     {
+      "v": 6,
+      "label": "bergamot 6",
+      "at": "answer:Six."
+     },
+     {
+      "v": 43,
+      "label": "rose 43",
+      "at": "answer:Rose,",
+      "row": 1
+     },
+     {
+      "v": 100,
+      "label": "patchouli · vanillin · musk 100",
+      "at": "answer:Patchouli,",
+      "row": 2
+     }
+    ]
+   },
+   "text": [
+    {
+     "t": "stat",
+     "v": "6",
+     "at": "answer:Six."
+    },
+    {
+     "t": "label",
+     "v": "bergamot · top",
+     "at": "answer:Six."
+    }
+   ]
+  },
+  {
+   "id": "bands",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "crane",
+   "scale": {
+    "min": 1,
+    "max": 100,
+    "y": 1080,
+    "ticks": [
+     1,
+     14,
+     60,
+     100
+    ],
+    "title": "Poucher, 1955 · on paper strips",
+    "bands": [
+     {
+      "from": 1,
+      "to": 14,
+      "label": "top",
+      "color": "#E9CF73",
+      "at": "bands:One"
+     },
+     {
+      "from": 15,
+      "to": 60,
+      "label": "middle",
+      "color": "#E68FA8",
+      "at": "bands:Fifteen"
+     },
+     {
+      "from": 61,
+      "to": 100,
+      "label": "base",
+      "color": "#B07A52",
+      "at": "bands:rest,"
+     }
+    ],
+    "marks": [
+     {
+      "v": 6,
+      "label": "bergamot 6"
+     },
+     {
+      "v": 43,
+      "label": "rose 43",
+      "row": 1
+     },
+     {
+      "v": 100,
+      "label": "patchouli · vanillin · musk 100",
+      "row": 2
+     }
+    ]
+   },
+   "text": [
+    {
+     "t": "title",
+     "v": "Three bands",
+     "gold": "bands"
+    },
+    {
+     "t": "whisper",
+     "v": "the same three layers",
+     "at": "bands:rest,"
+    }
+   ]
+  },
+  {
+   "id": "piesse",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_book.jpg",
+   "text": [
+    {
+     "t": "title",
+     "v": "Why\n“notes”?",
+     "gold": "“notes”?"
+    },
+    {
+     "t": "stat",
+     "v": "1857",
+     "at": "piesse:1857,"
+    },
+    {
+     "t": "label",
+     "v": "perfumer Septimus Piesse",
+     "at": "piesse:Septimus"
+    },
+    {
+     "t": "whisper",
+     "v": "“an octave of odors”",
+     "at": "piesse:octave"
+    }
+   ]
+  },
+  {
+   "id": "you",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_counter.jpg",
+   "text": [
+    {
+     "t": "title",
+     "v": "Decided\non the spot",
+     "gold": "on the spot"
+    },
+    {
+     "t": "whisper",
+     "v": "on a paper strip",
+     "at": "you:paper"
+    }
+   ]
+  },
+  {
+   "id": "first",
+   "at": "you:judging-0.2",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "macroCap",
+   "text": [
+    {
+     "t": "title",
+     "v": "You judged\nthe top",
+     "gold": "the top"
+    },
+    {
+     "t": "whisper",
+     "v": "the part that leaves first",
+     "at": "you:part"
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "return",
+   "returnFrom": "macroCap",
+   "textFrom": "end-0.8",
+   "text": [
+    {
+     "t": "title",
+     "v": "Your perfume\nchanges",
+     "gold": "changes"
+    },
+    {
+     "t": "label",
+     "v": "the top is gone in ~15 min"
+    },
+    {
+     "t": "badge",
+     "v": "sources vary"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "hook:later,",
+   "whoosh",
+   0.25
+  ],
+  [
+   "poucher:1955,",
+   "stamp",
+   0.3
+  ],
+  [
+   "guess:Three.",
+   "pop",
+   0.3
+  ],
+  [
+   "guess:Two.",
+   "pop",
+   0.3
+  ],
+  [
+   "guess:One.",
+   "pop",
+   0.34
+  ],
+  [
+   "answer:Six.",
+   "boom",
+   0.3
+  ],
+  [
+   "answer:Rose,",
+   "pop",
+   0.26
+  ],
+  [
+   "answer:Patchouli,",
+   "pop",
+   0.3
+  ],
+  [
+   "bands:One",
+   "pop",
+   0.24
+  ],
+  [
+   "bands:Fifteen",
+   "pop",
+   0.24
+  ],
+  [
+   "bands:rest,",
+   "pop",
+   0.24
+  ],
+  [
+   "piesse:1857,",
+   "stamp",
+   0.3
+  ]
+ ]
+}

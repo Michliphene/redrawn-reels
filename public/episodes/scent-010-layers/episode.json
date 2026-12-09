@@ -1,0 +1,125 @@
+{
+ "id": "scent-010-layers",
+ "seriesId": "scent",
+ "series": "SILLAGE",
+ "episode": 10,
+ "da": 2,
+ "composition": "Episode",
+ "title": "Why your perfume changes on your skin",
+ "whisper": "one bottle, three perfumes, leaving in order",
+ "data": "data/scent-001-bottle.geojson",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "respell": {
+   "Piesse": "pee-ESS",
+   "vanillin": "vuh-NILL-in"
+  },
+  "kokoro_fallback": {
+   "voice": "am_michael",
+   "speed": 1.12
+  },
+  "maxPause": 0.28
+ },
+ "timeline": {
+  "from": "2018-01-01",
+  "to": "2026-01-01"
+ },
+ "counter": false,
+ "legend": false,
+ "renderedWith": "raea/sillage-010-layers on raea/sillage-kit (layers + scale)",
+ "keywords": [],
+ "palette": {
+  "start": "#5A3646",
+  "startStroke": "#8A5A6E",
+  "ids": {
+   "FRA": "#EADBB0",
+   "BGR": "#E68FA8",
+   "TUR": "#E68FA8",
+   "HTI": "#93A86C",
+   "MDG": "#C29A6B",
+   "IDN": "#8C6444"
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Spray a perfume. Fifteen minutes later, you're wearing a different one.",
+   "actions": []
+  },
+  {
+   "id": "three",
+   "say": "Because a perfume isn't one smell. It's three, and they leave in order.",
+   "actions": []
+  },
+  {
+   "id": "top",
+   "say": "On top, small, light molecules. Citrus, bergamot, lavender. They fly off first.",
+   "actions": []
+  },
+  {
+   "id": "heart",
+   "say": "Then the heart. Flowers, like rose and orange blossom. They take over as the top fades.",
+   "actions": []
+  },
+  {
+   "id": "base",
+   "say": "And at the bottom, big, heavy molecules. Vanilla, sandalwood, patchouli, musk. Some last more than a day.",
+   "actions": []
+  },
+  {
+   "id": "poucher",
+   "say": "In {1955|nineteen fifty-five}, a perfumer named William Poucher tried to put numbers on it.",
+   "actions": []
+  },
+  {
+   "id": "strips",
+   "say": "He dipped paper strips into his materials and smelled them. Every hour at first. Then four times a day, for days.",
+   "actions": []
+  },
+  {
+   "id": "score",
+   "say": "Gone in under a day scored one. For the longest-lasting, he stopped at a hundred.",
+   "actions": []
+  },
+  {
+   "id": "guess",
+   "say": "So, bergamot. Guess its score. Three. Two. One.",
+   "actions": []
+  },
+  {
+   "id": "answer",
+   "say": "Six. Rose, forty-three. Patchouli, vanillin, musk: a hundred.",
+   "actions": []
+  },
+  {
+   "id": "bands",
+   "say": "One to fourteen, he called top notes. Fifteen to sixty, middle. The rest, the base.",
+   "actions": []
+  },
+  {
+   "id": "piesse",
+   "say": "And why notes? In {1857|eighteen fifty-seven}, a perfumer named Septimus Piesse wrote that smells work like music. An octave of odors.",
+   "actions": []
+  },
+  {
+   "id": "you",
+   "say": "So when you test a perfume on a paper strip and decide on the spot, you're judging the top. The part that leaves first.",
+   "actions": []
+  },
+  {
+   "id": "loop",
+   "say": "The real perfume shows up later. Try it.",
+   "actions": []
+  }
+ ]
+}

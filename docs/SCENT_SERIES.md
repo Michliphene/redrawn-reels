@@ -62,7 +62,7 @@ B · counter (raea)
 - Vanilla: the flower that has to be pollinated by hand (Edmond Albius, 1841) — one flower, one hand, one pod
 - How many petals in one drop of rose oil (Kazanlak) — the bottle stays empty while petals pile up
 - Oud: why one wood is priced like a metal (claim to check)
-- Top, heart, base: why a perfume changes on your skin — the bottle's three layers evaporate one by one
+- Top, heart, base: why a perfume changes on your skin (N°10, `scent-010-layers`, scripted 9 Dec 2026)
 
 A · vitrine
 - The 2,000-year-old perfume (N°2, kyphi, scripted)

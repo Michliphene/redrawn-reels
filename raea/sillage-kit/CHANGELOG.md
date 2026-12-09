@@ -29,3 +29,12 @@ Not measured on a full render yet. Per still the kit costs about the same as N°
 2. Reading warnings: raea counts each word as shown alone while the next ones fade in; consider revealing a page faster.
 3. Tune: the drop is small in frame; the liquid tint per episode (`juice` in reel.json); a petal mesh with curl.
 4. Port N°4/N°5/N°6 to the kit if they get remasters (new ids; published masters stay as they are).
+
+## v3.1 (9 Dec 2026) · N°10 step forward: the flacon as a chart
+- `flacon.layers` (reel.json): stacked liquids bottom → top, each with its own colour and level keyframes; replaces the
+  single juice when present. A thin gold line marks each surface. N°10 drains the top layer on the hook and on "leaves first".
+- `shot.scale` (`src/scale.tsx`): a measured ruler in the stage band (y ≈ 1080, x 90–900): bands that fill from the left
+  in the colour of their layer, ticks, gold markers with mono labels on rows. Vector type above the 3D set.
+- Pre-flight: anchors of layers/scale, layer loop (last = first), layer stack ≤ 1, scale marks in range, scale labels and
+  ticks checked against SOURCES.md.
+- Not yet seen rendered (written in a cloud session without raea): check stills of `sillage-010-layers` first.

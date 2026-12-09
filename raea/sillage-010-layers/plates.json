@@ -1,0 +1,41 @@
+{
+ "note": "N°10 plates (layers), kit single photoreal style. To make on the PC as for N°7–N°9: Nano Banana (Gemini app in Chrome), prompt = 'Generate an image, vertical 9:16. ' + subject + styleSuffix, full-size download into plates-src/<key>.jpg. Illustrations, never photos of Poucher, Piesse, a real lab, a real book or a real person. pv_desk and pv_book must carry no readable writing: reject any plate with fake text.",
+ "styleSuffix": "Cinematic photoreal still, shot on 35mm film, fine film grain, soft warm light, shallow depth of field, soft creamy bokeh, warm rose, cream and deep plum palette with deep shadows, natural textures, luxury fragrance campaign mood. Vertical 9:16 full-frame composition that fills the whole frame edge to edge, the subject in the middle third and calm, darker space at the top and bottom for type. No painting, no illustration, no cartoon, no 3D render look, no text, no letters, no numbers, no logos, no brand marks, no watermark, no faces, no black bars.",
+ "plates": {
+  "pv_citrus": {
+   "used_as": "s_citrus.jpg",
+   "beat": "top",
+   "subject": "Macro still life of halved bergamot and lemon fruits with glistening zest and a few fine droplets of citrus oil in the air, a sprig of lavender beside them, on dark velvet, bright fresh side light."
+  },
+  "pv_flowers": {
+   "used_as": "s_flowers.jpg",
+   "beat": "heart",
+   "subject": "Close-up of full open pink roses and white orange blossoms with dew, petals overlapping, soft warm light, dark plum background."
+  },
+  "pv_woods": {
+   "used_as": "s_woods.jpg",
+   "beat": "base",
+   "subject": "Still life of dark vanilla pods, a block of pale sandalwood, dry patchouli leaves and a small heap of ivory musk crystals on a dark marble slab, low warm light, deep shadows."
+  },
+  "pv_desk": {
+   "used_as": "s_desk.jpg",
+   "beat": "poucher",
+   "subject": "A 1950s perfumer's laboratory desk by a window: rows of small brown glass bottles, a wooden rack holding many white paper smelling strips standing upright, a notebook with a pencil lying closed, warm afternoon light, empty of people. Illustration of the era, not a real place."
+  },
+  "pv_strips": {
+   "used_as": "s_strips.jpg",
+   "beat": "strips",
+   "subject": "Macro close-up of white paper smelling strips standing in a wooden rack, their tips tinted pale gold, rose and amber from different oils, soft warm light, shallow depth of field, dark background."
+  },
+  "pv_book": {
+   "used_as": "s_book.jpg",
+   "beat": "piesse",
+   "subject": "An old leather-bound book lying open on a dark wooden table, its pages blank and creamy, a brass tuning fork and a small antique perfume vial beside it, warm candle light. Pages must stay blank: no writing."
+  },
+  "pv_counter": {
+   "used_as": "s_counter.jpg",
+   "beat": "you",
+   "subject": "A hand holding a white paper perfume testing strip up at a dark perfume counter, blurred glass bottles glowing in the background, only the hand and wrist, no face, warm boutique light."
+  }
+ }
+}

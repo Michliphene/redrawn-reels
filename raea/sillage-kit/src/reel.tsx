@@ -18,6 +18,7 @@ import { FloatingPetals, Grain, SafeZones, Vignette } from "./finish";
 import { FullPlate, PlateSpec, Scrims } from "./plate";
 import { clamp01, inOut3, lerp, makeAnchors, ramp, Timings } from "./time";
 import { FONTS, Logotype, TextEl, TextStack } from "./type";
+import { Scale, ScaleSpec } from "./scale";
 
 type A = string | number;
 export type ShotData = {
@@ -25,11 +26,13 @@ export type ShotData = {
   img?: string; fg?: string; video?: string; kb?: PlateSpec["kb"]; focus?: [number, number];
   textFrom?: A; text?: { t: TextEl["t"]; v: string; at?: A; gold?: string; size?: number }[];
   petals?: boolean; captions?: boolean;
+  /** a measured ruler in the stage band (src/scale.tsx); band/mark `at` are anchors */
+  scale?: Omit<ScaleSpec, "bands" | "marks"> & { bands: (Omit<ScaleSpec["bands"][number], "at"> & { at?: A })[]; marks?: (Omit<NonNullable<ScaleSpec["marks"]>[number], "at"> & { at?: A })[] };
 };
 export type ReelData = {
   id: string; number: number | string; juice: string; juiceGlow?: number; petal?: string; keywords?: string[];
   shots: ShotData[];
-  flacon: { level: [A, number, number?][]; petals?: [A, number][]; drop?: A; sweeps?: A[] };
+  flacon: { level: [A, number, number?][]; petals?: [A, number][]; drop?: A; sweeps?: A[]; layers?: { color: string; glow?: number; level: [A, number, number?][] }[] };
   sfx?: [A, string, number][];
 };
 
@@ -55,7 +58,10 @@ export function SillageReel({ data, timings, flags = {} }: { data: ReelData; tim
     land: (i) => { let prev = 0; for (const p of pk) { if (p.n > i && p.n > prev) return p.at + ((i - prev) / Math.max(1, p.n - prev)) * 1.4; prev = Math.max(prev, p.n); } return 1e9; },
     leave: (i) => { let seen = 0; for (const p of pk) { if (p.n > i) seen = 1; else if (seen) return p.at + (i / Math.max(1, total)) * 0.6; } return 1e9; },
   };
-  const state = { level, petals, drop: data.flacon.drop !== undefined ? at(data.flacon.drop) : undefined, sweeps: (data.flacon.sweeps ?? []).map((a) => at(a)) };
+  /** stacked layers (bottom → top), each with its own level keyframes, same easing as the single level */
+  const track = (kf: [A, number, number?][]) => { let v = kf[0][1]; for (let i = 1; i < kf.length; i++) v = lerp(v, kf[i][1], inOut3(ramp(t, at(kf[i][0]), kf[i][2] ?? 1.6))); return v; };
+  const layers = data.flacon.layers?.map((L) => ({ color: L.color, glow: L.glow, level: track(L.level) }));
+  const state = { layers, level, petals, drop: data.flacon.drop !== undefined ? at(data.flacon.drop) : undefined, sweeps: (data.flacon.sweeps ?? []).map((a) => at(a)) };
 
   /* ---- camera */
   let cam: Cam = orbit([0, 1.6, 0], 0, 6, 18);
@@ -103,6 +109,11 @@ export function SillageReel({ data, timings, flags = {} }: { data: ReelData; tim
         <FloatingPetals t={t} dur={DUR} color={petal} on={s.petals !== false} />
         <Vignette />
         <Logotype n={data.number} />
+        {s.scale && <Scale t={t} from={textFrom} to={idx === shots.length - 1 ? DUR + 1 : end} spec={{
+          ...s.scale,
+          bands: s.scale.bands.map((b) => ({ ...b, at: b.at !== undefined ? at(b.at) : undefined })),
+          marks: s.scale.marks?.map((m) => ({ ...m, at: m.at !== undefined ? at(m.at) : undefined })),
+        }} />}
         <TextStack t={t} from={textFrom} to={idx === shots.length - 1 ? DUR + 1 : end} els={els} />
         {s.captions !== false && <Captions t={t} pages={pages} keywords={data.keywords ?? []} end={DUR} onScreen={onScreen} />}
         <Grain frame={frame} />
