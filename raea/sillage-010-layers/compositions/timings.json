@@ -1,1109 +1,1110 @@
 {
- "duration": 87.46,
- "engine": "draft-estimate",
+ "duration": 72.278,
+ "engine": "elevenlabs",
  "beats": [
   {
    "id": "hook",
    "start": 0.25,
-   "end": 4.745,
+   "end": 3.699,
    "words": [
     {
      "w": "Spray",
      "start": 0.25,
-     "end": 0.585
+     "end": 0.563
     },
     {
      "w": "a",
-     "start": 0.625,
-     "end": 0.82
+     "start": 0.61,
+     "end": 0.633
     },
     {
      "w": "perfume.",
-     "start": 0.86,
-     "end": 1.265
+     "start": 0.691,
+     "end": 1.237
     },
     {
      "w": "Fifteen",
-     "start": 1.545,
-     "end": 1.95
+     "start": 1.517,
+     "end": 1.923
     },
     {
      "w": "minutes",
-     "start": 1.99,
-     "end": 2.395
+     "start": 1.969,
+     "end": 2.202
     },
     {
      "w": "later,",
-     "start": 2.435,
-     "end": 2.77
+     "start": 2.248,
+     "end": 2.527
     },
     {
      "w": "you're",
-     "start": 2.91,
-     "end": 3.245
+     "start": 2.573,
+     "end": 2.747
     },
     {
      "w": "wearing",
-     "start": 3.285,
-     "end": 3.69
+     "start": 2.77,
+     "end": 2.991
     },
     {
      "w": "a",
-     "start": 3.73,
-     "end": 3.925
+     "start": 3.026,
+     "end": 3.049
     },
     {
      "w": "different",
-     "start": 3.965,
-     "end": 4.44
+     "start": 3.095,
+     "end": 3.386
     },
     {
      "w": "one.",
-     "start": 4.48,
-     "end": 4.745
+     "start": 3.432,
+     "end": 3.699
     }
    ]
   },
   {
    "id": "three",
-   "start": 5.305,
-   "end": 10.095,
+   "start": 3.979,
+   "end": 7.603,
    "words": [
     {
      "w": "Because",
-     "start": 5.305,
-     "end": 5.71
+     "start": 3.979,
+     "end": 4.258
     },
     {
      "w": "a",
-     "start": 5.75,
-     "end": 5.945
+     "start": 4.292,
+     "end": 4.316
     },
     {
      "w": "perfume",
-     "start": 5.985,
-     "end": 6.39
+     "start": 4.374,
+     "end": 4.815
     },
     {
      "w": "isn't",
-     "start": 6.43,
-     "end": 6.73
+     "start": 4.861,
+     "end": 5.059
     },
     {
      "w": "one",
-     "start": 6.77,
-     "end": 7.035
+     "start": 5.105,
+     "end": 5.233
     },
     {
      "w": "smell.",
-     "start": 7.075,
-     "end": 7.41
+     "start": 5.268,
+     "end": 5.732
     },
     {
      "w": "It's",
-     "start": 7.69,
-     "end": 7.955
+     "start": 6.012,
+     "end": 6.21
     },
     {
      "w": "three,",
-     "start": 7.995,
-     "end": 8.33
+     "start": 6.291,
+     "end": 6.674
     },
     {
      "w": "and",
-     "start": 8.47,
-     "end": 8.735
+     "start": 6.709,
+     "end": 6.779
     },
     {
      "w": "they",
-     "start": 8.775,
-     "end": 9.075
+     "start": 6.813,
+     "end": 6.918
     },
     {
      "w": "leave",
-     "start": 9.115,
-     "end": 9.45
+     "start": 6.964,
+     "end": 7.127
     },
     {
      "w": "in",
-     "start": 9.49,
-     "end": 9.72
+     "start": 7.162,
+     "end": 7.208
     },
     {
      "w": "order.",
-     "start": 9.76,
-     "end": 10.095
+     "start": 7.255,
+     "end": 7.603
     }
    ]
   },
   {
    "id": "top",
-   "start": 10.655,
-   "end": 16.03,
+   "start": 7.883,
+   "end": 13.145,
    "words": [
     {
      "w": "On",
-     "start": 10.655,
-     "end": 10.885
+     "start": 7.883,
+     "end": 8.08
     },
     {
      "w": "top,",
-     "start": 10.925,
-     "end": 11.19
+     "start": 8.138,
+     "end": 8.475
     },
     {
      "w": "small,",
-     "start": 11.33,
-     "end": 11.665
+     "start": 8.51,
+     "end": 8.777
     },
     {
      "w": "light",
-     "start": 11.805,
-     "end": 12.14
+     "start": 8.8,
+     "end": 8.962
     },
     {
      "w": "molecules.",
-     "start": 12.18,
-     "end": 12.655
+     "start": 9.009,
+     "end": 9.624
     },
     {
      "w": "Citrus,",
-     "start": 12.935,
-     "end": 13.305
+     "start": 9.904,
+     "end": 10.462
     },
     {
      "w": "bergamot,",
-     "start": 13.445,
-     "end": 13.885
+     "start": 10.531,
+     "end": 11.077
     },
     {
      "w": "lavender.",
-     "start": 14.025,
-     "end": 14.465
+     "start": 11.228,
+     "end": 11.762
     },
     {
      "w": "They",
-     "start": 14.745,
-     "end": 15.045
+     "start": 12.042,
+     "end": 12.205
     },
     {
      "w": "fly",
-     "start": 15.085,
-     "end": 15.35
+     "start": 12.251,
+     "end": 12.448
     },
     {
      "w": "off",
-     "start": 15.39,
-     "end": 15.655
+     "start": 12.507,
+     "end": 12.634
     },
     {
      "w": "first.",
-     "start": 15.695,
-     "end": 16.03
+     "start": 12.681,
+     "end": 13.145
     }
    ]
   },
   {
    "id": "heart",
-   "start": 16.59,
-   "end": 22.71,
+   "start": 13.425,
+   "end": 18.211,
    "words": [
     {
      "w": "Then",
-     "start": 16.59,
-     "end": 16.89
+     "start": 13.425,
+     "end": 13.6
     },
     {
      "w": "the",
-     "start": 16.93,
-     "end": 17.195
+     "start": 13.646,
+     "end": 13.716
     },
     {
      "w": "heart.",
-     "start": 17.235,
-     "end": 17.57
+     "start": 13.762,
+     "end": 14.087
     },
     {
      "w": "Flowers,",
-     "start": 17.85,
-     "end": 18.255
+     "start": 14.367,
+     "end": 14.855
     },
     {
      "w": "like",
-     "start": 18.395,
-     "end": 18.695
+     "start": 14.901,
+     "end": 15.076
     },
     {
      "w": "rose",
-     "start": 18.735,
-     "end": 19.035
+     "start": 15.122,
+     "end": 15.436
     },
     {
      "w": "and",
-     "start": 19.075,
-     "end": 19.34
+     "start": 15.47,
+     "end": 15.552
     },
     {
      "w": "orange",
-     "start": 19.38,
-     "end": 19.75
+     "start": 15.598,
+     "end": 15.865
     },
     {
      "w": "blossom.",
-     "start": 19.79,
-     "end": 20.195
+     "start": 15.9,
+     "end": 16.399
     },
     {
      "w": "They",
-     "start": 20.475,
-     "end": 20.775
+     "start": 16.679,
+     "end": 16.818
     },
     {
      "w": "take",
-     "start": 20.815,
-     "end": 21.115
+     "start": 16.865,
+     "end": 17.062
     },
     {
      "w": "over",
-     "start": 21.155,
-     "end": 21.455
+     "start": 17.108,
+     "end": 17.283
     },
     {
      "w": "as",
-     "start": 21.495,
-     "end": 21.725
+     "start": 17.329,
+     "end": 17.399
     },
     {
      "w": "the",
-     "start": 21.765,
-     "end": 22.03
+     "start": 17.433,
+     "end": 17.503
     },
     {
      "w": "top",
-     "start": 22.07,
-     "end": 22.335
+     "start": 17.538,
+     "end": 17.701
     },
     {
      "w": "fades.",
-     "start": 22.375,
-     "end": 22.71
+     "start": 17.759,
+     "end": 18.211
     }
    ]
   },
   {
    "id": "base",
-   "start": 23.27,
-   "end": 30.445,
+   "start": 18.455,
+   "end": 24.812,
    "words": [
     {
      "w": "And",
-     "start": 23.27,
-     "end": 23.535
+     "start": 18.455,
+     "end": 18.583
     },
     {
      "w": "at",
-     "start": 23.575,
-     "end": 23.805
+     "start": 18.629,
+     "end": 18.699
     },
     {
      "w": "the",
-     "start": 23.845,
-     "end": 24.11
+     "start": 18.734,
+     "end": 18.803
     },
     {
      "w": "bottom,",
-     "start": 24.15,
-     "end": 24.52
+     "start": 18.85,
+     "end": 19.268
     },
     {
      "w": "big,",
-     "start": 24.66,
-     "end": 24.925
+     "start": 19.454,
+     "end": 19.674
     },
     {
      "w": "heavy",
-     "start": 25.065,
-     "end": 25.4
+     "start": 19.709,
+     "end": 19.93
     },
     {
      "w": "molecules.",
-     "start": 25.44,
-     "end": 25.915
+     "start": 19.988,
+     "end": 20.626
     },
     {
      "w": "Vanilla,",
-     "start": 26.195,
-     "end": 26.6
+     "start": 20.906,
+     "end": 21.359
     },
     {
      "w": "sandalwood,",
-     "start": 26.74,
-     "end": 27.25
+     "start": 21.394,
+     "end": 21.998
     },
     {
      "w": "patchouli,",
-     "start": 27.39,
-     "end": 27.865
+     "start": 22.278,
+     "end": 22.754
     },
     {
      "w": "musk.",
-     "start": 28.005,
-     "end": 28.305
+     "start": 22.789,
+     "end": 23.254
     },
     {
      "w": "Some",
-     "start": 28.585,
-     "end": 28.885
+     "start": 23.534,
+     "end": 23.743
     },
     {
      "w": "last",
-     "start": 28.925,
-     "end": 29.225
+     "start": 23.79,
+     "end": 24.01
     },
     {
      "w": "more",
-     "start": 29.265,
-     "end": 29.565
+     "start": 24.068,
+     "end": 24.196
     },
     {
      "w": "than",
-     "start": 29.605,
-     "end": 29.905
+     "start": 24.231,
+     "end": 24.347
     },
     {
      "w": "a",
-     "start": 29.945,
-     "end": 30.14
+     "start": 24.394,
+     "end": 24.417
     },
     {
      "w": "day.",
-     "start": 30.18,
-     "end": 30.445
+     "start": 24.463,
+     "end": 24.812
     }
    ]
   },
   {
    "id": "poucher",
-   "start": 31.005,
-   "end": 35.84,
+   "start": 25.092,
+   "end": 29.843,
    "words": [
     {
      "w": "In",
-     "start": 31.005,
-     "end": 31.235
+     "start": 25.092,
+     "end": 25.209
     },
     {
      "w": "1955,",
-     "start": 31.275,
-     "end": 31.825
+     "start": 25.255,
+     "end": 26.277
     },
     {
      "w": "a",
-     "start": 31.965,
-     "end": 32.16
+     "start": 26.3,
+     "end": 26.335
     },
     {
      "w": "perfumer",
-     "start": 32.2,
-     "end": 32.64
+     "start": 26.404,
+     "end": 26.799
     },
     {
      "w": "named",
-     "start": 32.68,
-     "end": 33.015
+     "start": 26.857,
+     "end": 27.078
     },
     {
      "w": "William",
-     "start": 33.055,
-     "end": 33.46
+     "start": 27.124,
+     "end": 27.426
     },
     {
      "w": "Poucher",
-     "start": 33.5,
-     "end": 33.905
+     "start": 27.507,
+     "end": 28.39
     },
     {
      "w": "tried",
-     "start": 33.945,
-     "end": 34.28
+     "start": 28.67,
+     "end": 28.903
     },
     {
      "w": "to",
-     "start": 34.32,
-     "end": 34.55
+     "start": 28.926,
+     "end": 28.972
     },
     {
      "w": "put",
-     "start": 34.59,
-     "end": 34.855
+     "start": 29.007,
+     "end": 29.135
     },
     {
      "w": "numbers",
-     "start": 34.895,
-     "end": 35.3
+     "start": 29.181,
+     "end": 29.46
     },
     {
      "w": "on",
-     "start": 35.34,
-     "end": 35.57
+     "start": 29.518,
+     "end": 29.611
     },
     {
      "w": "it.",
-     "start": 35.61,
-     "end": 35.84
+     "start": 29.646,
+     "end": 29.843
     }
    ]
   },
   {
    "id": "strips",
-   "start": 36.4,
-   "end": 44.255,
+   "start": 30.123,
+   "end": 36.314,
    "words": [
     {
      "w": "He",
-     "start": 36.4,
-     "end": 36.63
+     "start": 30.123,
+     "end": 30.216
     },
     {
      "w": "dipped",
-     "start": 36.67,
-     "end": 37.04
+     "start": 30.274,
+     "end": 30.506
     },
     {
      "w": "paper",
-     "start": 37.08,
-     "end": 37.415
+     "start": 30.565,
+     "end": 30.797
     },
     {
      "w": "strips",
-     "start": 37.455,
-     "end": 37.825
+     "start": 30.843,
+     "end": 31.122
     },
     {
      "w": "into",
-     "start": 37.865,
-     "end": 38.165
+     "start": 31.168,
+     "end": 31.308
     },
     {
      "w": "his",
-     "start": 38.205,
-     "end": 38.47
+     "start": 31.377,
+     "end": 31.458
     },
     {
      "w": "materials",
-     "start": 38.51,
-     "end": 38.985
+     "start": 31.505,
+     "end": 31.934
     },
     {
      "w": "and",
-     "start": 39.025,
-     "end": 39.29
+     "start": 31.969,
+     "end": 32.051
     },
     {
      "w": "smelled",
-     "start": 39.33,
-     "end": 39.735
+     "start": 32.097,
+     "end": 32.364
     },
     {
      "w": "them.",
-     "start": 39.775,
-     "end": 40.075
+     "start": 32.387,
+     "end": 32.712
     },
     {
      "w": "Every",
-     "start": 40.355,
-     "end": 40.69
+     "start": 32.992,
+     "end": 33.236
     },
     {
      "w": "hour",
-     "start": 40.73,
-     "end": 41.03
+     "start": 33.283,
+     "end": 33.457
     },
     {
      "w": "at",
-     "start": 41.07,
-     "end": 41.3
+     "start": 33.503,
+     "end": 33.573
     },
     {
      "w": "first.",
-     "start": 41.34,
-     "end": 41.675
+     "start": 33.619,
+     "end": 34.037
     },
     {
      "w": "Then",
-     "start": 41.955,
-     "end": 42.255
+     "start": 34.317,
+     "end": 34.503
     },
     {
      "w": "four",
-     "start": 42.295,
-     "end": 42.595
+     "start": 34.608,
+     "end": 34.793
     },
     {
      "w": "times",
-     "start": 42.635,
-     "end": 42.97
+     "start": 34.84,
+     "end": 35.095
     },
     {
      "w": "a",
-     "start": 43.01,
-     "end": 43.205
+     "start": 35.142,
+     "end": 35.177
     },
     {
      "w": "day,",
-     "start": 43.245,
-     "end": 43.51
+     "start": 35.235,
+     "end": 35.56
     },
     {
      "w": "for",
-     "start": 43.65,
-     "end": 43.915
+     "start": 35.606,
+     "end": 35.745
     },
     {
      "w": "days.",
-     "start": 43.955,
-     "end": 44.255
+     "start": 35.804,
+     "end": 36.314
     }
    ]
   },
   {
    "id": "score",
-   "start": 44.815,
-   "end": 50.32,
+   "start": 36.594,
+   "end": 40.623,
    "words": [
     {
      "w": "Gone",
-     "start": 44.815,
-     "end": 45.115
+     "start": 36.594,
+     "end": 36.837
     },
     {
      "w": "in",
-     "start": 45.155,
-     "end": 45.385
+     "start": 36.872,
+     "end": 36.977
     },
     {
      "w": "under",
-     "start": 45.425,
-     "end": 45.76
+     "start": 37.035,
+     "end": 37.209
     },
     {
      "w": "a",
-     "start": 45.8,
-     "end": 45.995
+     "start": 37.255,
+     "end": 37.279
     },
     {
      "w": "day",
-     "start": 46.035,
-     "end": 46.3
+     "start": 37.325,
+     "end": 37.488
     },
     {
      "w": "scored",
-     "start": 46.34,
-     "end": 46.71
+     "start": 37.522,
+     "end": 37.789
     },
     {
      "w": "one.",
-     "start": 46.75,
-     "end": 47.015
+     "start": 37.847,
+     "end": 38.161
     },
     {
      "w": "For",
-     "start": 47.295,
-     "end": 47.56
+     "start": 38.441,
+     "end": 38.557
     },
     {
      "w": "the",
-     "start": 47.6,
-     "end": 47.865
+     "start": 38.603,
+     "end": 38.673
     },
     {
      "w": "longest-lasting,",
-     "start": 47.905,
-     "end": 48.555
+     "start": 38.719,
+     "end": 39.567
     },
     {
      "w": "he",
-     "start": 48.695,
-     "end": 48.925
+     "start": 39.602,
+     "end": 39.683
     },
     {
      "w": "stopped",
-     "start": 48.965,
-     "end": 49.37
+     "start": 39.729,
+     "end": 40.008
     },
     {
      "w": "at",
-     "start": 49.41,
-     "end": 49.64
+     "start": 40.031,
+     "end": 40.101
     },
     {
      "w": "a",
-     "start": 49.68,
-     "end": 49.875
+     "start": 40.136,
+     "end": 40.159
     },
     {
      "w": "hundred.",
-     "start": 49.915,
-     "end": 50.32
+     "start": 40.205,
+     "end": 40.623
     }
    ]
   },
   {
    "id": "guess",
-   "start": 50.88,
-   "end": 54.69,
+   "start": 40.903,
+   "end": 44.691,
    "words": [
     {
      "w": "So,",
-     "start": 50.88,
-     "end": 51.11
+     "start": 40.903,
+     "end": 41.135
     },
     {
      "w": "bergamot.",
-     "start": 51.25,
-     "end": 51.69
+     "start": 41.182,
+     "end": 41.681
     },
     {
      "w": "Guess",
-     "start": 51.97,
-     "end": 52.305
+     "start": 41.82,
+     "end": 41.994
     },
     {
      "w": "its",
-     "start": 52.345,
-     "end": 52.61
+     "start": 42.029,
+     "end": 42.11
     },
     {
      "w": "score.",
-     "start": 52.65,
-     "end": 52.985
+     "start": 42.134,
+     "end": 42.552
     },
     {
      "w": "Three.",
-     "start": 53.265,
-     "end": 53.6
+     "start": 42.832,
+     "end": 43.319
     },
     {
      "w": "Two.",
-     "start": 53.88,
-     "end": 54.145
+     "start": 43.54,
+     "end": 43.993
     },
     {
      "w": "One.",
-     "start": 54.425,
-     "end": 54.69
+     "start": 44.273,
+     "end": 44.691
     }
    ]
   },
   {
    "id": "answer",
-   "start": 55.25,
-   "end": 59.44,
+   "start": 44.971,
+   "end": 50.012,
    "words": [
     {
      "w": "Six.",
-     "start": 55.25,
-     "end": 55.515
+     "start": 44.971,
+     "end": 45.528
     },
     {
      "w": "Rose,",
-     "start": 55.795,
-     "end": 56.095
+     "start": 45.808,
+     "end": 46.11
     },
     {
      "w": "forty-three.",
-     "start": 56.235,
-     "end": 56.745
+     "start": 46.145,
+     "end": 46.806
     },
     {
      "w": "Patchouli,",
-     "start": 57.025,
-     "end": 57.5
+     "start": 47.086,
+     "end": 47.817
     },
     {
      "w": "vanillin,",
-     "start": 57.64,
-     "end": 58.08
+     "start": 47.957,
+     "end": 48.758
     },
     {
      "w": "musk:",
-     "start": 58.22,
-     "end": 58.52
+     "start": 49.002,
+     "end": 49.431
     },
     {
      "w": "a",
-     "start": 58.8,
-     "end": 58.995
+     "start": 49.454,
+     "end": 49.524
     },
     {
      "w": "hundred.",
-     "start": 59.035,
-     "end": 59.44
+     "start": 49.605,
+     "end": 50.012
     }
    ]
   },
   {
    "id": "bands",
-   "start": 60,
-   "end": 65.945,
+   "start": 50.292,
+   "end": 55.11,
    "words": [
     {
      "w": "One",
-     "start": 60,
-     "end": 60.265
+     "start": 50.292,
+     "end": 50.489
     },
     {
      "w": "to",
-     "start": 60.305,
-     "end": 60.535
+     "start": 50.524,
+     "end": 50.582
     },
     {
      "w": "fourteen,",
-     "start": 60.575,
-     "end": 61.015
+     "start": 50.64,
+     "end": 51.221
     },
     {
      "w": "he",
-     "start": 61.155,
-     "end": 61.385
+     "start": 51.36,
+     "end": 51.43
     },
     {
      "w": "called",
-     "start": 61.425,
-     "end": 61.795
+     "start": 51.476,
+     "end": 51.708
     },
     {
      "w": "top",
-     "start": 61.835,
-     "end": 62.1
+     "start": 51.731,
+     "end": 51.917
     },
     {
      "w": "notes.",
-     "start": 62.14,
-     "end": 62.475
+     "start": 51.987,
+     "end": 52.428
     },
     {
      "w": "Fifteen",
-     "start": 62.755,
-     "end": 63.16
+     "start": 52.649,
+     "end": 53.009
     },
     {
      "w": "to",
-     "start": 63.2,
-     "end": 63.43
+     "start": 53.043,
+     "end": 53.09
     },
     {
      "w": "sixty,",
-     "start": 63.47,
-     "end": 63.805
+     "start": 53.148,
+     "end": 53.473
     },
     {
      "w": "middle.",
-     "start": 63.945,
-     "end": 64.315
+     "start": 53.508,
+     "end": 53.891
     },
     {
      "w": "The",
-     "start": 64.595,
-     "end": 64.86
+     "start": 54.135,
+     "end": 54.251
     },
     {
      "w": "rest,",
-     "start": 64.9,
-     "end": 65.2
+     "start": 54.309,
+     "end": 54.553
     },
     {
      "w": "the",
-     "start": 65.34,
-     "end": 65.605
+     "start": 54.576,
+     "end": 54.646
     },
     {
      "w": "base.",
-     "start": 65.645,
-     "end": 65.945
+     "start": 54.692,
+     "end": 55.11
     }
    ]
   },
   {
    "id": "piesse",
-   "start": 66.505,
-   "end": 74.375,
+   "start": 55.39,
+   "end": 63.31,
    "words": [
     {
      "w": "And",
-     "start": 66.505,
-     "end": 66.77
+     "start": 55.39,
+     "end": 55.53
     },
     {
      "w": "why",
-     "start": 66.81,
-     "end": 67.075
+     "start": 55.588,
+     "end": 55.738
     },
     {
      "w": "notes?",
-     "start": 67.115,
-     "end": 67.45
+     "start": 55.842,
+     "end": 56.295
     },
     {
      "w": "In",
-     "start": 67.73,
-     "end": 67.96
+     "start": 56.516,
+     "end": 56.655
     },
     {
      "w": "1857,",
-     "start": 68,
-     "end": 68.55
+     "start": 56.725,
+     "end": 57.921
     },
     {
      "w": "a",
-     "start": 68.69,
-     "end": 68.885
+     "start": 58.072,
+     "end": 58.13
     },
     {
      "w": "perfumer",
-     "start": 68.925,
-     "end": 69.365
+     "start": 58.199,
+     "end": 58.536
     },
     {
      "w": "named",
-     "start": 69.405,
-     "end": 69.74
+     "start": 58.582,
+     "end": 58.78
     },
     {
      "w": "Septimus",
-     "start": 69.78,
-     "end": 70.22
+     "start": 58.838,
+     "end": 59.267
     },
     {
      "w": "Piesse",
-     "start": 70.26,
-     "end": 70.63
+     "start": 59.337,
+     "end": 60.219
     },
     {
      "w": "wrote",
-     "start": 70.67,
-     "end": 71.005
+     "start": 60.37,
+     "end": 60.603
     },
     {
      "w": "that",
-     "start": 71.045,
-     "end": 71.345
+     "start": 60.626,
+     "end": 60.742
     },
     {
      "w": "smells",
-     "start": 71.385,
-     "end": 71.755
+     "start": 60.788,
+     "end": 61.067
     },
     {
      "w": "work",
-     "start": 71.795,
-     "end": 72.095
+     "start": 61.113,
+     "end": 61.276
     },
     {
      "w": "like",
-     "start": 72.135,
-     "end": 72.435
+     "start": 61.322,
+     "end": 61.462
     },
     {
      "w": "music.",
-     "start": 72.475,
-     "end": 72.81
+     "start": 61.508,
+     "end": 61.915
     },
     {
      "w": "An",
-     "start": 73.09,
-     "end": 73.32
+     "start": 62.195,
+     "end": 62.323
     },
     {
      "w": "octave",
-     "start": 73.36,
-     "end": 73.73
+     "start": 62.381,
+     "end": 62.706
     },
     {
      "w": "of",
-     "start": 73.77,
-     "end": 74
+     "start": 62.741,
+     "end": 62.799
     },
     {
      "w": "odors.",
-     "start": 74.04,
-     "end": 74.375
+     "start": 62.845,
+     "end": 63.31
     }
    ]
   },
   {
    "id": "you",
-   "start": 74.935,
-   "end": 83.255,
+   "start": 63.59,
+   "end": 69.513,
    "words": [
     {
      "w": "So",
-     "start": 74.935,
-     "end": 75.165
+     "start": 63.59,
+     "end": 63.694
     },
     {
      "w": "when",
-     "start": 75.205,
-     "end": 75.505
+     "start": 63.741,
+     "end": 63.869
     },
     {
      "w": "you",
-     "start": 75.545,
-     "end": 75.81
+     "start": 63.903,
+     "end": 63.973
     },
     {
      "w": "test",
-     "start": 75.85,
-     "end": 76.15
+     "start": 64.031,
+     "end": 64.24
     },
     {
      "w": "a",
-     "start": 76.19,
-     "end": 76.385
+     "start": 64.287,
+     "end": 64.321
     },
     {
      "w": "perfume",
-     "start": 76.425,
-     "end": 76.83
+     "start": 64.379,
+     "end": 64.751
     },
     {
      "w": "on",
-     "start": 76.87,
-     "end": 77.1
+     "start": 64.786,
+     "end": 64.855
     },
     {
      "w": "a",
-     "start": 77.14,
-     "end": 77.335
+     "start": 64.89,
+     "end": 64.914
     },
     {
      "w": "paper",
-     "start": 77.375,
-     "end": 77.71
+     "start": 64.96,
+     "end": 65.215
     },
     {
      "w": "strip",
-     "start": 77.75,
-     "end": 78.085
+     "start": 65.262,
+     "end": 65.517
     },
     {
      "w": "and",
-     "start": 78.125,
-     "end": 78.39
+     "start": 65.668,
+     "end": 65.935
     },
     {
      "w": "decide",
-     "start": 78.43,
-     "end": 78.8
+     "start": 65.982,
+     "end": 66.33
     },
     {
      "w": "on",
-     "start": 78.84,
-     "end": 79.07
+     "start": 66.365,
+     "end": 66.423
     },
     {
      "w": "the",
-     "start": 79.11,
-     "end": 79.375
+     "start": 66.458,
+     "end": 66.527
     },
     {
      "w": "spot,",
-     "start": 79.415,
-     "end": 79.715
+     "start": 66.562,
+     "end": 66.934
     },
     {
      "w": "you're",
-     "start": 79.855,
-     "end": 80.19
+     "start": 66.98,
+     "end": 67.166
     },
     {
      "w": "judging",
-     "start": 80.23,
-     "end": 80.635
+     "start": 67.201,
+     "end": 67.491
     },
     {
      "w": "the",
-     "start": 80.675,
-     "end": 80.94
+     "start": 67.537,
+     "end": 67.607
     },
     {
      "w": "top.",
-     "start": 80.98,
-     "end": 81.245
+     "start": 67.642,
+     "end": 68.048
     },
     {
      "w": "The",
-     "start": 81.525,
-     "end": 81.79
+     "start": 68.328,
+     "end": 68.433
     },
     {
      "w": "part",
-     "start": 81.83,
-     "end": 82.13
+     "start": 68.479,
+     "end": 68.642
     },
     {
      "w": "that",
-     "start": 82.17,
-     "end": 82.47
+     "start": 68.677,
+     "end": 68.781
     },
     {
      "w": "leaves",
-     "start": 82.51,
-     "end": 82.88
+     "start": 68.828,
+     "end": 69.025
     },
     {
      "w": "first.",
-     "start": 82.92,
-     "end": 83.255
+     "start": 69.072,
+     "end": 69.513
     }
    ]
   },
   {
    "id": "loop",
-   "start": 83.815,
-   "end": 86.7,
+   "start": 69.793,
+   "end": 72.277,
    "words": [
     {
      "w": "The",
-     "start": 83.815,
-     "end": 84.08
+     "start": 69.793,
+     "end": 69.921
     },
     {
      "w": "real",
-     "start": 84.12,
-     "end": 84.42
+     "start": 70.002,
+     "end": 70.176
     },
     {
      "w": "perfume",
-     "start": 84.46,
-     "end": 84.865
+     "start": 70.234,
+     "end": 70.617
     },
     {
      "w": "shows",
-     "start": 84.905,
-     "end": 85.24
+     "start": 70.664,
+     "end": 70.896
     },
     {
      "w": "up",
-     "start": 85.28,
-     "end": 85.51
+     "start": 70.942,
+     "end": 71.024
     },
     {
      "w": "later.",
-     "start": 85.55,
-     "end": 85.885
+     "start": 71.07,
+     "end": 71.418
     },
     {
      "w": "Try",
-     "start": 86.165,
-     "end": 86.43
+     "start": 71.569,
+     "end": 71.825
     },
     {
      "w": "it.",
-     "start": 86.47,
-     "end": 86.7
+     "start": 71.871,
+     "end": 72.277
     }
    ]
   }
- ]
+ ],
+ "say_hash": "157d6cc79b5ec9b5"
 }

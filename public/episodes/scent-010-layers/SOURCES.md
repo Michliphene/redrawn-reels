@@ -1,6 +1,6 @@
 # SILLAGE N°10 (scent-010-layers) — Why your perfume changes on your skin · raea on sillage-kit
 
-Status: **scripted** (14 beats, 203 words, ~65 s expected with Brian at 1.12; draft timings only, no voice yet).
+Status: **rendered** (14 beats, 203 words; ElevenLabs Brian 72.3 s, Poucher respelled "POW-cher"; render 72.8 s, -14.1 LUFS, raea check 0 errors).
 Format: explainer + guess (beat 9 "Guess its score", answer beat 10) + second person (beats 1, 13).
 Kit step forward: the flacon holds **three stacked layers** (base, heart, top) that drain one at a time, and a
 **measured ruler** (Poucher's 1–100 scale) whose bands use the same three colours. Plates: AI photoreal illustrations
