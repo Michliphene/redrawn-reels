@@ -27,7 +27,7 @@ Images are AI-generated (Google Nano Banana), not photos of Poucher, Piesse, a r
 👉 Which note do you smell last on your skin?
 
 ## YOUTUBE SHORTS DESCRIPTION
-Why does your perfume smell different after fifteen minutes? Because a perfume is built in three layers that evaporate in order: top notes (small, light molecules such as bergamot and lavender), heart notes (flowers such as rose and orange blossom) and base notes (vanilla, sandalwood, patchouli, musk), some of which last more than a day. In 1955 the perfumer W. A. Poucher put numbers on it: he timed materials on paper strips and scored them from 1 to 100 (bergamot 6, rose 43, patchouli, vanillin and musk 100), calling 1–14 top notes, 15–60 middle notes and the rest the base. The word "notes" goes back to Septimus Piesse, who wrote in 1857 that smells work like music.
+Why does your perfume smell different after fifteen minutes? Because a perfume is built in three layers that evaporate in order: top notes (small, light molecules such as bergamot and lavender), heart notes (flowers such as rose and orange blossom) and base notes (vanilla, sandalwood, patchouli, musk), some of which last more than a day. In 1955 the perfumer W. A. Poucher put numbers on it: he timed materials on paper strips and scored them from 1 to 100 (bergamot 6, rose 43, patchouli, vanillin and musk 100), calling 1–14 top notes, 15–60 middle notes and the rest the base. Calling them "notes" echoes Septimus Piesse, who wrote in 1857 that smells work like music, with "an octave of odors".
 
 Sources: Poucher 1955 (J. Soc. Cosmetic Chemists), Piesse 1857, Wikipedia, HowStuffWorks. Images: AI-generated (Google Nano Banana), not photos. 3D set made in raea.
 
