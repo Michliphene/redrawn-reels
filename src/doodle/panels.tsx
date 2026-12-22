@@ -288,6 +288,60 @@ export const ShopPanel: React.FC<PanelProps> = ({ t, acts }) => {
   );
 };
 
+/* ------------------------------------------------------------------ study: two groups, lesson first vs try first (then the lesson) */
+export const StudyPanel: React.FC<PanelProps> = ({ t, acts, def }) => {
+  const lessons = all(acts, 'lesson'), tries = all(acts, 'try'), res = one(acts, 'result'), prob = one(acts, 'problem');
+  const done = !!res && t >= res.t;
+  const col = (side: 'left' | 'right', x: number, seed: number) => {
+    const right = side === 'right';
+    const le = lessons.find((a) => a.side === side), tr = tries.filter((a) => a.side === side);
+    const taught = !!le && t >= le.t, tried = tr.filter((a) => t >= a.t).length;
+    const last = tr.filter((a) => t >= a.t).pop();
+    const hopY = last ? hop(t, last.t, 0.35) * 26 : 0;
+    const shown = prob ? ramp(t, prob.t, 0.3) : 1;
+    const pose: Pose = done && right ? POSE.cheer(t) : done ? { ...POSE.stand(t), mood: 'smile' } : taught ? { ...POSE.stand(t), armR: 150, mood: 'smile' } : tried ? { ...POSE.shrug(), mood: 'sad' } : { ...POSE.stand(t, right ? 2 : 0), mood: 'flat' };
+    const bulbs = right ? 3 : 1;
+    return (
+      <g key={side}>
+        {/* the board: the same problem for both, then the lesson slides over it */}
+        <g transform={`translate(${x} 595) rotate(${right ? 1.2 : -1.2})`}>
+          <Ink pts={[[-190, -95], [190, -95], [190, 120], [-190, 120]]} seed={seed} w={6} fill="#FFFFFF" close />
+          <g opacity={shown}>
+            <Hand x={0} y={-40} size={46} c={C.pencil}>new problem</Hand>
+            <text x={0} y={78} textAnchor="middle" style={{ ...displayCut(800, 75), fontSize: 120 }} fill={C.ink}>?</text>
+          </g>
+          {tr.map((a, i) => t >= a.t && <Cross key={i} x={-110 + i * 110} y={40} s={2.1} draw={ramp(t, a.t, 0.25)} seed={seed + 20 + i * 2} />)}
+          {taught && (() => {
+            const p = ease.out3(ramp(t, le!.t, 0.4));
+            return (
+              <g transform={`translate(0 ${(1 - p) * -60})`} opacity={p}>
+                <Ink pts={[[-178, -84], [178, -84], [178, 108], [-178, 108]]} seed={seed + 3} w={5} fill={C.hl} close amp={0.8} />
+                <Hand x={0} y={-22} size={68}>the lesson</Hand>
+                {[18, 48, 78].map((yy, k) => <Ink key={k} pts={seg([-130, yy], [130 - k * 45, yy], 4)} seed={seed + 5 + k} w={4} c={C.pencil} draw={ramp(t, le!.t + 0.25 + k * 0.12, 0.3)} />)}
+              </g>
+            );
+          })()}
+        </g>
+        <Guy x={x} y={GROUND - hopY} s={1.45} hero={right} seed={seed + 10} pose={pose}>
+          {(j) => done && Array.from({ length: bulbs }, (_, i) => {
+            const a = ((-90 + (i - (bulbs - 1) / 2) * 48) * Math.PI) / 180;
+            return <Bulb key={i} x={j.head[0] + Math.cos(a) * 66} y={j.head[1] + Math.sin(a) * 66} s={0.52 * Math.min(1.12, pop(t, res!.t + i * 0.12, 0.35))} seed={seed + 40 + i} />;
+          })}
+        </Guy>
+        <Hand x={x} y={1150} size={62} hl={done && right ? C.mint : undefined} c={right ? C.red : C.ink}>{done && right ? def.rightLit ?? 'understood more' : right ? def.rightLabel ?? 'try first' : def.leftLabel ?? 'lesson first'}</Hand>
+      </g>
+    );
+  };
+  return (
+    <g>
+      <Ground />
+      <Ink pts={seg([530, 600], [530, GROUND - 20], 8)} seed={1700} w={4} c={C.pencil} dash="14 14" />
+      {col('left', 285, 1710)}
+      {col('right', 775, 1760)}
+    </g>
+  );
+};
+
 /* ------------------------------------------------------------------ pile: thousands of crumpled tries, and the climb */
 const P0: Pt = [110, 1105], P1: Pt = [650, 1100], P2: Pt = [905, 690];
 export const pilePt = (u: number): Pt => [(1 - u) ** 2 * P0[0] + 2 * (1 - u) * u * P1[0] + u * u * P2[0], (1 - u) ** 2 * P0[1] + 2 * (1 - u) * u * P1[1] + u * u * P2[1]];
@@ -348,7 +402,7 @@ export const PilePanel: React.FC<PanelProps> = ({ t, acts }) => {
         <Hand x={330} y={990} size={56} c={C.red} rot={-5} opacity={ramp(t, halt!.t + 0.3, 0.2)}>all for nothing?</Hand>
       </>}
       <Guy x={gx} y={gy + 4 + (stopped ? 0 : bob(ph, 5))} s={1.35} seed={850} hero pose={stopped ? POSE.sit() : top ? POSE.cheer(t) : { ...POSE.walk(ph), lean: 10 + Math.max(0, -slope) * 0.3, mood: 'flat' }} />
-      {top && <Bulb x={905} y={560} s={1.7 * Math.min(1.1, pop(t, resume ? resume.t + (resume.dur ?? 1.5) * 0.92 : 0, 0.4))} seed={870} />}
+      {top && <Bulb x={760} y={520} s={1.7 * Math.min(1.1, pop(t, resume ? resume.t + (resume.dur ?? 1.5) * 0.92 : 0, 0.4))} seed={870} />}
     </g>
   );
 };
@@ -779,5 +833,5 @@ export const ShrinkPanel: React.FC<PanelProps> = ({ t, acts, def }) => {
   );
 };
 
-export const PANELS: Record<string, React.FC<PanelProps>> = { duel: DuelPanel, race: RacePanel, class: ClassPanel, bin: BinPanel, shop: ShopPanel, pile: PilePanel, drafts: DraftsPanel, versions: VersionsPanel, rule: RulePanel, plane: PlanePanel, gym: GymPanel, stage: StagePanel, tryout: TryoutPanel, nos: NosPanel, late: LatePanel, shrink: ShrinkPanel };
+export const PANELS: Record<string, React.FC<PanelProps>> = { study: StudyPanel, duel: DuelPanel, race: RacePanel, class: ClassPanel, bin: BinPanel, shop: ShopPanel, pile: PilePanel, drafts: DraftsPanel, versions: VersionsPanel, rule: RulePanel, plane: PlanePanel, gym: GymPanel, stage: StagePanel, tryout: TryoutPanel, nos: NosPanel, late: LatePanel, shrink: ShrinkPanel };
 export { joints };

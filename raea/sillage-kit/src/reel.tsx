@@ -34,6 +34,8 @@ export type ReelData = {
   shots: ShotData[];
   flacon: { level: [A, number, number?][]; petals?: [A, number][]; drop?: A; sweeps?: A[]; layers?: { color: string; glow?: number; level: [A, number, number?][] }[] };
   sfx?: [A, string, number][];
+  /** set light: overrides the grey-ish defaults kept for N°3 to N°10 */
+  look?: { tone?: string; exposure?: number; env?: number; ambient?: number };
 };
 
 export function SillageReel({ data, timings, flags = {} }: { data: ReelData; timings: Timings; flags?: { safeZones?: boolean } }) {
@@ -96,10 +98,10 @@ export function SillageReel({ data, timings, flags = {} }: { data: ReelData; tim
       <Camera3d transform={Transform.fromXyz(...cam.pos).lookingAt(cam.look)} projection={{ Perspective: { fov: (cam.fov * Math.PI) / 180 } }}>
         <DepthOfField focal_distance={dist} aperture_f_stops={cam.f} max_circle_of_confusion_diameter={40} />
       </Camera3d>
-      <ToneMapping mode="agx" exposure={0.45} />
+      <ToneMapping mode={(data.look?.tone ?? "agx") as any} exposure={data.look?.exposure ?? 0.45} />
       <Bloom intensity={TOK.finish.bloom.intensity} threshold={TOK.finish.bloom.threshold} />
-      <Environment room blur={0.04} intensity={0.9} />
-      <AmbientLight brightness={60} color="#F2D8E2" />
+      <Environment room blur={0.04} intensity={data.look?.env ?? 0.9} />
+      <AmbientLight brightness={data.look?.ambient ?? 60} color="#F2D8E2" />
       <FlaconSet t={t} n={data.number} juice={data.juice} juiceGlow={data.juiceGlow} petal={petal} state={state} />
 
       <AbsoluteFill style={{ pointerEvents: "none" }}>

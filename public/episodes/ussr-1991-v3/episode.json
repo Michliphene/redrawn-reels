@@ -1,0 +1,1581 @@
+{
+ "id": "ussr-1991-v3",
+ "series": "REDRAWN",
+ "seriesId": "redrawn",
+ "episode": 1,
+ "da": 2,
+ "title": "25 million woke up abroad",
+ "whisper": "the USSR, 1991",
+ "data": "data/ussr1991.geojson",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "respell": {
+   "Kyrgyzstan": "KEER-giz-stan"
+  },
+  "kokoro_fallback": {
+   "voice": "am_michael",
+   "speed": 1.12
+  },
+  "maxPause": 0.28
+ },
+ "backdropMode": "band",
+ "backdropBand": [
+  0.2,
+  0.31
+ ],
+ "palette": {
+  "start": "#5C6170",
+  "startStroke": "#8C93A8",
+  "ids": {
+   "RUS": "#C9483F",
+   "UKR": "#F2C14E",
+   "BLR": "#7FC86B",
+   "MDA": "#F28482",
+   "LTU": "#F2994A",
+   "LVA": "#B9475F",
+   "EST": "#5B8DEF",
+   "GEO": "#E8E1CF",
+   "ARM": "#F2994A",
+   "AZE": "#4FB6A8",
+   "KAZ": "#45B7D9",
+   "UZB": "#5B8DEF",
+   "TKM": "#7FC86B",
+   "KGZ": "#E0565B",
+   "TJK": "#8E6BD8"
+  }
+ },
+ "timeline": {
+  "from": "1990-01-01",
+  "to": "1992-06-01"
+ },
+ "counter": {
+  "label": "INDEPENDENT",
+  "total": 15
+ },
+ "legend": false,
+ "keywords": [
+  "25",
+  "million",
+  "abroad.",
+  "fifteen",
+  "outside",
+  "internal,",
+  "Lithuania",
+  "Fourteen",
+  "coup",
+  "breaks.",
+  "Eight",
+  "ninety",
+  "forest",
+  "borders.",
+  "Eleven",
+  "Six",
+  "three.",
+  "four",
+  "moved.",
+  "didn't."
+ ],
+ "thumb": {
+  "kicker": "The USSR, 1991",
+  "main": "They woke up abroad",
+  "mainSize": 130,
+  "mainSizeV": 128,
+  "badge": "25 million",
+  "badgeSub": "Russians · zero steps",
+  "fit": [
+   "UKR",
+   "BLR",
+   "KAZ",
+   "UZB",
+   "LTU",
+   "EST",
+   "GEO"
+  ],
+  "mapBoxV": [
+   60,
+   850,
+   1020,
+   1420
+  ],
+  "center": [
+   48,
+   49
+  ]
+ },
+ "creative": {
+  "direction": "human count",
+  "thesis": "The border crosses the people: the USSR is told through the 25 million Russians who changed country without moving, then balanced with the Ukrainians left in Russia.",
+  "opening": "the whole red USSR with the number on frame 0, shattered on \"abroad\"",
+  "composition": "wide board, cut-ins on Vilnius, Moscow, Ukraine and the Belarusian forest, wide again for the counts",
+  "rhythm": "shock number, one country, the breaks, the paper, the flag, the counts, the mirror, loop",
+  "payoff": "the counts per republic, and the reverse case in Russia",
+  "sound": "automatic"
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "say": "{25 million|Twenty-five million} Russians end up abroad. Without taking a single step.",
+   "camera": {
+    "center": [
+     54,
+     55
+    ],
+    "span": 66,
+    "pitch": 54
+   },
+   "hideDate": true,
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/ussr-1991-v3/art/bg-blocks.jpg",
+     "focus": "50% 4%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.2,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "RUS",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "UKR",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "BLR",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "MDA",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "LTU",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "LVA",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "EST",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "GEO",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "ARM",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "AZE",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "KAZ",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "UZB",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "TKM",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "KGZ",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "TJK",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atTime": 0
+    },
+    {
+     "type": "bigNumber",
+     "value": 25,
+     "suffix": " million",
+     "label": "ethnic Russians outside Russia · 1989 census",
+     "y": 1000,
+     "atTime": -1,
+     "atWord": "25",
+     "hold": 3.6,
+     "dur": 0.3
+    },
+    {
+     "type": "declare",
+     "id": "UKR",
+     "noLabel": true,
+     "color": "#F2C14E",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "declare",
+     "id": "BLR",
+     "noLabel": true,
+     "color": "#7FC86B",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "declare",
+     "id": "MDA",
+     "noLabel": true,
+     "color": "#F28482",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "declare",
+     "id": "LTU",
+     "noLabel": true,
+     "color": "#F2994A",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "declare",
+     "id": "LVA",
+     "noLabel": true,
+     "color": "#B9475F",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "declare",
+     "id": "EST",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "declare",
+     "id": "GEO",
+     "noLabel": true,
+     "color": "#E8E1CF",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "declare",
+     "id": "ARM",
+     "noLabel": true,
+     "color": "#F2994A",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "declare",
+     "id": "AZE",
+     "noLabel": true,
+     "color": "#4FB6A8",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "declare",
+     "id": "KAZ",
+     "noLabel": true,
+     "color": "#45B7D9",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "declare",
+     "id": "UZB",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "declare",
+     "id": "TKM",
+     "noLabel": true,
+     "color": "#7FC86B",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "declare",
+     "id": "KGZ",
+     "noLabel": true,
+     "color": "#E0565B",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "declare",
+     "id": "TJK",
+     "noLabel": true,
+     "color": "#8E6BD8",
+     "quiet": true,
+     "count": false,
+     "atWord": "abroad."
+    },
+    {
+     "type": "shake",
+     "amount": 8,
+     "atWord": "abroad."
+    }
+   ]
+  },
+  {
+   "id": "country",
+   "say": "This is the Soviet Union in {1990|nineteen ninety}. One country, fifteen republics.",
+   "camera": {
+    "center": [
+     62,
+     54
+    ],
+    "span": 62,
+    "pitch": 54,
+    "yaw": -5,
+    "cut": true
+   },
+   "date": "1990",
+   "actions": [
+    {
+     "type": "declare",
+     "id": "RUS",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "UKR",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "BLR",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "MDA",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "LTU",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "LVA",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "EST",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "GEO",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "ARM",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "AZE",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "KAZ",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "UZB",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "TKM",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "KGZ",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "declare",
+     "id": "TJK",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "This"
+    },
+    {
+     "type": "chapter",
+     "text": "one country",
+     "atWord": "This"
+    },
+    {
+     "type": "label",
+     "text": "Soviet Union",
+     "at": [
+      80,
+      60
+     ],
+     "atWord": "Soviet",
+     "hold": 2.2,
+     "plate": true
+    },
+    {
+     "type": "dissolve",
+     "atWord": "fifteen"
+    },
+    {
+     "type": "callout",
+     "text": "15 REPUBLICS",
+     "sub": "one state · one citizenship",
+     "size": 60,
+     "y": 1010,
+     "atWord": "fifteen",
+     "hold": 1.5
+    }
+   ]
+  },
+  {
+   "id": "lines",
+   "say": "Millions of Russians live outside the Russian one.",
+   "camera": {
+    "center": [
+     46,
+     54
+    ],
+    "span": 44,
+    "pitch": 52,
+    "yaw": 5
+   },
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "Russians in every republic",
+     "atWord": "Millions"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "UKR",
+      "KAZ",
+      "BLR",
+      "LVA",
+      "EST",
+      "UZB",
+      "KGZ"
+     ],
+     "atWord": "outside"
+    },
+    {
+     "type": "label",
+     "text": "Russian republic",
+     "at": [
+      48,
+      57
+     ],
+     "atWord": "Russian",
+     "hold": 1.8,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "inside",
+   "say": "It barely matters. The lines between them are internal, like lines between states.",
+   "camera": {
+    "center": [
+     36,
+     51
+    ],
+    "span": 24,
+    "pitch": 50,
+    "yaw": -6
+   },
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "internal lines",
+     "atWord": "lines"
+    },
+    {
+     "type": "label",
+     "text": "Russia",
+     "at": [
+      39.5,
+      53.5
+     ],
+     "atWord": "lines",
+     "hold": 2.2,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "Ukraine",
+     "at": [
+      32,
+      49
+     ],
+     "atWord": "between",
+     "hold": 2.0,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "ltu",
+   "say": "Then, in March {1990|nineteen ninety}, Lithuania declares its independence restored.",
+   "camera": {
+    "center": [
+     25,
+     57.6
+    ],
+    "span": 11,
+    "pitch": 44,
+    "yaw": -10,
+    "cut": true
+   },
+   "date": "1990-03-11",
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/ussr-1991-v3/art/bg-tower.jpg",
+     "focus": "50% 4%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.2,
+     "atWord": "Then,"
+    },
+    {
+     "type": "chapter",
+     "text": "the first to leave",
+     "atWord": "Lithuania"
+    },
+    {
+     "type": "declare",
+     "id": "LTU",
+     "noLabel": true,
+     "color": "#F2994A",
+     "quiet": false,
+     "count": true,
+     "atWord": "Lithuania"
+    },
+    {
+     "type": "label",
+     "text": "Lithuania",
+     "at": [
+      23.9,
+      55.3
+     ],
+     "atWord": "Lithuania",
+     "hold": 2.2,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "vilnius",
+   "say": "Moscow refuses. In January {1991|nineteen ninety-one}, Soviet troops storm the TV tower in Vilnius. Fourteen civilians die.",
+   "camera": {
+    "center": [
+     25,
+     56.2
+    ],
+    "span": 8.5,
+    "pitch": 40,
+    "yaw": 8
+   },
+   "date": "1991-01-13",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "Vilnius",
+     "atWord": "Moscow"
+    },
+    {
+     "type": "marker",
+     "text": "Vilnius TV tower",
+     "at": [
+      25.21,
+      54.69
+     ],
+     "atWord": "TV",
+     "hold": 3.4
+    },
+    {
+     "type": "shake",
+     "amount": 10,
+     "atWord": "storm"
+    },
+    {
+     "type": "callout",
+     "text": "14 CIVILIANS KILLED",
+     "sub": "Vilnius · January 1991",
+     "size": 60,
+     "y": 1010,
+     "atWord": "Fourteen",
+     "hold": 1.6
+    }
+   ]
+  },
+  {
+   "id": "coup",
+   "say": "In August, hardliners try to seize power in Moscow. The coup collapses in three days.",
+   "camera": {
+    "center": [
+     37.6,
+     55.4
+    ],
+    "span": 13,
+    "pitch": 46,
+    "yaw": -6,
+    "cut": true
+   },
+   "date": "1991-08-19",
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/ussr-1991-v3/art/bg-moscow.jpg",
+     "focus": "50% 4%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.2,
+     "atWord": "In"
+    },
+    {
+     "type": "declare",
+     "id": "GEO",
+     "noLabel": true,
+     "color": "#E8E1CF",
+     "quiet": true,
+     "count": true,
+     "atWord": "In"
+    },
+    {
+     "type": "chapter",
+     "text": "the August coup",
+     "atWord": "August,"
+    },
+    {
+     "type": "marker",
+     "text": "Moscow",
+     "at": [
+      37.62,
+      55.75
+     ],
+     "atWord": "Moscow.",
+     "hold": 3
+    },
+    {
+     "type": "callout",
+     "text": "3 DAYS",
+     "sub": "19 → 21 August 1991",
+     "size": 60,
+     "y": 1010,
+     "atWord": "coup",
+     "hold": 1.8,
+     "stamp": "FAILED",
+     "stampWord": "collapses"
+    }
+   ]
+  },
+  {
+   "id": "eight",
+   "say": "And the map breaks. Estonia. Latvia. Ukraine. Belarus. Moldova. Azerbaijan. Kyrgyzstan. Uzbekistan. Eight declarations in twelve days.",
+   "camera": {
+    "center": [
+     46,
+     53
+    ],
+    "span": 46,
+    "pitch": 52,
+    "yaw": 4,
+    "cut": true
+   },
+   "date": "1991-08-31",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "12 days in August",
+     "atWord": "map"
+    },
+    {
+     "type": "declare",
+     "id": "EST",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": false,
+     "count": true,
+     "atWord": "Estonia."
+    },
+    {
+     "type": "label",
+     "text": "Estonia",
+     "at": [
+      25.6,
+      58.75
+     ],
+     "atWord": "Estonia.",
+     "hold": 0.9,
+     "plate": true
+    },
+    {
+     "type": "declare",
+     "id": "LVA",
+     "noLabel": true,
+     "color": "#B9475F",
+     "quiet": false,
+     "count": true,
+     "atWord": "Latvia."
+    },
+    {
+     "type": "label",
+     "text": "Latvia",
+     "at": [
+      25.4,
+      56.85
+     ],
+     "atWord": "Latvia.",
+     "hold": 0.9,
+     "plate": true
+    },
+    {
+     "type": "declare",
+     "id": "UKR",
+     "noLabel": true,
+     "color": "#F2C14E",
+     "quiet": false,
+     "count": true,
+     "atWord": "Ukraine."
+    },
+    {
+     "type": "label",
+     "text": "Ukraine",
+     "at": [
+      31.5,
+      49
+     ],
+     "atWord": "Ukraine.",
+     "hold": 0.9,
+     "plate": true
+    },
+    {
+     "type": "declare",
+     "id": "BLR",
+     "noLabel": true,
+     "color": "#7FC86B",
+     "quiet": false,
+     "count": true,
+     "atWord": "Belarus."
+    },
+    {
+     "type": "label",
+     "text": "Belarus",
+     "at": [
+      28,
+      53.6
+     ],
+     "atWord": "Belarus.",
+     "hold": 0.9,
+     "plate": true
+    },
+    {
+     "type": "declare",
+     "id": "MDA",
+     "noLabel": true,
+     "color": "#F28482",
+     "quiet": false,
+     "count": true,
+     "atWord": "Moldova."
+    },
+    {
+     "type": "label",
+     "text": "Moldova",
+     "at": [
+      28.5,
+      47.3
+     ],
+     "atWord": "Moldova.",
+     "hold": 0.9,
+     "plate": true
+    },
+    {
+     "type": "declare",
+     "id": "AZE",
+     "noLabel": true,
+     "color": "#4FB6A8",
+     "quiet": false,
+     "count": true,
+     "atWord": "Azerbaijan."
+    },
+    {
+     "type": "label",
+     "text": "Azerbaijan",
+     "at": [
+      47.8,
+      40.35
+     ],
+     "atWord": "Azerbaijan.",
+     "hold": 0.9,
+     "plate": true
+    },
+    {
+     "type": "declare",
+     "id": "KGZ",
+     "noLabel": true,
+     "color": "#E0565B",
+     "quiet": false,
+     "count": true,
+     "atWord": "Kyrgyzstan."
+    },
+    {
+     "type": "label",
+     "text": "Kyrgyzstan",
+     "at": [
+      74.6,
+      41.5
+     ],
+     "atWord": "Kyrgyzstan.",
+     "hold": 0.9,
+     "plate": true
+    },
+    {
+     "type": "declare",
+     "id": "UZB",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": false,
+     "count": true,
+     "atWord": "Uzbekistan."
+    },
+    {
+     "type": "label",
+     "text": "Uzbekistan",
+     "at": [
+      63.8,
+      41.6
+     ],
+     "atWord": "Uzbekistan.",
+     "hold": 0.9,
+     "plate": true
+    },
+    {
+     "type": "callout",
+     "text": "8 IN 12 DAYS",
+     "sub": "20 → 31 August 1991",
+     "size": 60,
+     "y": 1010,
+     "atWord": "Eight",
+     "hold": 1.5
+    }
+   ]
+  },
+  {
+   "id": "vote",
+   "say": "December first, Ukraine votes. Over ninety percent say yes to independence.",
+   "camera": {
+    "center": [
+     31.5,
+     50
+    ],
+    "span": 18,
+    "pitch": 48,
+    "yaw": -6,
+    "cut": true
+   },
+   "date": "1991-12-01",
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/ussr-1991-v3/art/bg-blocks.jpg",
+     "focus": "50% 4%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.2,
+     "atWord": "December"
+    },
+    {
+     "type": "declare",
+     "id": "TJK",
+     "noLabel": true,
+     "color": "#8E6BD8",
+     "quiet": true,
+     "count": true,
+     "atWord": "December"
+    },
+    {
+     "type": "declare",
+     "id": "ARM",
+     "noLabel": true,
+     "color": "#F2994A",
+     "quiet": true,
+     "count": true,
+     "atWord": "December"
+    },
+    {
+     "type": "declare",
+     "id": "TKM",
+     "noLabel": true,
+     "color": "#7FC86B",
+     "quiet": true,
+     "count": true,
+     "atWord": "December"
+    },
+    {
+     "type": "chapter",
+     "text": "the referendum",
+     "atWord": "Ukraine"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "UKR"
+     ],
+     "atWord": "votes."
+    },
+    {
+     "type": "callout",
+     "text": "OVER 90% YES",
+     "sub": "Ukraine · 1 December 1991 · 84% turnout",
+     "size": 60,
+     "y": 1010,
+     "atWord": "ninety",
+     "hold": 1.8
+    }
+   ]
+  },
+  {
+   "id": "forest",
+   "say": "A week later, in a forest in Belarus, three leaders sign a paper. The Soviet Union, it says, no longer exists.",
+   "camera": {
+    "center": [
+     25.6,
+     52.9
+    ],
+    "span": 10,
+    "pitch": 46,
+    "yaw": 8
+   },
+   "date": "1991-12-08",
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/ussr-1991-v3/art/bg-border.jpg",
+     "focus": "50% 30%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.2,
+     "atWord": "A"
+    },
+    {
+     "type": "chapter",
+     "text": "three signatures",
+     "atWord": "forest"
+    },
+    {
+     "type": "marker",
+     "text": "Belovezha forest",
+     "at": [
+      23.95,
+      52.57
+     ],
+     "atWord": "forest",
+     "hold": 3.4
+    },
+    {
+     "type": "callout",
+     "text": "RUSSIA · UKRAINE · BELARUS",
+     "sub": "the leaders who signed · 8 December 1991",
+     "size": 60,
+     "y": 1010,
+     "atWord": "three",
+     "hold": 1.8
+    }
+   ]
+  },
+  {
+   "id": "flag",
+   "say": "December twenty-fifth, Gorbachev resigns. The red flag comes down.",
+   "camera": {
+    "center": [
+     62,
+     54
+    ],
+    "span": 62,
+    "pitch": 54,
+    "yaw": -5,
+    "cut": true
+   },
+   "date": "1991-12-25",
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/ussr-1991-v3/art/bg-moscow.jpg",
+     "focus": "50% 4%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.2,
+     "atWord": "December"
+    },
+    {
+     "type": "declare",
+     "id": "KAZ",
+     "noLabel": true,
+     "color": "#45B7D9",
+     "quiet": true,
+     "count": true,
+     "atWord": "December"
+    },
+    {
+     "type": "declare",
+     "id": "RUS",
+     "noLabel": true,
+     "color": "#8D93A6",
+     "quiet": false,
+     "count": true,
+     "atWord": "flag"
+    },
+    {
+     "type": "chapter",
+     "text": "the last day",
+     "atWord": "December"
+    },
+    {
+     "type": "marker",
+     "text": "Moscow",
+     "at": [
+      37.62,
+      55.75
+     ],
+     "atWord": "Gorbachev",
+     "hold": 2.2
+    }
+   ]
+  },
+  {
+   "id": "border",
+   "say": "Those internal lines are now international borders.",
+   "camera": {
+    "center": [
+     46,
+     54
+    ],
+    "span": 44,
+    "pitch": 52,
+    "yaw": 5
+   },
+   "date": "1992",
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/ussr-1991-v3/art/bg-border.jpg",
+     "focus": "50% 30%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.2,
+     "atWord": "Those"
+    },
+    {
+     "type": "chapter",
+     "text": "real borders",
+     "atWord": "lines"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "UKR",
+      "BLR",
+      "MDA",
+      "LTU",
+      "LVA",
+      "EST",
+      "GEO",
+      "ARM",
+      "AZE",
+      "KAZ",
+      "UZB",
+      "TKM",
+      "KGZ",
+      "TJK"
+     ],
+     "atWord": "borders."
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "say": "Eleven million Russians are now in Ukraine. Six million, in Kazakhstan. In Latvia, one person in three.",
+   "camera": {
+    "center": [
+     46,
+     54
+    ],
+    "span": 44,
+    "pitch": 52,
+    "yaw": -4
+   },
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "Russians outside Russia",
+     "atWord": "Russians"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "UKR"
+     ],
+     "atWord": "Ukraine."
+    },
+    {
+     "type": "label",
+     "text": "11 million",
+     "at": [
+      31.5,
+      49
+     ],
+     "atWord": "Eleven",
+     "hold": 5.5,
+     "plate": true
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "KAZ"
+     ],
+     "atWord": "Kazakhstan."
+    },
+    {
+     "type": "label",
+     "text": "6 million",
+     "at": [
+      67,
+      48.2
+     ],
+     "atWord": "Six",
+     "hold": 4,
+     "plate": true
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "LVA"
+     ],
+     "atWord": "Latvia,"
+    },
+    {
+     "type": "label",
+     "text": "1 in 3",
+     "at": [
+      25.4,
+      56.85
+     ],
+     "atWord": "Latvia,",
+     "hold": 2.2,
+     "plate": true
+    },
+    {
+     "type": "callout",
+     "text": "1989 CENSUS",
+     "sub": "by declared ethnicity · rounded",
+     "size": 44,
+     "y": 1010,
+     "atWord": "Eleven",
+     "hold": 1.6
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "say": "It cuts both ways. Over four million Ukrainians are now in Russia.",
+   "camera": {
+    "center": [
+     52,
+     58
+    ],
+    "span": 44,
+    "pitch": 52,
+    "yaw": 4
+   },
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "both ways",
+     "atWord": "both"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "RUS"
+     ],
+     "atWord": "Russia."
+    },
+    {
+     "type": "label",
+     "text": "4 million Ukrainians",
+     "at": [
+      54,
+      58
+     ],
+     "atWord": "four",
+     "hold": 2.4,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "say": "The borders moved. The people didn't. That's how",
+   "camera": {
+    "center": [
+     54,
+     55
+    ],
+    "span": 66,
+    "pitch": 54
+   },
+   "hideDate": true,
+   "hideTimeline": true,
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/ussr-1991-v3/art/bg-blocks.jpg",
+     "focus": "50% 4%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.2,
+     "atWord": "The"
+    },
+    {
+     "type": "declare",
+     "id": "RUS",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "UKR",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "BLR",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "MDA",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "LTU",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "LVA",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "EST",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "GEO",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "ARM",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "AZE",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "KAZ",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "UZB",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "TKM",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "KGZ",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "declare",
+     "id": "TJK",
+     "noLabel": true,
+     "color": "#C9483F",
+     "quiet": true,
+     "count": false,
+     "atWord": "That's"
+    },
+    {
+     "type": "bigNumber",
+     "value": 25,
+     "suffix": " million",
+     "label": "ethnic Russians outside Russia · 1989 census",
+     "y": 1000,
+     "atWord": "That's",
+     "hold": 3,
+     "dur": 0.3
+    }
+   ]
+  }
+ ]
+}

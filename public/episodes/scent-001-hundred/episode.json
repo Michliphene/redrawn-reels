@@ -1,0 +1,142 @@
+{
+ "id": "scent-001-hundred",
+ "seriesId": "scent",
+ "series": "SILLAGE",
+ "episode": 1,
+ "da": 2,
+ "composition": "Episode",
+ "title": "Your $100 perfume, $2 of perfume",
+ "whisper": "where the other $98 go",
+ "data": "data/scent-001-bottle.geojson",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "respell": {},
+  "kokoro_fallback": {
+   "voice": "am_michael",
+   "speed": 1.12
+  },
+  "maxPause": 0.28
+ },
+ "timeline": {
+  "from": "2018-01-01",
+  "to": "2026-01-01"
+ },
+ "counter": false,
+ "legend": false,
+ "renderedWith": "raea/sillage-001-hundred on raea/sillage-kit",
+ "keywords": [],
+ "palette": {
+  "start": "#5A3646",
+  "startStroke": "#8A5A6E",
+  "ids": {
+   "FRA": "#EADBB0",
+   "BGR": "#E68FA8",
+   "TUR": "#E68FA8",
+   "HTI": "#93A86C",
+   "MDG": "#C29A6B",
+   "IDN": "#8C6444"
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Take a {$100|hundred-dollar} perfume. The liquid costs about {$2.|two dollars.}",
+   "actions": []
+  },
+  {
+   "id": "who",
+   "say": "That's the estimate a former department store CEO gave in {2012.|twenty twelve.}",
+   "actions": []
+  },
+  {
+   "id": "where",
+   "say": "So where do the other {$98|ninety-eight dollars} go?",
+   "actions": []
+  },
+  {
+   "id": "bottle",
+   "say": "Six for the glass bottle. That's three times the perfume.",
+   "actions": []
+  },
+  {
+   "id": "box",
+   "say": "Four for the box and the displays.",
+   "actions": []
+  },
+  {
+   "id": "ads",
+   "say": "Eight for the ads. Six for the person who sells it to you. Four for the famous name on it.",
+   "actions": []
+  },
+  {
+   "id": "want",
+   "say": "That's eighteen dollars, just to make you want it.",
+   "actions": []
+  },
+  {
+   "id": "maker",
+   "say": "Thirty for the company that makes it.",
+   "actions": []
+  },
+  {
+   "id": "store",
+   "say": "And forty for the store. Twenty times the perfume.",
+   "actions": []
+  },
+  {
+   "id": "sum",
+   "say": "Add it all up. {$98,|Ninety-eight dollars,} and you still haven't paid for the smell.",
+   "actions": []
+  },
+  {
+   "id": "alcohol",
+   "say": "Now, those two dollars. In an eau de parfum, the scent is about fifteen to twenty percent. The rest is mostly alcohol.",
+   "actions": []
+  },
+  {
+   "id": "jasmine",
+   "say": "And some scents are hard to get. One kilo of jasmine oil takes about a ton of flowers.",
+   "actions": []
+  },
+  {
+   "id": "animals",
+   "say": "Others once came from a whale. A deer. A beaver.",
+   "actions": []
+  },
+  {
+   "id": "lab",
+   "say": "Today, almost all of those are made in a lab.",
+   "actions": []
+  },
+  {
+   "id": "vary",
+   "say": "Brands don't publish this split, and other estimates vary.",
+   "actions": []
+  },
+  {
+   "id": "you",
+   "say": "So what are you really buying? A bottle, an ad, a store. And a little perfume.",
+   "actions": []
+  },
+  {
+   "id": "worth",
+   "say": "That doesn't make it a scam. A scent you love can be worth far more than its liquid.",
+   "actions": []
+  },
+  {
+   "id": "loop",
+   "say": "Now look at yours, and do the math again.",
+   "actions": []
+  }
+ ]
+}

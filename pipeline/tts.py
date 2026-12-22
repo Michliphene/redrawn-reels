@@ -85,7 +85,7 @@ def elevenlabs(ep, ep_dir):
     cache = os.path.join(ep_dir, f".el_{key}.json")
     if not os.path.exists(cache):
         req = urllib.request.Request(
-            f"https://api.elevenlabs.io/v1/text-to-speech/{v['voice_id']}/with-timestamps?output_format=mp3_44100_192",
+            f"https://api.elevenlabs.io/v1/text-to-speech/{v['voice_id']}/with-timestamps?output_format={os.environ.get('ELEVENLABS_FORMAT', 'mp3_44100_128')}",
             data=json.dumps(body).encode(), headers={"Content-Type": "application/json",
                      # local machine: ELEVENLABS_API_KEY; cloud: the proxy injects the real key over this placeholder
                      "xi-api-key": os.environ.get("ELEVENLABS_API_KEY") or "proxy-injected"})

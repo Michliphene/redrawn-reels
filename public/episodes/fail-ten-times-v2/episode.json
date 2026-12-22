@@ -1,0 +1,338 @@
+{
+ "id": "fail-ten-times-v2",
+ "composition": "Doodle",
+ "seriesId": "ungraded",
+ "series": "UNGRADED",
+ "da": 2,
+ "episode": 1,
+ "title": "5,126 failures vs. one A+",
+ "whisper": "Who learned more?",
+ "source": "Sinha & Kapur, 2021 · Dyson: his account, 2007",
+ "sourceFrom": "study",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "respell": {},
+  "kokoro_fallback": {
+   "voice": "am_michael",
+   "speed": 1.12
+  },
+  "maxPause": 0.28
+ },
+ "keywords": [
+  "five",
+  "thousand",
+  "learned",
+  "mistake",
+  "grade.",
+  "flip.",
+  "first.",
+  "first",
+  "understood",
+  "lesson",
+  "works.",
+  "failures.",
+  "why.",
+  "perfect",
+  "catch."
+ ],
+ "scenes": {
+  "open": {
+   "type": "duel",
+   "side": "front",
+   "slot": 0,
+   "leftLabel": "5,126 failures",
+   "leftLit": "asked why",
+   "rightLabel": "one A+",
+   "rightDim": "never had to",
+   "bubble": "?"
+  },
+  "school": {
+   "type": "class",
+   "side": "front",
+   "slot": 1,
+   "grades": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "F"
+   ]
+  },
+  "study": {
+   "type": "study",
+   "side": "back",
+   "slot": 0,
+   "callout": [
+    330,
+    830
+   ]
+  },
+  "bin": {
+   "type": "bin",
+   "side": "back",
+   "slot": 1,
+   "ignoreLabel": "not counted"
+  },
+  "pile": {
+   "type": "pile",
+   "side": "back",
+   "slot": 2,
+   "callout": [
+    500,
+    420
+   ]
+  },
+  "end": {
+   "type": "duel",
+   "side": "back",
+   "slot": 3,
+   "callout": [
+    64,
+    430
+   ],
+   "leftLabel": "5,126 failures",
+   "leftLit": "asked why",
+   "rightLabel": "one A+",
+   "rightDim": "never had to",
+   "bubble": "?"
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "scene": "open",
+   "say": "This guy failed over five thousand times. This one got an {A+.|A plus.}",
+   "actions": [
+    {
+     "type": "shine",
+     "side": "right",
+     "atWord": "A+."
+    }
+   ]
+  },
+  {
+   "id": "whoq",
+   "say": "Who learned more?",
+   "actions": []
+  },
+  {
+   "id": "grade",
+   "scene": "school",
+   "kicker": "School rules",
+   "say": "At school, the answer looks easy. Every mistake costs you a grade.",
+   "actions": [
+    {
+     "type": "mark",
+     "atWord": "easy."
+    },
+    {
+     "type": "mark",
+     "atWord": "mistake"
+    },
+    {
+     "type": "mark",
+     "atWord": "costs"
+    },
+    {
+     "type": "mark",
+     "atWord": "grade."
+    }
+   ]
+  },
+  {
+   "id": "wrong",
+   "say": "So you learn one thing: don't get it wrong. Play it safe. Pick the easy question.",
+   "actions": []
+  },
+  {
+   "id": "flip",
+   "kicker": "The research",
+   "say": "But look at the research, and the rules flip.",
+   "actions": [
+    {
+     "type": "flip",
+     "atWord": "flip."
+    }
+   ]
+  },
+  {
+   "id": "groups",
+   "scene": "study",
+   "kicker": "The research",
+   "say": "Take two groups, and one new problem.",
+   "actions": [
+    {
+     "type": "problem",
+     "atWord": "one"
+    }
+   ]
+  },
+  {
+   "id": "one",
+   "say": "Group one gets the lesson first.",
+   "actions": [
+    {
+     "type": "lesson",
+     "side": "left",
+     "atWord": "lesson"
+    }
+   ]
+  },
+  {
+   "id": "two",
+   "say": "Group two has to try first. Most of them get it wrong.",
+   "actions": [
+    {
+     "type": "try",
+     "side": "right",
+     "atWord": "try"
+    },
+    {
+     "type": "try",
+     "side": "right",
+     "atWord": "Most"
+    },
+    {
+     "type": "try",
+     "side": "right",
+     "atWord": "wrong."
+    }
+   ]
+  },
+  {
+   "id": "then",
+   "say": "Only then do they get the lesson.",
+   "actions": [
+    {
+     "type": "lesson",
+     "side": "right",
+     "atWord": "lesson."
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "kicker": "53 studies",
+   "say": "Across {53|fifty-three} studies, mostly in science and math, the ones who struggled first understood more, on average.",
+   "actions": [
+    {
+     "type": "result",
+     "atWord": "understood"
+    }
+   ]
+  },
+  {
+   "id": "catch",
+   "kicker": "The catch",
+   "say": "But here's the catch. The mistake wasn't enough. The lesson came right after it.",
+   "actions": [
+    {
+     "type": "callout",
+     "text": "mistake, then lesson",
+     "hold": 2.2,
+     "atWord": "lesson"
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "scene": "bin",
+   "kicker": "Outside school",
+   "say": "And outside school, nobody counts your mistakes. They count what finally works.",
+   "actions": [
+    {
+     "type": "ignore",
+     "atWord": "nobody"
+    },
+    {
+     "type": "fly",
+     "atWord": "They"
+    }
+   ]
+  },
+  {
+   "id": "dyson",
+   "scene": "pile",
+   "kicker": "A real one",
+   "say": "Remember the first guy? James Dyson says he built {5,126|five thousand, one hundred and twenty-six} failed prototypes of a vacuum before one worked.",
+   "actions": [
+    {
+     "type": "walk",
+     "to": 0.55,
+     "dur": 6.2,
+     "atWord": "James"
+    },
+    {
+     "type": "count",
+     "value": 5126,
+     "dur": 2.0,
+     "atWord": "5,126"
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "say": "If he stops halfway, they're just failures.",
+   "actions": [
+    {
+     "type": "halt",
+     "atWord": "stops"
+    }
+   ]
+  },
+  {
+   "id": "keep",
+   "say": "But he learns from each one, changes something, and tries again. Thousands of times.",
+   "actions": [
+    {
+     "type": "walk",
+     "to": 1,
+     "dur": 2.4,
+     "atWord": "changes"
+    }
+   ]
+  },
+  {
+   "id": "who",
+   "scene": "end",
+   "kicker": "So, who learned more?",
+   "say": "So, who learned more? The one who got it wrong, and then asked why.",
+   "actions": [
+    {
+     "type": "light",
+     "side": "left",
+     "atWord": "wrong,"
+    },
+    {
+     "type": "light",
+     "side": "right",
+     "dim": true,
+     "atWord": "why."
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "say": "Next time you see a perfect score, remember:",
+   "actions": [
+    {
+     "type": "callout",
+     "text": "wrong + why = learned",
+     "hold": 1.2,
+     "atWord": "perfect"
+    }
+   ],
+   "kicker": ""
+  }
+ ]
+}

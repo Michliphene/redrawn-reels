@@ -1,0 +1,639 @@
+{
+ "id": "scent-001-hundred",
+ "number": 1,
+ "juice": "#FFD36B",
+ "juiceGlow": 0.6,
+ "petal": "#E9CF73",
+ "keywords": [
+  "$100",
+  "$2",
+  "2012",
+  "$98",
+  "three",
+  "Thirty",
+  "forty",
+  "Twenty",
+  "fifteen",
+  "twenty",
+  "alcohol",
+  "ton",
+  "whale",
+  "deer",
+  "beaver",
+  "lab",
+  "vary",
+  "little"
+ ],
+ "checks": {
+  "currency": "USD",
+  "sourcesVary": [
+   "hook",
+   "vary"
+  ],
+  "calcs": [
+   {
+    "what": "bottle vs perfume",
+    "expr": "6/2",
+    "shown": "3"
+   },
+   {
+    "what": "store vs perfume",
+    "expr": "40/2",
+    "shown": "20"
+   },
+   {
+    "what": "the rest",
+    "expr": "6+4+8+6+4+30+40",
+    "shown": "98"
+   },
+   {
+    "what": "ads, sales, name",
+    "expr": "8+6+4",
+    "shown": "18"
+   }
+  ]
+ },
+ "flacon": {
+  "level": [
+   [
+    "start",
+    0.88
+   ]
+  ],
+  "layers": [
+   {
+    "color": "#FFD36B",
+    "glow": 1.0,
+    "level": [
+     [
+      "start",
+      0.88
+     ],
+     [
+      "start+0.15",
+      0.0176,
+      3.0
+     ],
+     [
+      "loop:yours,",
+      0.88,
+      1.6
+     ]
+    ]
+   },
+   {
+    "color": "#8FC7D9",
+    "glow": 0.45,
+    "level": [
+     [
+      "start",
+      0
+     ],
+     [
+      "bottle:Six",
+      0.0528,
+      1.0
+     ],
+     [
+      "loop:yours,",
+      0,
+      1.6
+     ]
+    ]
+   },
+   {
+    "color": "#C9A27A",
+    "glow": 0.45,
+    "level": [
+     [
+      "start",
+      0
+     ],
+     [
+      "box:Four",
+      0.0352,
+      1.0
+     ],
+     [
+      "loop:yours,",
+      0,
+      1.6
+     ]
+    ]
+   },
+   {
+    "color": "#E68FA8",
+    "glow": 0.45,
+    "level": [
+     [
+      "start",
+      0
+     ],
+     [
+      "ads:Eight",
+      0.1584,
+      5.0
+     ],
+     [
+      "loop:yours,",
+      0,
+      1.6
+     ]
+    ]
+   },
+   {
+    "color": "#8E6BB8",
+    "glow": 0.45,
+    "level": [
+     [
+      "start",
+      0
+     ],
+     [
+      "maker:Thirty",
+      0.264,
+      1.0
+     ],
+     [
+      "loop:yours,",
+      0,
+      1.6
+     ]
+    ]
+   },
+   {
+    "color": "#B5483F",
+    "glow": 0.45,
+    "level": [
+     [
+      "start",
+      0
+     ],
+     [
+      "store:forty",
+      0.352,
+      1.0
+     ],
+     [
+      "loop:yours,",
+      0,
+      1.6
+     ]
+    ]
+   }
+  ],
+  "petals": [],
+  "sweeps": [
+   "hook:$2.",
+   "bottle:Six",
+   "ads:Eight",
+   "maker:Thirty",
+   "store:forty",
+   "loop:yours,"
+  ]
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "hero",
+   "text": [
+    {
+     "t": "title",
+     "v": "$100\nperfume",
+     "gold": "$100"
+    },
+    {
+     "t": "stat",
+     "v": "$2",
+     "at": "hook:$2."
+    },
+    {
+     "t": "label",
+     "v": "of liquid inside",
+     "at": "hook:$2."
+    },
+    {
+     "t": "badge",
+     "v": "sources vary",
+     "at": "hook:$2."
+    }
+   ],
+   "textFrom": "start-1"
+  },
+  {
+   "id": "who",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_counter.jpg",
+   "text": [
+    {
+     "t": "stat",
+     "v": "2012",
+     "at": "who:2012."
+    },
+    {
+     "t": "label",
+     "v": "former department store CEO",
+     "at": "who:former"
+    },
+    {
+     "t": "whisper",
+     "v": "speaking anonymously",
+     "at": "who:CEO"
+    }
+   ]
+  },
+  {
+   "id": "where",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "pushIn",
+   "text": [
+    {
+     "t": "title",
+     "v": "Where do\nthe $98 go?",
+     "gold": "$98"
+    }
+   ]
+  },
+  {
+   "id": "bottle",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "low",
+   "text": [
+    {
+     "t": "stat",
+     "v": "$6"
+    },
+    {
+     "t": "label",
+     "v": "the glass bottle",
+     "at": "bottle:glass"
+    },
+    {
+     "t": "whisper",
+     "v": "3× the perfume",
+     "at": "bottle:three"
+    },
+    {
+     "t": "badge",
+     "v": "our calculation",
+     "at": "bottle:three"
+    }
+   ]
+  },
+  {
+   "id": "box",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "low",
+   "text": [
+    {
+     "t": "stat",
+     "v": "$4"
+    },
+    {
+     "t": "label",
+     "v": "the box and the displays",
+     "at": "box:box"
+    }
+   ]
+  },
+  {
+   "id": "ads",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "orbit",
+   "text": [
+    {
+     "t": "stat",
+     "v": "$18",
+     "at": "ads:Eight"
+    },
+    {
+     "t": "label",
+     "v": "$8 ads",
+     "at": "ads:ads."
+    },
+    {
+     "t": "label",
+     "v": "$6 sales commission",
+     "at": "ads:Six"
+    },
+    {
+     "t": "label",
+     "v": "$4 famous name",
+     "at": "ads:Four"
+    }
+   ]
+  },
+  {
+   "id": "maker",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "crane",
+   "text": [
+    {
+     "t": "stat",
+     "v": "$30",
+     "at": "maker:Thirty"
+    },
+    {
+     "t": "label",
+     "v": "the maker · costs and profit",
+     "at": "maker:company"
+    }
+   ]
+  },
+  {
+   "id": "store",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "wide",
+   "text": [
+    {
+     "t": "stat",
+     "v": "$40",
+     "at": "store:forty"
+    },
+    {
+     "t": "label",
+     "v": "the store · costs and profit",
+     "at": "store:store."
+    },
+    {
+     "t": "whisper",
+     "v": "20× the perfume",
+     "at": "store:Twenty"
+    },
+    {
+     "t": "badge",
+     "v": "our calculation",
+     "at": "store:Twenty"
+    }
+   ]
+  },
+  {
+   "id": "sum",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "orbit",
+   "text": [
+    {
+     "t": "stat",
+     "v": "$98",
+     "at": "sum:$98,"
+    },
+    {
+     "t": "label",
+     "v": "everything but the liquid",
+     "at": "sum:still"
+    }
+   ]
+  },
+  {
+   "id": "alcohol",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_mist.jpg",
+   "text": [
+    {
+     "t": "title",
+     "v": "Mostly\nalcohol",
+     "gold": "alcohol"
+    },
+    {
+     "t": "stat",
+     "v": "15–20%",
+     "at": "alcohol:fifteen"
+    },
+    {
+     "t": "label",
+     "v": "scent · eau de parfum",
+     "at": "alcohol:fifteen"
+    }
+   ]
+  },
+  {
+   "id": "jasmine",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_jasmine.jpg",
+   "text": [
+    {
+     "t": "title",
+     "v": "1 ton\nof flowers",
+     "gold": "1 ton"
+    },
+    {
+     "t": "label",
+     "v": "for about 1 kilo of jasmine oil",
+     "at": "jasmine:One"
+    }
+   ]
+  },
+  {
+   "id": "whale",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_whale.jpg",
+   "text": [
+    {
+     "t": "title",
+     "v": "A whale",
+     "gold": "whale"
+    },
+    {
+     "t": "label",
+     "v": "ambergris",
+     "at": "animals:whale."
+    }
+   ],
+   "at": "animals"
+  },
+  {
+   "id": "deer",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_deer.jpg",
+   "text": [
+    {
+     "t": "title",
+     "v": "A deer",
+     "gold": "deer"
+    },
+    {
+     "t": "label",
+     "v": "musk"
+    }
+   ],
+   "at": "animals:A#1"
+  },
+  {
+   "id": "beaver",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_beaver.jpg",
+   "text": [
+    {
+     "t": "title",
+     "v": "A beaver",
+     "gold": "beaver"
+    },
+    {
+     "t": "label",
+     "v": "castoreum"
+    }
+   ],
+   "at": "animals:A#2"
+  },
+  {
+   "id": "lab",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_lab.jpg",
+   "text": [
+    {
+     "t": "title",
+     "v": "Now made\nin a lab",
+     "gold": "in a lab"
+    },
+    {
+     "t": "label",
+     "v": "almost all animal notes",
+     "at": "lab:almost"
+    }
+   ]
+  },
+  {
+   "id": "vary",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "macroCap",
+   "text": [
+    {
+     "t": "title",
+     "v": "The secret\nsplit",
+     "gold": "secret"
+    },
+    {
+     "t": "badge",
+     "v": "estimates vary",
+     "at": "vary:estimates"
+    }
+   ]
+  },
+  {
+   "id": "you",
+   "petals": false,
+   "kind": "plate",
+   "img": "s_nightstand.jpg",
+   "text": [
+    {
+     "t": "title",
+     "v": "What are\nyou buying?",
+     "gold": "buying?"
+    },
+    {
+     "t": "whisper",
+     "v": "a bottle · an ad · a store",
+     "at": "you:bottle,"
+    },
+    {
+     "t": "label",
+     "v": "and a little perfume",
+     "at": "you:little"
+    }
+   ]
+  },
+  {
+   "id": "worth",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "macroLabel",
+   "text": [
+    {
+     "t": "title",
+     "v": "Not a scam",
+     "gold": "Not"
+    },
+    {
+     "t": "whisper",
+     "v": "just not what you think\nyou pay for",
+     "at": "worth:scent"
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "petals": false,
+   "kind": "flacon",
+   "camera": "return",
+   "returnFrom": "macroLabel",
+   "textFrom": "end-0.8",
+   "text": [
+    {
+     "t": "title",
+     "v": "$100\nperfume",
+     "gold": "$100"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   "hook:$2.",
+   "stamp",
+   0.34
+  ],
+  [
+   "bottle:Six",
+   "pop",
+   0.3
+  ],
+  [
+   "box:Four",
+   "pop",
+   0.3
+  ],
+  [
+   "ads:Eight",
+   "pop",
+   0.3
+  ],
+  [
+   "ads:Six",
+   "pop",
+   0.26
+  ],
+  [
+   "ads:Four",
+   "pop",
+   0.26
+  ],
+  [
+   "maker:Thirty",
+   "pop",
+   0.34
+  ],
+  [
+   "store:forty",
+   "boom",
+   0.3
+  ],
+  [
+   "jasmine:ton",
+   "stamp",
+   0.26
+  ]
+ ],
+ "look": {
+  "tone": "aces",
+  "env": 0.38,
+  "ambient": 6,
+  "exposure": 0.52
+ }
+}

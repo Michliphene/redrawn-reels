@@ -1,0 +1,1037 @@
+{
+ "duration": 74.274,
+ "engine": "elevenlabs",
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.25,
+   "end": 4.047,
+   "words": [
+    {
+     "w": "25",
+     "start": 0.25,
+     "end": 0.807
+    },
+    {
+     "w": "million",
+     "start": 0.854,
+     "end": 1.098
+    },
+    {
+     "w": "Russians",
+     "start": 1.144,
+     "end": 1.515
+    },
+    {
+     "w": "end",
+     "start": 1.562,
+     "end": 1.655
+    },
+    {
+     "w": "up",
+     "start": 1.701,
+     "end": 1.771
+    },
+    {
+     "w": "abroad.",
+     "start": 1.817,
+     "end": 2.293
+    },
+    {
+     "w": "Without",
+     "start": 2.573,
+     "end": 2.909
+    },
+    {
+     "w": "taking",
+     "start": 2.956,
+     "end": 3.211
+    },
+    {
+     "w": "a",
+     "start": 3.258,
+     "end": 3.281
+    },
+    {
+     "w": "single",
+     "start": 3.362,
+     "end": 3.641
+    },
+    {
+     "w": "step.",
+     "start": 3.664,
+     "end": 4.047
+    }
+   ]
+  },
+  {
+   "id": "country",
+   "start": 4.327,
+   "end": 8.867,
+   "words": [
+    {
+     "w": "This",
+     "start": 4.327,
+     "end": 4.501
+    },
+    {
+     "w": "is",
+     "start": 4.548,
+     "end": 4.629
+    },
+    {
+     "w": "the",
+     "start": 4.676,
+     "end": 4.745
+    },
+    {
+     "w": "Soviet",
+     "start": 4.815,
+     "end": 5.21
+    },
+    {
+     "w": "Union",
+     "start": 5.279,
+     "end": 5.546
+    },
+    {
+     "w": "in",
+     "start": 5.616,
+     "end": 5.709
+    },
+    {
+     "w": "1990.",
+     "start": 5.755,
+     "end": 6.626
+    },
+    {
+     "w": "One",
+     "start": 6.87,
+     "end": 7.09
+    },
+    {
+     "w": "country,",
+     "start": 7.137,
+     "end": 7.671
+    },
+    {
+     "w": "fifteen",
+     "start": 7.857,
+     "end": 8.205
+    },
+    {
+     "w": "republics.",
+     "start": 8.263,
+     "end": 8.867
+    }
+   ]
+  },
+  {
+   "id": "lines",
+   "start": 9.147,
+   "end": 11.376,
+   "words": [
+    {
+     "w": "Millions",
+     "start": 9.147,
+     "end": 9.518
+    },
+    {
+     "w": "of",
+     "start": 9.565,
+     "end": 9.623
+    },
+    {
+     "w": "Russians",
+     "start": 9.681,
+     "end": 10.041
+    },
+    {
+     "w": "live",
+     "start": 10.11,
+     "end": 10.273
+    },
+    {
+     "w": "outside",
+     "start": 10.308,
+     "end": 10.656
+    },
+    {
+     "w": "the",
+     "start": 10.679,
+     "end": 10.749
+    },
+    {
+     "w": "Russian",
+     "start": 10.795,
+     "end": 11.074
+    },
+    {
+     "w": "one.",
+     "start": 11.12,
+     "end": 11.376
+    }
+   ]
+  },
+  {
+   "id": "inside",
+   "start": 11.656,
+   "end": 16.336,
+   "words": [
+    {
+     "w": "It",
+     "start": 11.656,
+     "end": 11.772
+    },
+    {
+     "w": "barely",
+     "start": 11.818,
+     "end": 12.085
+    },
+    {
+     "w": "matters.",
+     "start": 12.144,
+     "end": 12.666
+    },
+    {
+     "w": "The",
+     "start": 12.946,
+     "end": 13.074
+    },
+    {
+     "w": "lines",
+     "start": 13.132,
+     "end": 13.376
+    },
+    {
+     "w": "between",
+     "start": 13.422,
+     "end": 13.736
+    },
+    {
+     "w": "them",
+     "start": 13.782,
+     "end": 13.933
+    },
+    {
+     "w": "are",
+     "start": 14.003,
+     "end": 14.2
+    },
+    {
+     "w": "internal,",
+     "start": 14.235,
+     "end": 14.815
+    },
+    {
+     "w": "like",
+     "start": 15.059,
+     "end": 15.222
+    },
+    {
+     "w": "lines",
+     "start": 15.257,
+     "end": 15.465
+    },
+    {
+     "w": "between",
+     "start": 15.512,
+     "end": 15.791
+    },
+    {
+     "w": "states.",
+     "start": 15.837,
+     "end": 16.336
+    }
+   ]
+  },
+  {
+   "id": "ltu",
+   "start": 16.616,
+   "end": 20.54,
+   "words": [
+    {
+     "w": "Then,",
+     "start": 16.616,
+     "end": 16.813
+    },
+    {
+     "w": "in",
+     "start": 16.837,
+     "end": 16.895
+    },
+    {
+     "w": "March",
+     "start": 16.953,
+     "end": 17.185
+    },
+    {
+     "w": "1990,",
+     "start": 17.243,
+     "end": 18.137
+    },
+    {
+     "w": "Lithuania",
+     "start": 18.288,
+     "end": 18.822
+    },
+    {
+     "w": "declares",
+     "start": 18.868,
+     "end": 19.217
+    },
+    {
+     "w": "its",
+     "start": 19.263,
+     "end": 19.379
+    },
+    {
+     "w": "independence",
+     "start": 19.437,
+     "end": 19.994
+    },
+    {
+     "w": "restored.",
+     "start": 20.029,
+     "end": 20.54
+    }
+   ]
+  },
+  {
+   "id": "vilnius",
+   "start": 20.82,
+   "end": 28.136,
+   "words": [
+    {
+     "w": "Moscow",
+     "start": 20.82,
+     "end": 21.226
+    },
+    {
+     "w": "refuses.",
+     "start": 21.284,
+     "end": 21.911
+    },
+    {
+     "w": "In",
+     "start": 22.191,
+     "end": 22.319
+    },
+    {
+     "w": "January",
+     "start": 22.423,
+     "end": 22.934
+    },
+    {
+     "w": "1991,",
+     "start": 22.992,
+     "end": 23.979
+    },
+    {
+     "w": "Soviet",
+     "start": 24.2,
+     "end": 24.583
+    },
+    {
+     "w": "troops",
+     "start": 24.618,
+     "end": 24.873
+    },
+    {
+     "w": "storm",
+     "start": 24.908,
+     "end": 25.128
+    },
+    {
+     "w": "the",
+     "start": 25.175,
+     "end": 25.245
+    },
+    {
+     "w": "TV",
+     "start": 25.279,
+     "end": 25.465
+    },
+    {
+     "w": "tower",
+     "start": 25.57,
+     "end": 25.802
+    },
+    {
+     "w": "in",
+     "start": 25.848,
+     "end": 25.894
+    },
+    {
+     "w": "Vilnius.",
+     "start": 25.941,
+     "end": 26.463
+    },
+    {
+     "w": "Fourteen",
+     "start": 26.743,
+     "end": 27.161
+    },
+    {
+     "w": "civilians",
+     "start": 27.219,
+     "end": 27.66
+    },
+    {
+     "w": "die.",
+     "start": 27.73,
+     "end": 28.136
+    }
+   ]
+  },
+  {
+   "id": "coup",
+   "start": 28.416,
+   "end": 32.435,
+   "words": [
+    {
+     "w": "In",
+     "start": 28.416,
+     "end": 28.532
+    },
+    {
+     "w": "August,",
+     "start": 28.579,
+     "end": 28.857
+    },
+    {
+     "w": "hardliners",
+     "start": 28.88,
+     "end": 29.322
+    },
+    {
+     "w": "try",
+     "start": 29.368,
+     "end": 29.496
+    },
+    {
+     "w": "to",
+     "start": 29.542,
+     "end": 29.589
+    },
+    {
+     "w": "seize",
+     "start": 29.635,
+     "end": 29.798
+    },
+    {
+     "w": "power",
+     "start": 29.832,
+     "end": 30.018
+    },
+    {
+     "w": "in",
+     "start": 30.053,
+     "end": 30.099
+    },
+    {
+     "w": "Moscow.",
+     "start": 30.146,
+     "end": 30.657
+    },
+    {
+     "w": "The",
+     "start": 30.937,
+     "end": 31.03
+    },
+    {
+     "w": "coup",
+     "start": 31.076,
+     "end": 31.204
+    },
+    {
+     "w": "collapses",
+     "start": 31.239,
+     "end": 31.645
+    },
+    {
+     "w": "in",
+     "start": 31.692,
+     "end": 31.75
+    },
+    {
+     "w": "three",
+     "start": 31.796,
+     "end": 31.993
+    },
+    {
+     "w": "days.",
+     "start": 32.028,
+     "end": 32.435
+    }
+   ]
+  },
+  {
+   "id": "eight",
+   "start": 32.715,
+   "end": 43.44,
+   "words": [
+    {
+     "w": "And",
+     "start": 32.715,
+     "end": 32.843
+    },
+    {
+     "w": "the",
+     "start": 32.877,
+     "end": 32.947
+    },
+    {
+     "w": "map",
+     "start": 32.982,
+     "end": 33.121
+    },
+    {
+     "w": "breaks.",
+     "start": 33.168,
+     "end": 33.62
+    },
+    {
+     "w": "Estonia.",
+     "start": 33.841,
+     "end": 34.561
+    },
+    {
+     "w": "Latvia.",
+     "start": 34.781,
+     "end": 35.408
+    },
+    {
+     "w": "Ukraine.",
+     "start": 35.594,
+     "end": 36.175
+    },
+    {
+     "w": "Belarus.",
+     "start": 36.455,
+     "end": 37.117
+    },
+    {
+     "w": "Moldova.",
+     "start": 37.397,
+     "end": 38.024
+    },
+    {
+     "w": "Azerbaijan.",
+     "start": 38.304,
+     "end": 39.128
+    },
+    {
+     "w": "Kyrgyzstan.",
+     "start": 39.408,
+     "end": 40.337
+    },
+    {
+     "w": "Uzbekistan.",
+     "start": 40.617,
+     "end": 41.442
+    },
+    {
+     "w": "Eight",
+     "start": 41.722,
+     "end": 41.931
+    },
+    {
+     "w": "declarations",
+     "start": 41.977,
+     "end": 42.593
+    },
+    {
+     "w": "in",
+     "start": 42.639,
+     "end": 42.709
+    },
+    {
+     "w": "twelve",
+     "start": 42.744,
+     "end": 42.999
+    },
+    {
+     "w": "days.",
+     "start": 43.046,
+     "end": 43.44
+    }
+   ]
+  },
+  {
+   "id": "vote",
+   "start": 43.72,
+   "end": 47.564,
+   "words": [
+    {
+     "w": "December",
+     "start": 43.72,
+     "end": 44.068
+    },
+    {
+     "w": "first,",
+     "start": 44.115,
+     "end": 44.44
+    },
+    {
+     "w": "Ukraine",
+     "start": 44.498,
+     "end": 44.788
+    },
+    {
+     "w": "votes.",
+     "start": 44.823,
+     "end": 45.218
+    },
+    {
+     "w": "Over",
+     "start": 45.498,
+     "end": 45.684
+    },
+    {
+     "w": "ninety",
+     "start": 45.788,
+     "end": 46.044
+    },
+    {
+     "w": "percent",
+     "start": 46.102,
+     "end": 46.427
+    },
+    {
+     "w": "say",
+     "start": 46.473,
+     "end": 46.601
+    },
+    {
+     "w": "yes",
+     "start": 46.647,
+     "end": 46.787
+    },
+    {
+     "w": "to",
+     "start": 46.821,
+     "end": 46.88
+    },
+    {
+     "w": "independence.",
+     "start": 46.938,
+     "end": 47.564
+    }
+   ]
+  },
+  {
+   "id": "forest",
+   "start": 47.844,
+   "end": 53.732,
+   "words": [
+    {
+     "w": "A",
+     "start": 47.844,
+     "end": 47.902
+    },
+    {
+     "w": "week",
+     "start": 47.972,
+     "end": 48.146
+    },
+    {
+     "w": "later,",
+     "start": 48.192,
+     "end": 48.471
+    },
+    {
+     "w": "in",
+     "start": 48.506,
+     "end": 48.61
+    },
+    {
+     "w": "a",
+     "start": 48.657,
+     "end": 48.68
+    },
+    {
+     "w": "forest",
+     "start": 48.738,
+     "end": 49.017
+    },
+    {
+     "w": "in",
+     "start": 49.063,
+     "end": 49.133
+    },
+    {
+     "w": "Belarus,",
+     "start": 49.179,
+     "end": 49.795
+    },
+    {
+     "w": "three",
+     "start": 49.946,
+     "end": 50.166
+    },
+    {
+     "w": "leaders",
+     "start": 50.213,
+     "end": 50.491
+    },
+    {
+     "w": "sign",
+     "start": 50.526,
+     "end": 50.7
+    },
+    {
+     "w": "a",
+     "start": 50.735,
+     "end": 50.758
+    },
+    {
+     "w": "paper.",
+     "start": 50.805,
+     "end": 51.176
+    },
+    {
+     "w": "The",
+     "start": 51.456,
+     "end": 51.573
+    },
+    {
+     "w": "Soviet",
+     "start": 51.631,
+     "end": 52.002
+    },
+    {
+     "w": "Union,",
+     "start": 52.083,
+     "end": 52.35
+    },
+    {
+     "w": "it",
+     "start": 52.374,
+     "end": 52.443
+    },
+    {
+     "w": "says,",
+     "start": 52.49,
+     "end": 52.745
+    },
+    {
+     "w": "no",
+     "start": 52.792,
+     "end": 52.885
+    },
+    {
+     "w": "longer",
+     "start": 52.954,
+     "end": 53.198
+    },
+    {
+     "w": "exists.",
+     "start": 53.244,
+     "end": 53.732
+    }
+   ]
+  },
+  {
+   "id": "flag",
+   "start": 54.012,
+   "end": 57.752,
+   "words": [
+    {
+     "w": "December",
+     "start": 54.012,
+     "end": 54.36
+    },
+    {
+     "w": "twenty-fifth,",
+     "start": 54.395,
+     "end": 55.045
+    },
+    {
+     "w": "Gorbachev",
+     "start": 55.196,
+     "end": 55.602
+    },
+    {
+     "w": "resigns.",
+     "start": 55.672,
+     "end": 56.264
+    },
+    {
+     "w": "The",
+     "start": 56.544,
+     "end": 56.649
+    },
+    {
+     "w": "red",
+     "start": 56.695,
+     "end": 56.823
+    },
+    {
+     "w": "flag",
+     "start": 56.869,
+     "end": 57.09
+    },
+    {
+     "w": "comes",
+     "start": 57.136,
+     "end": 57.334
+    },
+    {
+     "w": "down.",
+     "start": 57.38,
+     "end": 57.752
+    }
+   ]
+  },
+  {
+   "id": "border",
+   "start": 58.032,
+   "end": 60.47,
+   "words": [
+    {
+     "w": "Those",
+     "start": 58.032,
+     "end": 58.264
+    },
+    {
+     "w": "internal",
+     "start": 58.311,
+     "end": 58.647
+    },
+    {
+     "w": "lines",
+     "start": 58.694,
+     "end": 58.961
+    },
+    {
+     "w": "are",
+     "start": 58.996,
+     "end": 59.089
+    },
+    {
+     "w": "now",
+     "start": 59.123,
+     "end": 59.239
+    },
+    {
+     "w": "international",
+     "start": 59.344,
+     "end": 59.913
+    },
+    {
+     "w": "borders.",
+     "start": 59.959,
+     "end": 60.47
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "start": 60.75,
+   "end": 67.128,
+   "words": [
+    {
+     "w": "Eleven",
+     "start": 60.75,
+     "end": 61.157
+    },
+    {
+     "w": "million",
+     "start": 61.203,
+     "end": 61.47
+    },
+    {
+     "w": "Russians",
+     "start": 61.528,
+     "end": 61.958
+    },
+    {
+     "w": "are",
+     "start": 62.004,
+     "end": 62.178
+    },
+    {
+     "w": "now",
+     "start": 62.225,
+     "end": 62.353
+    },
+    {
+     "w": "in",
+     "start": 62.399,
+     "end": 62.457
+    },
+    {
+     "w": "Ukraine.",
+     "start": 62.515,
+     "end": 63.003
+    },
+    {
+     "w": "Six",
+     "start": 63.283,
+     "end": 63.527
+    },
+    {
+     "w": "million,",
+     "start": 63.585,
+     "end": 63.992
+    },
+    {
+     "w": "in",
+     "start": 64.026,
+     "end": 64.143
+    },
+    {
+     "w": "Kazakhstan.",
+     "start": 64.201,
+     "end": 64.909
+    },
+    {
+     "w": "In",
+     "start": 65.189,
+     "end": 65.305
+    },
+    {
+     "w": "Latvia,",
+     "start": 65.386,
+     "end": 65.955
+    },
+    {
+     "w": "one",
+     "start": 66.106,
+     "end": 66.28
+    },
+    {
+     "w": "person",
+     "start": 66.327,
+     "end": 66.594
+    },
+    {
+     "w": "in",
+     "start": 66.64,
+     "end": 66.698
+    },
+    {
+     "w": "three.",
+     "start": 66.745,
+     "end": 67.128
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "start": 67.408,
+   "end": 70.904,
+   "words": [
+    {
+     "w": "It",
+     "start": 67.408,
+     "end": 67.524
+    },
+    {
+     "w": "cuts",
+     "start": 67.571,
+     "end": 67.756
+    },
+    {
+     "w": "both",
+     "start": 67.803,
+     "end": 67.989
+    },
+    {
+     "w": "ways.",
+     "start": 68.035,
+     "end": 68.453
+    },
+    {
+     "w": "Over",
+     "start": 68.733,
+     "end": 68.942
+    },
+    {
+     "w": "four",
+     "start": 69.023,
+     "end": 69.232
+    },
+    {
+     "w": "million",
+     "start": 69.279,
+     "end": 69.546
+    },
+    {
+     "w": "Ukrainians",
+     "start": 69.615,
+     "end": 70.115
+    },
+    {
+     "w": "are",
+     "start": 70.149,
+     "end": 70.242
+    },
+    {
+     "w": "now",
+     "start": 70.277,
+     "end": 70.382
+    },
+    {
+     "w": "in",
+     "start": 70.428,
+     "end": 70.474
+    },
+    {
+     "w": "Russia.",
+     "start": 70.521,
+     "end": 70.904
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "start": 71.184,
+   "end": 74.273,
+   "words": [
+    {
+     "w": "The",
+     "start": 71.184,
+     "end": 71.3
+    },
+    {
+     "w": "borders",
+     "start": 71.346,
+     "end": 71.66
+    },
+    {
+     "w": "moved.",
+     "start": 71.718,
+     "end": 72.066
+    },
+    {
+     "w": "The",
+     "start": 72.31,
+     "end": 72.414
+    },
+    {
+     "w": "people",
+     "start": 72.461,
+     "end": 72.739
+    },
+    {
+     "w": "didn't.",
+     "start": 72.786,
+     "end": 73.134
+    },
+    {
+     "w": "That's",
+     "start": 73.414,
+     "end": 73.669
+    },
+    {
+     "w": "how",
+     "start": 73.716,
+     "end": 74.273
+    }
+   ]
+  }
+ ],
+ "say_hash": "4f361a1835f832a8"
+}
