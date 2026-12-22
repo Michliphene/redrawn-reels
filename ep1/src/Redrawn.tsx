@@ -103,8 +103,8 @@ const Bans: React.FC<{t: number}> = ({t}) => { const a = at('b1940', 'banned'), 
     </svg></AbsoluteFill>; };
 
 const Sons: React.FC<{t: number; a: number}> = ({t, a}) => { const n0 = at('sons', '130,000'), f = at('sons', 'forced'); return <AbsoluteFill style={{background: '#23252b'}}><Backdrop name="room" t={t} from={a} to={a + 6.4} filter="saturate(.3) brightness(.3) blur(7px)"><TimberWall /></Backdrop>
-  <div style={{position: 'absolute', left: 64, top: 300, fontFamily: 'Mont', fontWeight: 900, fontSize: 150, color: C.cream, lineHeight: 1}}>{fmt(130000 * prog(t, n0, 1.1))}</div>
-  <div style={{position: 'absolute', left: 70, top: 456, fontFamily: 'Mono', fontWeight: 700, fontSize: 32, color: C.cream}}>EACH FIGURE = 1,000 MEN</div>
+  <div style={{position: 'absolute', left: 64, top: 300, fontFamily: 'Mont', fontWeight: 900, fontSize: t < n0 ? 118 : 150, color: C.cream, lineHeight: 1}}>{t < n0 ? 'AUGUST 1942' : fmt(130000 * prog(t, n0, 1.1))}</div>
+  <div style={{position: 'absolute', left: 70, top: 456, fontFamily: 'Mono', fontWeight: 700, fontSize: 32, color: C.cream}}>{t < n0 ? 'FORCED CONSCRIPTION ORDER' : 'EACH FIGURE = 1,000 MEN'}</div>
   <svg width={1080} height={1920} style={{position: 'absolute'}}>{Array.from({length: 130}, (_, i) => { const c = i % 13, r = Math.floor(i / 13), p = prog(t, n0 + i * 0.008, 0.2, back), g = prog(t, f + (r * 0.05 + hash(i) * 0.25), 0.35), mv = Math.max(0, t - f - 0.35) * 24; return <g key={i} transform={`translate(${104 + c * 64 + mv} ${565 + r * 62}) scale(${p})`}><circle cy={-14} r={9} fill={g > 0.5 ? '#8d9389' : C.fr} />{g > 0.5 ? <path d="M-13 -15A13 13 0 0 1 13 -15L15 -11H-15Z" fill="#5d6359" /> : null}<path d="M-13 22V4Q0 -10 13 4V22Z" fill={g > 0.5 ? '#6f756b' : C.fr} /></g>; })}</svg>
   </AbsoluteFill>; };
 
@@ -124,7 +124,7 @@ export const Redrawn: React.FC = () => {
   const slow = (a: number, x: number, y: number, z0: number, z1: number, d = 6): [number, number, number] => [x, y, mix(z0, z1, clamp((t - a) / d))];
   let sc: React.ReactNode;
   if (t < s1868 || t > end - 0.05) sc = <Hook t={t > end - 0.05 ? 0 : t} />;
-  else if (t < s1871) sc = <Wall t={t} a={s1868} b={s1871} i={0} swap={at('b1868', 'sign')} year="1868" age={0} status="FRENCH" col={C.fr} sAt={at('b1868', 'French.')} note="SHE IS IMAGINED. THE DATES ARE REAL." />;
+  else if (t < s1871) sc = <Wall t={t} a={s1868} b={s1871} i={0} swap={s1868 + 0.1} year="1868" age={0} status="FRENCH" col={C.fr} sAt={at('b1868', 'French.')} note="SHE IS IMAGINED. THE DATES ARE REAL." />;
   else if (t < w1871) sc = <><Map t={t} cam={slow(s1871, 600, 790, 1.15, 1.5)} /><Year y="1871" t={t} a={s1871} sub="TREATY OF FRANKFURT" /></>;
   else if (t < sOpt) sc = <Wall t={t} a={w1871} b={sOpt} i={1} swap={at('b1871', 'Broglieplatz.') - 0.1} year="1871" age={3} status="GERMAN" col="#B87A10" sAt={at('b1871', 'German.')} />;
   else if (t < s1918) sc = <><Map t={t} cam={slow(sOpt, 520, 800, 1.35, 1.5, 8)}><Crowd t={t} a={at('option', 'packing')} n={90} dir={-1} col={C.cream} /></Map><Year y="1872" t={t} a={sOpt} sub="STAY FRENCH = LEAVE BY 1 OCTOBER" /></>;

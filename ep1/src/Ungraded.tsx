@@ -50,15 +50,15 @@ const Setup: React.FC<{t: number}> = ({t}) => { const a = beat('setup').start; r
 
 const M16 = [0, 1, 2, 3, 0, 2, 3, 1, 3, 0, 1, 2, 1, 3, 2, 0];
 const wrongB = new Set([3, 9]), wrongM = new Set([0, 1, 2, 4, 6, 9]); // 14/16 ≈ 89 %, 10/16 ≈ 60 %: drawn to match the averages
-const Row16: React.FC<{t: number; y: number; order: number[]; a: number; each: number; wrong: Set<number>}> = ({t, y, order, a, each, wrong}) => <>{order.map((s, i) => { const x = 128 + (i % 8) * 108, yy = y + Math.floor(i / 8) * 150, b = a + i * each; return <g key={i}><Shape k={S4[s]} x={x} y={yy} s={0.44} t={t} a={b} dur={0.2} w={5} /><g transform={`translate(${x + 24} ${yy + 52}) scale(.8)`}><P t={t} a={b + 0.22} dur={0.12} d={wrong.has(i) ? cross : tick} c={wrong.has(i) ? K.red : K.green} w={9} /></g></g>; })}</>;
+const Row16: React.FC<{t: number; y: number; order: number[]; a: number; each: number; wrong: Set<number>; slots: number}> = ({t, y, order, a, each, wrong, slots}) => <>{order.map((_, i) => <P key={'s' + i} t={t} a={slots + i * 0.05} dur={0.2} w={3} c="#b9bdc6" d={`M${82 + (i % 8) * 108} ${y - 48 + Math.floor(i / 8) * 150}h92v112h-92Z`} />)}{order.map((s, i) => { const x = 128 + (i % 8) * 108, yy = y + Math.floor(i / 8) * 150, b = a + i * each; return <g key={i}><Shape k={S4[s]} x={x} y={yy} s={0.44} t={t} a={b} dur={0.2} w={5} /><g transform={`translate(${x + 24} ${yy + 52}) scale(.8)`}><P t={t} a={b + 0.22} dur={0.12} d={wrong.has(i) ? cross : tick} c={wrong.has(i) ? K.red : K.green} w={9} /></g></g>; })}</>;
 const Groups: React.FC<{t: number}> = ({t}) => { const a = beat('block').start, b = at('block', 'wedges.') - 0.4, m = beat('mix').start, w = at('mix', 'Wedge,'), trap = beat('trap').start, tr = at('trap', 'trap.');
   const s1 = at('block', '89%'), s2 = at('mix', '60%.'); return <Page t={t} id="g" tilt={-0.5} z={t > trap ? mix(1, 1.04, prog(t, trap, 0.4)) : 1}>
   <Tx x={90} y={370} s={84} t={t} a={a} c={K.blue}>Group 1: in blocks</Tx>
-  <Row16 t={t} y={450} order={[0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]} a={b} each={0.29} wrong={wrongB} />
+  <Row16 t={t} y={450} order={[0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3]} a={b} each={0.29} wrong={wrongB} slots={a + 0.6} />
   <g transform={`translate(800 372) scale(${prog(t, s1, 0.3, back)})`}><Tx x={0} y={0} s={130} c={K.blue} anchor="middle">89%</Tx></g>
   <P t={t} a={m} dur={0.4} d="M80 722Q500 736 990 716" w={5} c="#8a8f99" />
   <Tx x={90} y={810} s={84} t={t} a={m} c={K.red}>Group 2: shuffled</Tx>
-  <Row16 t={t} y={890} order={M16} a={w - 0.05} each={0.2} wrong={wrongM} />
+  <Row16 t={t} y={890} order={M16} a={w - 0.05} each={0.2} wrong={wrongM} slots={m + 0.6} />
   <g transform={`translate(800 812) scale(${prog(t, s2, 0.3, back)})`}><Tx x={0} y={0} s={130} c={K.red} anchor="middle">60%</Tx></g>
   <P t={t} a={trap + 0.7} dur={0.4} d="M700 268L716 200L756 240L792 188L826 240L868 202L880 268Z" c="#B07A00" fill={K.yel} w={8} />
   <P t={t} a={tr - 0.1} dur={0.35} d="M660 200L920 400M915 190L665 405" c={K.red} w={20} />

@@ -9,7 +9,7 @@
 | Cards A, B, C, D from 14 Dec 1918 | Archives d'Alsace (archives.alsace.eu), search extract | the on-screen gloss of A and D is simplified |
 | More than 100,000 Germans expelled | en.wikipedia (111,915 by July 1921); Archives d'Alsace (close to half of 300,000) | both exceed 100,000 |
 | 1940: annexed in practice, no treaty; French and berets banned | Archives d'Alsace; Revue d'Allemagne (journals.openedition.org/allemagne/1844), search extracts | |
-| About 130,000 forced conscripts | en.wikipedia Malgré-nous (100,000 Alsatians + 30,000 Mosellans) | one figure = 1,000 men (our scale) |
+| Conscription order, August 1942 (25 Aug); about 130,000 forced conscripts | en.wikipedia Malgré-nous (100,000 Alsatians + 30,000 Mosellans) | one figure = 1,000 men (our scale) |
 | Strasbourg freed 23 Nov 1944 | en.wikipedia History of Strasbourg; fr.wikipedia Place Broglie | |
 | Four changes of nationality 1870-1945 | en.wikipedia History of Strasbourg (lead) | |
 The woman is imagined and labelled so on screen. Map: Natural Earth 10m; the 1871 line is drawn from today's Moselle, Bas-Rhin and Haut-Rhin departments. Everything else on the map is today's outline. Crowds are symbolic. The Saar's 1920-35 status is not shown.

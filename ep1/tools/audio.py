@@ -56,7 +56,8 @@ if ch == "redrawn":
     h = at("hook")
     for a in (h + .75, h + 1.45, h + 2.1, h + 2.7): add(F, whoosh(0.4), a, 0.42); add(F, boom(), a + 0.3, 0.3)
     for b, w in (("b1871", "Germany"), ("b1918", "Germany"), ("b1940", "Nazi"), ("b1944", "Strasbourg")): add(F, whoosh(1.2), at(b, w), 0.45); add(F, boom(), at(b, w) + 0.9, 0.55)
-    for b, w in (("b1868", "sign"), ("b1871", "Broglieplatz."), ("b1918", "sign"), ("b1940", "Adolf-Hitler-Platz."), ("b1944", "sign")): add(F, clang(), at(b, w) + 0.12, 0.4)
+    add(F, clang(), at("b1868") + 0.1, 0.4)
+    for b, w in (("b1871", "Broglieplatz."), ("b1918", "sign"), ("b1940", "Adolf-Hitler-Platz."), ("b1944", "sign")): add(F, clang(), at(b, w) + 0.12, 0.4)
     for w in "ABCD": add(F, pop(300), at("cards", w), 0.35)
     for w in ("banned", "beret"): add(F, scratch(0.3), at("b1940", w) + 0.05, 0.3)
     for i in range(5): add(F, clang(), at("loop") - 0.02 + i * 0.13, 0.2)
@@ -77,7 +78,7 @@ else:
     for i in range(170): add(F, bell(1500 + 1900 * r.random(), 0.25), n0 + s * i / 170 * (0.9 + 0.1 * r.random()), 0.012)
     for i in range(48): add(F, pop(200 + 160 * r.random()), at("roses", "roses.") - 0.1 + 1.6 * i / 48, 0.09)
     o = at("ounce"); add(F, whoosh(1.0), o + 0.05, 0.6); add(F, boom(), o + 0.95, 0.5); add(F, bell(1320), o + 1.0, 0.16)
-    add(F, bell(990), at("name", "Joy."), 0.18); add(F, whoosh(0.3), at("name", "price:") - 0.1, 0.3); add(F, bell(1320), at("century", "scent"), 0.14)
+    add(F, bell(990), at("name", "Joy."), 0.18); add(F, whoosh(0.3), at("name", "price:") - 0.1, 0.3); add(F, bell(1320), at("century", "public") + 0.3, 0.14)
     add(F, pop(150), at("dior", "buys") + 0.18, 0.55); add(F, whoosh(0.7), at("dior", "Joy") - 0.15, 0.35); add(F, whoosh(1.0), at("loop", "no"), 0.3)
 rms = lambda x: np.sqrt((x ** 2).mean()); M *= 0.05 / rms(M) * rms(v) / 0.1; F *= 0.8 * rms(v) / 0.1
 env = np.sqrt(fftconvolve(v.astype(float) ** 2, np.ones(4800) / 4800, "same").clip(0)); duck = 1 - 0.55 * np.clip(env / (0.6 * rms(v)), 0, 1); duck = fftconvolve(duck, np.ones(9600) / 9600, "same")
