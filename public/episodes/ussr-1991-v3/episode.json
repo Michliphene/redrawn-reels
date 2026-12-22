@@ -137,7 +137,7 @@
    "actions": [
     {
      "type": "backdrop",
-     "src": "episodes/ussr-1991-v3/art/bg-blocks.jpg",
+     "src": "episodes/ussr-1991-v3/art/bg-courtyard.jpg",
      "focus": "50% 4%",
      "zoom": [
       1.02,
@@ -807,7 +807,7 @@
    "actions": [
     {
      "type": "backdrop",
-     "src": "episodes/ussr-1991-v3/art/bg-moscow.jpg",
+     "src": "episodes/ussr-1991-v3/art/bg-kremlin.jpg",
      "focus": "50% 4%",
      "zoom": [
       1.02,
@@ -1061,7 +1061,7 @@
    "actions": [
     {
      "type": "backdrop",
-     "src": "episodes/ussr-1991-v3/art/bg-blocks.jpg",
+     "src": "episodes/ussr-1991-v3/art/bg-courtyard.jpg",
      "focus": "50% 4%",
      "zoom": [
       1.02,
@@ -1136,8 +1136,8 @@
    "actions": [
     {
      "type": "backdrop",
-     "src": "episodes/ussr-1991-v3/art/bg-border.jpg",
-     "focus": "50% 30%",
+     "src": "episodes/ussr-1991-v3/art/bg-forest.jpg",
+     "focus": "50% 4%",
      "zoom": [
       1.02,
       1.1
@@ -1188,7 +1188,7 @@
    "actions": [
     {
      "type": "backdrop",
-     "src": "episodes/ussr-1991-v3/art/bg-moscow.jpg",
+     "src": "episodes/ussr-1991-v3/art/bg-kremlin.jpg",
      "focus": "50% 4%",
      "zoom": [
       1.02,
@@ -1248,8 +1248,8 @@
    "actions": [
     {
      "type": "backdrop",
-     "src": "episodes/ussr-1991-v3/art/bg-border.jpg",
-     "focus": "50% 30%",
+     "src": "episodes/ussr-1991-v3/art/bg-station.jpg",
+     "focus": "50% 4%",
      "zoom": [
       1.02,
       1.1
@@ -1421,7 +1421,7 @@
    "actions": [
     {
      "type": "backdrop",
-     "src": "episodes/ussr-1991-v3/art/bg-blocks.jpg",
+     "src": "episodes/ussr-1991-v3/art/bg-courtyard.jpg",
      "focus": "50% 4%",
      "zoom": [
       1.02,

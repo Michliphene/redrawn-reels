@@ -30,4 +30,4 @@ New angle on `ussr-1991` / `ussr-1991-v2`: same event, told through the people t
 
 ## Map and images
 - Natural Earth 1:50m (public domain), Crimea shown with Ukraine (UNGA res. 68/262).
-- Backdrops: `bg-blocks`, `bg-tower`, `bg-moscow` are drawn in code (`scripts/backdrops-ussr.py`); `bg-border` is an AI illustration (Nano Banana) reused from EP 11. None is an archive picture.
+- Backdrops: `bg-courtyard`, `bg-kremlin`, `bg-forest`, `bg-station` are AI illustrations (Nano Banana, Gemini, 22 December 2026); `bg-tower` is drawn in code (`scripts/backdrops-ussr.py`). None is an archive picture or a precise real view.

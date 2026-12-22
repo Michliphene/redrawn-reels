@@ -11,5 +11,5 @@ In 1991, 25 million Russians ended up abroad without taking a step. The USSR bec
 #ussr #history #maps
 
 ## PINNED COMMENT
-"Russians" here means declared ethnicity in the 1989 Soviet census: about 25 million outside Russia, 11.4 million of them in Ukraine, 6.2 million in Kazakhstan, 34% of Latvia. In the other direction, 4.4 million Ukrainians lived in Russia. Dates are formal declarations; several republics have more than one. Sources: 1989 census, Plokhy (The Last Empire), Belovezha Accords. Map: Natural Earth, Crimea shown with Ukraine. Backdrops are illustrations (one is AI-generated), not photos.
+"Russians" here means declared ethnicity in the 1989 Soviet census: about 25 million outside Russia, 11.4 million of them in Ukraine, 6.2 million in Kazakhstan, 34% of Latvia. In the other direction, 4.4 million Ukrainians lived in Russia. Dates are formal declarations; several republics have more than one. Sources: 1989 census, Plokhy (The Last Empire), Belovezha Accords. Map: Natural Earth, Crimea shown with Ukraine. Backdrops are illustrations, most of them AI-generated, not photos.
 👉 Did a border ever move over your family?
