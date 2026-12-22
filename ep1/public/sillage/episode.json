@@ -1,0 +1,15 @@
+{"id":"sillage-001-joy","seriesId":"scent","episode":1,"title":"The costliest perfume in the world.",
+"voice":{"engine":"elevenlabs","voice_id":"pFZP5JQG7iQjIQuC4Bku","model":"eleven_multilingual_v2","maxPause":0.36,"respell":{"Patou":"Pah-too","Alméras":"Al-may-rass"},"settings":{"stability":0.42,"similarity_boost":0.8,"style":0.25,"use_speaker_boost":true,"speed":1.05}},
+"beats":[
+{"id":"hook","say":"{1930|Nineteen thirty}. The world is broke. And one man launches the most expensive perfume on Earth."},
+{"id":"crash","say":"Jean Patou dresses rich Americans in Paris. Then Wall Street crashes, and the orders for gowns dry up."},
+{"id":"bet","say":"Everyone else is cutting prices. Patou does the opposite. He asks his perfumer, Henri Alméras, for something extravagant."},
+{"id":"jasmine","say":"By the house's own count, a single ounce takes {10,600|ten thousand six hundred} jasmine flowers. They are all on your screen. Every dot is one."},
+{"id":"roses","say":"Now add the roses. Twenty-eight dozen. That's {336|three hundred and thirty-six}."},
+{"id":"ounce","say":"All of that, for this much perfume."},
+{"id":"name","say":"He calls it Joy. In the middle of the Depression. And the slogan doesn't promise love. It brags about the price: the costliest perfume in the world."},
+{"id":"works","say":"It works. You can't afford the gown any more. But you can still dream about a few drops of Joy."},
+{"id":"century","say":"In the year {2000|two thousand}, the public votes it scent of the century, ahead of Chanel No. {5|five}."},
+{"id":"dior","say":"Then, in {2018|twenty eighteen}, the owner of Dior buys the house of Patou. That same year, a new perfume called Joy goes on sale. It's by Dior."},
+{"id":"loop","say":"And the original? Patou says it is no longer made. At any price. The perfume that was born when"}
+]}

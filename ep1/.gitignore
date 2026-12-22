@@ -1,0 +1,5 @@
+.el_*.json
+voice_raw.wav
+out/
+mix.wav
+take.wav

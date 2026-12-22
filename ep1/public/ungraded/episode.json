@@ -1,0 +1,14 @@
+{"id":"ungraded-001-shuffled","seriesId":"ungraded","episode":1,"title":"Same homework. Different order.",
+"voice":{"engine":"elevenlabs","voice_id":"TX3LPaxmHKxFdv7VOQHJ","model":"eleven_multilingual_v2","maxPause":0.32,"settings":{"stability":0.45,"similarity_boost":0.8,"style":0.2,"use_speaker_boost":true,"speed":1.05}},
+"beats":[
+{"id":"hook","say":"{89%|Eighty-nine percent} in practice. {20%|Twenty percent} on the test. Same students."},
+{"id":"setup","say":"Two groups learn the same four formulas: the volume of four strange shapes."},
+{"id":"block","say":"Group one practices the way textbooks do. Four wedges. Then four cones. Then the next shape. It goes smoothly. They get {89%|eighty-nine percent} right."},
+{"id":"mix","say":"Group two gets the exact same problems, shuffled. Wedge, cone, spheroid, wedge. They keep getting stuck. {60%|Sixty percent}."},
+{"id":"trap","say":"Stop here, and group one looks smarter. That's the trap."},
+{"id":"test","say":"One week later, new problems, real test. Group one: {20%|twenty percent}. Group two: {63%|sixty-three percent}."},
+{"id":"why","say":"Why? In a block, you never choose the formula. It's the one you just used. Shuffled, you have to choose every single time. And choosing is what a test asks you to do."},
+{"id":"big","say":"That was only {18|eighteen} students. So researchers tried it in {54|fifty-four} real math classes. One month after the last practice, a surprise test. Blocked: {38%|thirty-eight percent}. Shuffled: {61%|sixty-one percent}."},
+{"id":"do","say":"So tonight, don't do ten of the same problem. Take three old chapters. One problem from each. Then go around again."},
+{"id":"loop","say":"It takes longer, and it feels worse. But now you know what feeling good can hide:"}
+]}

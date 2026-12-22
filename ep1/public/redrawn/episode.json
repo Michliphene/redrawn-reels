@@ -1,0 +1,14 @@
+{"id":"redrawn-001-she-never-moved","seriesId":"redrawn","episode":1,"title":"She never moved.",
+"voice":{"engine":"elevenlabs","voice_id":"JBFqnCBsd6RMkjVDRZzb","model":"eleven_multilingual_v2","maxPause":0.34,"settings":{"stability":0.42,"similarity_boost":0.8,"style":0.25,"use_speaker_boost":true,"speed":1.07}},
+"beats":[
+{"id":"hook","say":"She never moved house. The border moved. Four times."},
+{"id":"b1868","say":"Picture a girl born in Strasbourg in {1868|eighteen sixty-eight}. The sign on her square says Place Broglie. She is French."},
+{"id":"b1871","say":"{1871|Eighteen seventy-one}. France loses a war, and Germany takes Alsace. New sign: Broglieplatz. She is three years old, and German."},
+{"id":"option","say":"Her family can stay French, but only by packing up and leaving before October {1872|eighteen seventy-two}. Tens of thousands go. Hers stays."},
+{"id":"b1918","say":"{1918|Nineteen eighteen}. Germany loses. French troops march in, and the old sign comes back. She is fifty, and French again."},
+{"id":"cards","say":"But France now hands out identity cards by ancestry: A, B, C or D. German families get the D. More than {100,000|a hundred thousand} people are pushed out across the Rhine."},
+{"id":"b1940","say":"{1940|Nineteen forty}. Nazi Germany takes Alsace without a treaty. Speaking French is banned. So is wearing a beret. And her square? Adolf-Hitler-Platz."},
+{"id":"sons","say":"Then they come for the young men. About {130,000|a hundred and thirty thousand} from Alsace and Moselle are forced into the German army."},
+{"id":"b1944","say":"November {1944|nineteen forty-four}. Strasbourg is free. The first sign goes back up. She is seventy-six, and French, for the third time."},
+{"id":"loop","say":"Five signs. Two countries. One front door. And in all that time,"}
+]}
