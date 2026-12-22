@@ -16,6 +16,14 @@ const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 
 const MAP_ACTIONS = new Set(['declare', 'pulse', 'label', 'marker', 'date', 'dissolve', 'allLabels', 'units', 'portrait', 'flagSwap', 'shake', 'ghost', 'path', 'bigNumber', 'archive', 'callout', 'region', 'sticker', 'chapter', 'recolor', 'reveal', 'conceal', 'pointer', 'backdrop']);
 const MONEY_ACTIONS = { product: ['pulse', 'ghost'], grid: ['fill', 'hint', 'rest'], slice: ['cut'], bars: ['big', 'bar'], card: ['stat'], people: ['light'], lines: ['line'] };
+const MINDSET_ACTIONS = { papers: ['mark', 'flip', 'clear', 'pass'], stacks: ['stack', 'light'], trials: ['launch', 'learn'], road: ['walk', 'halt', 'big'], lines: ['line'] };
+const DOODLE_ACTIONS = { duel: ['shine', 'light'], race: ['trip'], class: ['mark', 'flip'], bin: ['ignore', 'fly'], shop: ['open', 'launch', 'bulb'], pile: ['count', 'walk', 'halt'], drafts: ['count'], versions: ['draft'], rule: ['turn'], plane: ['holes', 'patch', 'circle', 'ghost'], gym: ['spawn', 'rounds', 'winner'], stage: ['secret', 'crowd'], tryout: ['stamp', 'unstamp', 'height', 'cry', 'practice', 'bubble'], nos: ['nos', 'kid', 'more', 'book'], late: ['age', 'sign', 'myth'], shrink: ['legends', 'shrink'] };
+const BP_GLOBAL = ['tag', 'memo', 'interview', 'line', 'ask'];
+const BLUEPRINT_ACTIONS = { plane: ['draw', 'holes', 'armour', 'flip', 'ghost', 'missing', ...BP_GLOBAL], flips: ['spawn', 'rounds', 'winner', 'fly', 'reveal', ...BP_GLOBAL] };
+const SCENE_ACTIONS = { Money: MONEY_ACTIONS, Mindset: MINDSET_ACTIONS, Doodle: DOODLE_ACTIONS, Blueprint: BLUEPRINT_ACTIONS };
+/** episodes made before the owner's "more than one minute" rule (18 Nov 2026): they keep their length */
+export const GRANDFATHERED = new Set(["alaska-1867", "amazon-100", "antarctica-1959", "antarctica-claims", "apple-iphone", "apple-iphone-v2", "bir-tawil", "chipotle-10", "costco-hotdog", "costco-hotdog-v2", "czechoslovakia-1993", "delta-amex", "delta-amex-evidence", "fail-ten-times", "fail-ten-times-doodle", "first-draft", "korea-1945", "louisiana-1803", "mcdonalds-rent", "netflix-100", "poland-1945", "reread-recall", "scent-001-bottle", "scent-004-vanilla", "scent-005-chanel5-v2", "texas-five", "ussr-1991", "ussr-1991-v2"]);
+export const MIN_VIDEO_S = 61; // video = voice + 0.5 s tail
 const SAFE = { top: 250, bottom: 1440 };
 
 export function seriesIdOf(spec) {
@@ -89,12 +97,12 @@ export function validate(id) {
     }
     if (!spec.timeline?.from || !spec.timeline?.to) E('missing "timeline" {from, to}');
   }
-  if (comp === 'Money') {
+  if (SCENE_ACTIONS[comp]) {
     if (!spec.scenes || !Object.keys(spec.scenes).length) E('missing "scenes"');
     if (!spec.source) E('missing "source" (the line that stays on screen)'); else collect('source', spec.source);
     for (const [sidk, def] of Object.entries(spec.scenes ?? {})) {
-      if (!MONEY_ACTIONS[def.type]) E(`scene "${sidk}": unknown type "${def.type}"`);
-      for (const k of ['price', 'tag', 'cardTitle', 'cardSub']) collect(`scene ${sidk}.${k}`, def[k]);
+      if (!SCENE_ACTIONS[comp][def.type]) E(`scene "${sidk}": unknown type "${def.type}"`);
+      for (const k of ['price', 'tag', 'cardTitle', 'cardSub', 'gradeLabel', 'front', 'back', 'leftLabel', 'leftLit', 'rightLabel', 'rightDim', 'badge', 'bubble', 'binLabel', 'ignoreLabel', 'worksLabel', 'secret', 'secretSmall', 'crowdLabel', 'truth', 'heightA', 'heightB', 'quote', 'year', 'mythText', 'mythNote', 'contract']) collect(`scene ${sidk}.${k}`, def[k]);
     }
   }
   collect('title', spec.title);
@@ -109,15 +117,16 @@ export function validate(id) {
     seen.add(b.id);
     if (!b.say || !b.say.trim()) E(`beat ${b.id}: empty "say"`);
     const words = timings?.beats[i]?.words.map((w) => w.w) ?? displayWords(b.say ?? '');
-    if (b.scene) { scene = b.scene; if (comp === 'Money' && !spec.scenes?.[scene]) E(`beat ${b.id}: scene "${scene}" is not declared in "scenes"`); }
+    if (b.scene) { scene = b.scene; if (SCENE_ACTIONS[comp] && !spec.scenes?.[scene]) E(`beat ${b.id}: scene "${scene}" is not declared in "scenes"`); }
     collect(`beat ${b.id}.kicker`, b.kicker);
     if (b.camera?.fit && featureIds && !['FOCUS', 'SOVIET'].includes(b.camera.fit) && !featureIds.has(b.camera.fit)) E(`beat ${b.id}: camera fit "${b.camera.fit}" is not a feature id`);
     for (const a of b.actions ?? []) {
       const where = `beat ${b.id} · ${a.type}`;
       if (comp === 'Episode' && !MAP_ACTIONS.has(a.type)) E(`${where}: unknown action type`);
-      if (comp === 'Money') {
+      if (SCENE_ACTIONS[comp]) {
         const type = spec.scenes?.[scene]?.type;
-        if (a.type !== 'callout' && type && !MONEY_ACTIONS[type]?.includes(a.type)) E(`${where}: not an action of a "${type}" scene (${MONEY_ACTIONS[type].join(', ')}, callout)`);
+        const allowed = SCENE_ACTIONS[comp];
+        if (a.type !== 'callout' && type && !allowed[type]?.includes(a.type)) E(`${where}: not an action of a "${type}" scene (${allowed[type].join(', ')}, callout)`);
         (perScene[scene] ??= []).push(a.type);
       }
       for (const key of ['atWord', 'retreatWord', 'stampWord']) {
@@ -138,7 +147,7 @@ export function validate(id) {
       if (a.type === 'archive' && a.src && !fs.existsSync(path.join(ROOT, 'public', a.src))) Wn(`${where}: image public/${a.src} not found`);
       // layout: DA v2 keeps everything readable inside the platform safe area
       if ((spec.da ?? 1) >= 2 && typeof a.y === 'number' && (a.y < SAFE.top || a.y > SAFE.bottom - 60)) Wn(`${where}: y=${a.y} is outside the safe area (${SAFE.top}–${SAFE.bottom}): the platform interface will cover it`);
-      for (const k of ['text', 'label', 'sub', 'amount', 'value', 'big', 'caption', 'stamp', 'small', 'flagNote', 'date']) collect(`${where}.${k}`, a[k]);
+      for (const k of ['text', 'label', 'lightLabel', 'lightValue', 'sub', 'amount', 'value', 'big', 'caption', 'stamp', 'small', 'flagNote', 'date']) collect(`${where}.${k}`, a[k]);
     }
     if (b.date) collect(`beat ${b.id}.date`, b.date);
   });
@@ -167,7 +176,9 @@ export function validate(id) {
   if (timings) {
     const hook = timings.beats[0];
     if (hook.end - hook.start > 4) Wn(`hook lasts ${(hook.end - hook.start).toFixed(1)} s (aim for ≤ 3.5 s)`);
-    if (timings.duration < 28 || timings.duration > 75) Wn(`voice lasts ${timings.duration.toFixed(1)} s (aim for 40–58 s, or 61–70 s for a monetised TikTok cut)`);
+    const video = timings.duration + 0.5;
+    if (!GRANDFATHERED.has(id) && video < MIN_VIDEO_S) E(`video lasts ${video.toFixed(1)} s: every reel must run more than one minute (owner's rule, 18 Nov 2026). Add a beat; aim for 62–75 s of voice`);
+    else if (timings.duration > 80) Wn(`voice lasts ${timings.duration.toFixed(1)} s (aim for 62–75 s)`);
   }
   if ((spec.da ?? 1) >= 2 && spec.keywords && !Array.isArray(spec.keywords)) E('"keywords" must be a list of words');
   if (spec.direction) {
