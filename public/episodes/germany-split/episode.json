@@ -1,0 +1,1716 @@
+{
+ "id": "germany-split",
+ "series": "REDRAWN",
+ "seriesId": "redrawn",
+ "episode": 9,
+ "da": 2,
+ "title": "West Germany bought people",
+ "whisper": "Germany, 1945–1990",
+ "data": "data/germany1945.geojson",
+ "world": {
+  "center": [
+   10.6,
+   51.3
+  ],
+  "thickness": 0.8
+ },
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian (ElevenLabs premade)",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 1.12
+  },
+  "respell": {},
+  "kokoro_fallback": {
+   "voice": "am_michael",
+   "speed": 1.12
+  },
+  "maxPause": 0.28
+ },
+ "palette": {
+  "start": "#5C6170",
+  "startStroke": "#8C93A8",
+  "ids": {
+   "US": "#5B8DEF",
+   "UK": "#4FB6A8",
+   "FR": "#A88BEB",
+   "SOV": "#E0565B",
+   "WB": "#5B8DEF",
+   "EB": "#A63A42"
+  }
+ },
+ "timeline": {
+  "from": "1940-01-01",
+  "to": "1995-01-01",
+  "step": 10
+ },
+ "counter": false,
+ "legend": false,
+ "keywords": [
+  "buy",
+  "billions",
+  "Soviets",
+  "Berlin",
+  "island,",
+  "Wall.",
+  "prison.",
+  "buys",
+  "opens.",
+  "one",
+  "quietly,"
+ ],
+ "coverCamera": {
+  "center": [
+   10.9,
+   51.75
+  ],
+  "span": 9.2,
+  "pitch": 58,
+  "yaw": -4
+ },
+ "creative": {
+  "direction": "pressure",
+  "thesis": "Same grammar as Poland 1945 (big human stake, the board moves, the human layer, a loop), new device: a push into Berlin as the mid-reel re-hook, and a themed backdrop behind the board.",
+  "opening": "hold",
+  "composition": "country board, cut into the Berlin island twice",
+  "rhythm": "setup in zones, accelerate through 1948-61, hold the money beats, release at 1989",
+  "sound": "automatic"
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "say": "West Germany pays billions to buy people out of East Germany.",
+   "camera": {
+    "center": [
+     11.4,
+     51.0
+    ],
+    "span": 14,
+    "pitch": 56
+   },
+   "hideDate": true,
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/germany-split/art/bg-wall.jpg",
+     "focus": "50% 35%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.32,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "US",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": true,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "UK",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": true,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "FR",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": true,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "WB",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": true,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "SOV",
+     "noLabel": true,
+     "color": "#E0565B",
+     "quiet": true,
+     "atTime": 0
+    },
+    {
+     "type": "declare",
+     "id": "EB",
+     "noLabel": true,
+     "color": "#A63A42",
+     "quiet": true,
+     "atTime": 0
+    },
+    {
+     "type": "label",
+     "text": "West Germany",
+     "at": [
+      8.3,
+      50.4
+     ],
+     "atTime": 0,
+     "hold": 2.6,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "East Germany",
+     "at": [
+      13.1,
+      51.6
+     ],
+     "atTime": 0,
+     "hold": 2.6,
+     "plate": true
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "EB",
+      "WB"
+     ],
+     "atWord": "buy"
+    },
+    {
+     "type": "callout",
+     "text": "33,755 PEOPLE",
+     "sub": "bought free · 1963–1989",
+     "size": 64,
+     "y": 1010,
+     "atTime": 0,
+     "hold": 3.0,
+     "stamp": "PAID",
+     "stampWord": "people"
+    }
+   ]
+  },
+  {
+   "id": "zones",
+   "say": "It starts in {1945|nineteen forty-five}. Germany is beaten, and cut into four zones.",
+   "camera": {
+    "center": [
+     10.4,
+     51.2
+    ],
+    "span": 11,
+    "pitch": 52,
+    "yaw": -10,
+    "cut": true
+   },
+   "date": "1945-06-05",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "four occupation zones",
+     "atWord": "It"
+    },
+    {
+     "type": "backdrop",
+     "src": "episodes/germany-split/art/bg-ruins.jpg",
+     "focus": "50% 40%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.32,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "US",
+     "noLabel": true,
+     "color": "#5C6170",
+     "quiet": true,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "UK",
+     "noLabel": true,
+     "color": "#5C6170",
+     "quiet": true,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "FR",
+     "noLabel": true,
+     "color": "#5C6170",
+     "quiet": true,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "SOV",
+     "noLabel": true,
+     "color": "#5C6170",
+     "quiet": true,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "WB",
+     "noLabel": true,
+     "color": "#5C6170",
+     "quiet": true,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "EB",
+     "noLabel": true,
+     "color": "#5C6170",
+     "quiet": true,
+     "atWord": "It"
+    },
+    {
+     "type": "declare",
+     "id": "SOV",
+     "noLabel": true,
+     "color": "#E0565B",
+     "quiet": false,
+     "atWord": "four"
+    },
+    {
+     "type": "declare",
+     "id": "EB",
+     "noLabel": true,
+     "color": "#E0565B",
+     "quiet": true,
+     "atWord": "four"
+    },
+    {
+     "type": "declare",
+     "id": "US",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": false,
+     "atWord": "four"
+    },
+    {
+     "type": "declare",
+     "id": "UK",
+     "noLabel": true,
+     "color": "#4FB6A8",
+     "quiet": false,
+     "atWord": "four"
+    },
+    {
+     "type": "declare",
+     "id": "FR",
+     "noLabel": true,
+     "color": "#A88BEB",
+     "quiet": false,
+     "atWord": "four"
+    },
+    {
+     "type": "declare",
+     "id": "WB",
+     "noLabel": true,
+     "color": "#E0565B",
+     "quiet": true,
+     "atWord": "four"
+    },
+    {
+     "type": "shake",
+     "amount": 8,
+     "atWord": "beaten,"
+    }
+   ]
+  },
+  {
+   "id": "powers",
+   "say": "The Soviets take the east. The Americans, British and French, the west.",
+   "camera": {
+    "center": [
+     10.4,
+     51.2
+    ],
+    "span": 11.5,
+    "pitch": 54,
+    "yaw": 8
+   },
+   "actions": [
+    {
+     "type": "pulse",
+     "ids": [
+      "SOV",
+      "EB",
+      "WB"
+     ],
+     "atWord": "Soviets"
+    },
+    {
+     "type": "label",
+     "text": "Soviet",
+     "at": [
+      12.6,
+      51.6
+     ],
+     "atWord": "Soviets",
+     "hold": 3.6,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "US",
+     "at": [
+      10.9,
+      49.4
+     ],
+     "atWord": "Americans,",
+     "hold": 2.4,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "UK",
+     "at": [
+      8.9,
+      52.7
+     ],
+     "atWord": "British",
+     "hold": 2.0,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "France",
+     "at": [
+      7.4,
+      48.6
+     ],
+     "atWord": "French,",
+     "hold": 1.6,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "berlin",
+   "say": "But Berlin sits deep inside the Soviet zone. So the city is cut four ways too.",
+   "camera": {
+    "center": [
+     13.2,
+     52.4
+    ],
+    "span": 4.5,
+    "pitch": 50,
+    "yaw": -8
+   },
+   "actions": [
+    {
+     "type": "marker",
+     "text": "Berlin",
+     "at": [
+      13.4,
+      52.52
+     ],
+     "atWord": "Berlin",
+     "hold": 2.2
+    },
+    {
+     "type": "declare",
+     "id": "WB",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": true,
+     "atWord": "four"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "WB"
+     ],
+     "atWord": "four"
+    },
+    {
+     "type": "label",
+     "text": "3 western sectors",
+     "at": [
+      13.2,
+      52.47
+     ],
+     "atWord": "four",
+     "hold": 1.6,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "blockade",
+   "say": "In {1948|nineteen forty-eight}, Stalin blockades West Berlin. For almost a year, the Allies fly everything in.",
+   "camera": {
+    "center": [
+     11.6,
+     52.3
+    ],
+    "span": 6.5,
+    "pitch": 50,
+    "yaw": 10
+   },
+   "date": "1948-06-24",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "Berlin Blockade, 1948–49",
+     "atWord": "In"
+    },
+    {
+     "type": "backdrop",
+     "src": "episodes/germany-split/art/bg-airlift.jpg",
+     "focus": "50% 25%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.32,
+     "atWord": "In"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "WB"
+     ],
+     "atWord": "blockades"
+    },
+    {
+     "type": "label",
+     "text": "blockaded",
+     "at": [
+      13.3,
+      52.75
+     ],
+     "atWord": "blockades",
+     "hold": 2.2,
+     "plate": true
+    },
+    {
+     "type": "path",
+     "coords": [
+      [
+       8.68,
+       50.11
+      ],
+      [
+       13.4,
+       52.47
+      ]
+     ],
+     "atWord": "fly",
+     "dur": 0.7,
+     "hold": 1.3,
+     "color": "#FFC94D",
+     "width": 4,
+     "height": 1.6
+    },
+    {
+     "type": "path",
+     "coords": [
+      [
+       9.73,
+       52.37
+      ],
+      [
+       13.38,
+       52.5
+      ]
+     ],
+     "atWord": "everything",
+     "dur": 0.6,
+     "hold": 0.9,
+     "color": "#FFC94D",
+     "width": 4,
+     "height": 1.6
+    },
+    {
+     "type": "label",
+     "text": "airlift",
+     "at": [
+      10.6,
+      51.6
+     ],
+     "atWord": "fly",
+     "hold": 1.3,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "states",
+   "say": "In {1949|nineteen forty-nine}, the zones become two countries: West Germany and East Germany.",
+   "camera": {
+    "center": [
+     10.6,
+     51.3
+    ],
+    "span": 11.5,
+    "pitch": 56,
+    "yaw": -6
+   },
+   "date": "1949-10-07",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "two German states",
+     "atWord": "In"
+    },
+    {
+     "type": "declare",
+     "id": "US",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": false,
+     "atWord": "West"
+    },
+    {
+     "type": "declare",
+     "id": "UK",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": true,
+     "atWord": "West"
+    },
+    {
+     "type": "declare",
+     "id": "FR",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": true,
+     "atWord": "West"
+    },
+    {
+     "type": "declare",
+     "id": "SOV",
+     "noLabel": true,
+     "color": "#E0565B",
+     "quiet": false,
+     "atWord": "East"
+    },
+    {
+     "type": "declare",
+     "id": "EB",
+     "noLabel": true,
+     "color": "#A63A42",
+     "quiet": true,
+     "atWord": "East"
+    },
+    {
+     "type": "label",
+     "text": "West Germany",
+     "at": [
+      8.6,
+      51.0
+     ],
+     "atWord": "West",
+     "hold": 2.4,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "East Germany",
+     "at": [
+      12.6,
+      51.4
+     ],
+     "atWord": "East",
+     "hold": 1.6,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "island",
+   "say": "West Berlin is now an island, about {100|a hundred} miles inside the East.",
+   "camera": {
+    "center": [
+     12.4,
+     52.4
+    ],
+    "span": 5.5,
+    "pitch": 54,
+    "yaw": 14
+   },
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/germany-split/art/bg-wall.jpg",
+     "focus": "40% 40%",
+     "zoom": [
+      1.08,
+      1.2
+     ],
+     "dim": 0.32,
+     "atWord": "West"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "WB"
+     ],
+     "atWord": "island,"
+    },
+    {
+     "type": "path",
+     "coords": [
+      [
+       10.9,
+       52.42
+      ],
+      [
+       13.12,
+       52.47
+      ]
+     ],
+     "atWord": "miles",
+     "dur": 0.8,
+     "hold": 1.8,
+     "color": "#FFFFFF",
+     "width": 4,
+     "height": 1.6
+    },
+    {
+     "type": "label",
+     "text": "~100 mi",
+     "at": [
+      11.9,
+      52.62
+     ],
+     "atWord": "miles",
+     "hold": 1.8,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "leave",
+   "say": "By {1961|nineteen sixty-one}, about {2.7 million|two point seven million} people have left the East. Many through Berlin.",
+   "camera": {
+    "center": [
+     11.2,
+     51.8
+    ],
+    "span": 8,
+    "pitch": 52,
+    "yaw": -8
+   },
+   "date": "1961",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "the exodus, 1949–61",
+     "atWord": "By"
+    },
+    {
+     "type": "units",
+     "kind": "crowd",
+     "at": [
+      10.2,
+      51.9
+     ],
+     "count": 14,
+     "spread": 90,
+     "size": 40,
+     "approach": [
+      330,
+      0
+     ],
+     "atWord": "people",
+     "hold": 3.2,
+     "caption": "leaving the East"
+    },
+    {
+     "type": "bigNumber",
+     "value": 2.7,
+     "decimals": 1,
+     "suffix": " million",
+     "label": "left the East, 1949–61",
+     "y": 1000,
+     "atWord": "people",
+     "hold": 0.9,
+     "dur": 0.6
+    },
+    {
+     "type": "callout",
+     "text": "THE BUYOUTS",
+     "sub": "coming: 1963 →",
+     "size": 56,
+     "y": 1010,
+     "atWord": "through",
+     "hold": 0.9
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "WB"
+     ],
+     "atWord": "Berlin."
+    }
+   ]
+  },
+  {
+   "id": "wall",
+   "say": "So on {13 August 1961|August thirteenth, nineteen sixty-one}, the East walls West Berlin in.",
+   "camera": {
+    "center": [
+     13.5,
+     52.74
+    ],
+    "span": 0.95,
+    "pitch": 50,
+    "cut": true,
+    "yaw": -10
+   },
+   "date": "1961-08-13",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "the Berlin Wall",
+     "atWord": "So"
+    },
+    {
+     "type": "path",
+     "coords": [
+      [
+       13.0883,
+       52.4196
+      ],
+      [
+       13.0974,
+       52.4094
+      ],
+      [
+       13.1009,
+       52.4138
+      ],
+      [
+       13.1062,
+       52.4096
+      ],
+      [
+       13.1118,
+       52.4105
+      ],
+      [
+       13.1248,
+       52.3969
+      ],
+      [
+       13.1302,
+       52.3905
+      ],
+      [
+       13.1311,
+       52.3873
+      ],
+      [
+       13.1304,
+       52.3904
+      ],
+      [
+       13.1589,
+       52.3939
+      ],
+      [
+       13.1712,
+       52.3978
+      ],
+      [
+       13.1592,
+       52.4028
+      ],
+      [
+       13.2251,
+       52.4211
+      ],
+      [
+       13.2498,
+       52.405
+      ],
+      [
+       13.2968,
+       52.4163
+      ],
+      [
+       13.3433,
+       52.4117
+      ],
+      [
+       13.372,
+       52.3938
+      ],
+      [
+       13.3873,
+       52.3886
+      ],
+      [
+       13.4208,
+       52.3761
+      ],
+      [
+       13.4187,
+       52.41
+      ],
+      [
+       13.468,
+       52.42
+      ],
+      [
+       13.516,
+       52.4018
+      ],
+      [
+       13.5184,
+       52.4229
+      ],
+      [
+       13.5071,
+       52.4291
+      ],
+      [
+       13.457,
+       52.4592
+      ],
+      [
+       13.4785,
+       52.465
+      ],
+      [
+       13.4706,
+       52.4769
+      ],
+      [
+       13.4397,
+       52.4899
+      ],
+      [
+       13.4294,
+       52.5086
+      ],
+      [
+       13.4141,
+       52.504
+      ],
+      [
+       13.3789,
+       52.5069
+      ],
+      [
+       13.3769,
+       52.5196
+      ],
+      [
+       13.3738,
+       52.5277
+      ],
+      [
+       13.3797,
+       52.5401
+      ],
+      [
+       13.4035,
+       52.5402
+      ],
+      [
+       13.3964,
+       52.5609
+      ],
+      [
+       13.3476,
+       52.5901
+      ],
+      [
+       13.3702,
+       52.5991
+      ],
+      [
+       13.3752,
+       52.6142
+      ],
+      [
+       13.3367,
+       52.6226
+      ],
+      [
+       13.3026,
+       52.6272
+      ],
+      [
+       13.3058,
+       52.6374
+      ],
+      [
+       13.3004,
+       52.6535
+      ],
+      [
+       13.2828,
+       52.6607
+      ],
+      [
+       13.2622,
+       52.6407
+      ],
+      [
+       13.2642,
+       52.6269
+      ],
+      [
+       13.2168,
+       52.6202
+      ],
+      [
+       13.2189,
+       52.5924
+      ],
+      [
+       13.2054,
+       52.5869
+      ],
+      [
+       13.1435,
+       52.5897
+      ],
+      [
+       13.128,
+       52.5831
+      ],
+      [
+       13.1496,
+       52.5834
+      ],
+      [
+       13.1458,
+       52.5606
+      ],
+      [
+       13.1305,
+       52.556
+      ],
+      [
+       13.1174,
+       52.5171
+      ],
+      [
+       13.1688,
+       52.5092
+      ],
+      [
+       13.1177,
+       52.4773
+      ],
+      [
+       13.1127,
+       52.4577
+      ],
+      [
+       13.1232,
+       52.4387
+      ],
+      [
+       13.0993,
+       52.4253
+      ],
+      [
+       13.0883,
+       52.4196
+      ]
+     ],
+     "atWord": "walls",
+     "dur": 1.6,
+     "hold": 12,
+     "color": "#F4F1EA",
+     "width": 4.5,
+     "height": 1.55
+    },
+    {
+     "type": "shake",
+     "amount": 12,
+     "atWord": "walls"
+    },
+    {
+     "type": "declare",
+     "id": "SOV",
+     "noLabel": true,
+     "color": "#7A2E34",
+     "quiet": true,
+     "atWord": "So"
+    },
+    {
+     "type": "label",
+     "text": "West Berlin",
+     "at": [
+      13.22,
+      52.47
+     ],
+     "atWord": "13",
+     "hold": 2.4,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "East Berlin",
+     "at": [
+      13.56,
+      52.53
+     ],
+     "atWord": "13",
+     "hold": 2.4,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "dead",
+   "say": "At least {140|a hundred and forty} people die at the Wall.",
+   "camera": {
+    "center": [
+     13.5,
+     52.74
+    ],
+    "span": 0.85,
+    "pitch": 50,
+    "yaw": 8
+   },
+   "actions": [
+    {
+     "type": "callout",
+     "text": "AT LEAST 140",
+     "sub": "died at the Wall · 1961–1989",
+     "size": 64,
+     "y": 1010,
+     "atWord": "least",
+     "hold": 2.2
+    }
+   ]
+  },
+  {
+   "id": "prison",
+   "say": "Many who try to flee and fail end up in prison.",
+   "camera": {
+    "center": [
+     13.5,
+     52.74
+    ],
+    "span": 1.05,
+    "pitch": 54,
+    "yaw": -4
+   },
+   "actions": [
+    {
+     "type": "label",
+     "text": "East Berlin",
+     "at": [
+      13.62,
+      52.6
+     ],
+     "atWord": "flee",
+     "hold": 1.4,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "buy",
+   "say": "From {1963|nineteen sixty-three}, West Germany buys them out. {40,000|Forty thousand} marks a head, at first.",
+   "camera": {
+    "center": [
+     11.4,
+     51.6
+    ],
+    "span": 9,
+    "pitch": 54,
+    "yaw": 10,
+    "cut": true
+   },
+   "date": "1963",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "prisoner buyouts",
+     "atWord": "From"
+    },
+    {
+     "type": "pulse",
+     "ids": [
+      "US",
+      "UK",
+      "FR"
+     ],
+     "atWord": "buys"
+    },
+    {
+     "type": "declare",
+     "id": "SOV",
+     "noLabel": true,
+     "color": "#E0565B",
+     "quiet": true,
+     "atWord": "From"
+    },
+    {
+     "type": "units",
+     "kind": "crowd",
+     "at": [
+      10.0,
+      51.4
+     ],
+     "count": 10,
+     "spread": 70,
+     "size": 38,
+     "approach": [
+      300,
+      -20
+     ],
+     "atWord": "buys",
+     "hold": 2.2,
+     "caption": "bought free"
+    },
+    {
+     "type": "bigNumber",
+     "value": 40000,
+     "prefix": "DM ",
+     "label": "per prisoner, at first",
+     "y": 1000,
+     "atWord": "40,000",
+     "hold": 2.6
+    }
+   ]
+  },
+  {
+   "id": "total",
+   "say": "By the end: {33,755|thirty-three thousand, seven hundred and fifty-five} prisoners. Almost {3.5|three and a half} billion marks.",
+   "camera": {
+    "center": [
+     11.4,
+     51.6
+    ],
+    "span": 10,
+    "pitch": 56,
+    "yaw": -6
+   },
+   "date": "1989",
+   "actions": [
+    {
+     "type": "bigNumber",
+     "value": 33755,
+     "from": 0,
+     "label": "political prisoners bought free",
+     "y": 1000,
+     "atWord": "33,755",
+     "hold": 2.8
+    },
+    {
+     "type": "callout",
+     "text": "ALMOST DM 3.5 BILLION",
+     "sub": "cash and goods · 1963–1989",
+     "size": 60,
+     "y": 1010,
+     "atWord": "Almost",
+     "hold": 1.7,
+     "stamp": "PAID",
+     "stampWord": "marks."
+    }
+   ]
+  },
+  {
+   "id": "open",
+   "say": "On {9 November 1989|November ninth, nineteen eighty-nine}, the Wall opens.",
+   "camera": {
+    "center": [
+     13.5,
+     52.74
+    ],
+    "span": 1.05,
+    "pitch": 50,
+    "yaw": 12,
+    "cut": true
+   },
+   "date": "1989-11-09",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "the Wall falls",
+     "atWord": "On"
+    },
+    {
+     "type": "backdrop",
+     "src": "episodes/germany-split/art/bg-1989.jpg",
+     "focus": "50% 45%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.25,
+     "atWord": "On"
+    },
+    {
+     "type": "path",
+     "coords": [
+      [
+       13.0883,
+       52.4196
+      ],
+      [
+       13.0974,
+       52.4094
+      ],
+      [
+       13.1009,
+       52.4138
+      ],
+      [
+       13.1062,
+       52.4096
+      ],
+      [
+       13.1118,
+       52.4105
+      ],
+      [
+       13.1248,
+       52.3969
+      ],
+      [
+       13.1302,
+       52.3905
+      ],
+      [
+       13.1311,
+       52.3873
+      ],
+      [
+       13.1304,
+       52.3904
+      ],
+      [
+       13.1589,
+       52.3939
+      ],
+      [
+       13.1712,
+       52.3978
+      ],
+      [
+       13.1592,
+       52.4028
+      ],
+      [
+       13.2251,
+       52.4211
+      ],
+      [
+       13.2498,
+       52.405
+      ],
+      [
+       13.2968,
+       52.4163
+      ],
+      [
+       13.3433,
+       52.4117
+      ],
+      [
+       13.372,
+       52.3938
+      ],
+      [
+       13.3873,
+       52.3886
+      ],
+      [
+       13.4208,
+       52.3761
+      ],
+      [
+       13.4187,
+       52.41
+      ],
+      [
+       13.468,
+       52.42
+      ],
+      [
+       13.516,
+       52.4018
+      ],
+      [
+       13.5184,
+       52.4229
+      ],
+      [
+       13.5071,
+       52.4291
+      ],
+      [
+       13.457,
+       52.4592
+      ],
+      [
+       13.4785,
+       52.465
+      ],
+      [
+       13.4706,
+       52.4769
+      ],
+      [
+       13.4397,
+       52.4899
+      ],
+      [
+       13.4294,
+       52.5086
+      ],
+      [
+       13.4141,
+       52.504
+      ],
+      [
+       13.3789,
+       52.5069
+      ],
+      [
+       13.3769,
+       52.5196
+      ],
+      [
+       13.3738,
+       52.5277
+      ],
+      [
+       13.3797,
+       52.5401
+      ],
+      [
+       13.4035,
+       52.5402
+      ],
+      [
+       13.3964,
+       52.5609
+      ],
+      [
+       13.3476,
+       52.5901
+      ],
+      [
+       13.3702,
+       52.5991
+      ],
+      [
+       13.3752,
+       52.6142
+      ],
+      [
+       13.3367,
+       52.6226
+      ],
+      [
+       13.3026,
+       52.6272
+      ],
+      [
+       13.3058,
+       52.6374
+      ],
+      [
+       13.3004,
+       52.6535
+      ],
+      [
+       13.2828,
+       52.6607
+      ],
+      [
+       13.2622,
+       52.6407
+      ],
+      [
+       13.2642,
+       52.6269
+      ],
+      [
+       13.2168,
+       52.6202
+      ],
+      [
+       13.2189,
+       52.5924
+      ],
+      [
+       13.2054,
+       52.5869
+      ],
+      [
+       13.1435,
+       52.5897
+      ],
+      [
+       13.128,
+       52.5831
+      ],
+      [
+       13.1496,
+       52.5834
+      ],
+      [
+       13.1458,
+       52.5606
+      ],
+      [
+       13.1305,
+       52.556
+      ],
+      [
+       13.1174,
+       52.5171
+      ],
+      [
+       13.1688,
+       52.5092
+      ],
+      [
+       13.1177,
+       52.4773
+      ],
+      [
+       13.1127,
+       52.4577
+      ],
+      [
+       13.1232,
+       52.4387
+      ],
+      [
+       13.0993,
+       52.4253
+      ],
+      [
+       13.0883,
+       52.4196
+      ]
+     ],
+     "from": 1,
+     "atWord": "On",
+     "dur": 0.1,
+     "hold": 2.2,
+     "color": "#F4F1EA",
+     "width": 4.5,
+     "height": 1.55
+    },
+    {
+     "type": "shake",
+     "amount": 14,
+     "atWord": "opens."
+    },
+    {
+     "type": "declare",
+     "id": "SOV",
+     "noLabel": true,
+     "color": "#7A2E34",
+     "quiet": true,
+     "atWord": "On"
+    },
+    {
+     "type": "declare",
+     "id": "WB",
+     "noLabel": true,
+     "color": "#F2C14E",
+     "quiet": true,
+     "atWord": "opens."
+    },
+    {
+     "type": "declare",
+     "id": "EB",
+     "noLabel": true,
+     "color": "#F2C14E",
+     "quiet": true,
+     "atWord": "opens."
+    }
+   ]
+  },
+  {
+   "id": "one",
+   "say": "On {3 October 1990|October third, nineteen ninety}, Germany is one country again.",
+   "camera": {
+    "center": [
+     10.6,
+     51.3
+    ],
+    "span": 11.5,
+    "pitch": 56
+   },
+   "date": "1990-10-03",
+   "actions": [
+    {
+     "type": "chapter",
+     "text": "reunification",
+     "atWord": "On"
+    },
+    {
+     "type": "declare",
+     "id": "US",
+     "noLabel": true,
+     "color": "#F2C14E",
+     "quiet": false,
+     "atWord": "one"
+    },
+    {
+     "type": "declare",
+     "id": "UK",
+     "noLabel": true,
+     "color": "#F2C14E",
+     "quiet": true,
+     "atWord": "one"
+    },
+    {
+     "type": "declare",
+     "id": "FR",
+     "noLabel": true,
+     "color": "#F2C14E",
+     "quiet": true,
+     "atWord": "one"
+    },
+    {
+     "type": "declare",
+     "id": "SOV",
+     "noLabel": true,
+     "color": "#F2C14E",
+     "quiet": true,
+     "atWord": "one"
+    },
+    {
+     "type": "label",
+     "text": "Germany",
+     "at": [
+      10.4,
+      51.2
+     ],
+     "atWord": "one",
+     "hold": 2.0,
+     "plate": true
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "say": "But for twenty-six years, quietly,",
+   "camera": {
+    "center": [
+     11.4,
+     51.0
+    ],
+    "span": 14,
+    "pitch": 56
+   },
+   "hideDate": true,
+   "actions": [
+    {
+     "type": "backdrop",
+     "src": "episodes/germany-split/art/bg-wall.jpg",
+     "focus": "50% 35%",
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "dim": 0.32,
+     "atWord": "But"
+    },
+    {
+     "type": "declare",
+     "id": "US",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": true,
+     "atWord": "twenty-six"
+    },
+    {
+     "type": "declare",
+     "id": "UK",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": true,
+     "atWord": "twenty-six"
+    },
+    {
+     "type": "declare",
+     "id": "FR",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": true,
+     "atWord": "twenty-six"
+    },
+    {
+     "type": "declare",
+     "id": "WB",
+     "noLabel": true,
+     "color": "#5B8DEF",
+     "quiet": true,
+     "atWord": "twenty-six"
+    },
+    {
+     "type": "declare",
+     "id": "SOV",
+     "noLabel": true,
+     "color": "#E0565B",
+     "quiet": true,
+     "atWord": "twenty-six"
+    },
+    {
+     "type": "declare",
+     "id": "EB",
+     "noLabel": true,
+     "color": "#A63A42",
+     "quiet": true,
+     "atWord": "twenty-six"
+    },
+    {
+     "type": "label",
+     "text": "West Germany",
+     "at": [
+      8.3,
+      50.4
+     ],
+     "atWord": "quietly,",
+     "hold": 3,
+     "plate": true
+    },
+    {
+     "type": "label",
+     "text": "East Germany",
+     "at": [
+      13.1,
+      51.6
+     ],
+     "atWord": "quietly,",
+     "hold": 3,
+     "plate": true
+    },
+    {
+     "type": "callout",
+     "text": "33,755 PEOPLE",
+     "sub": "bought free · 1963–1989",
+     "size": 64,
+     "y": 1010,
+     "atWord": "twenty-six",
+     "hold": 3
+    }
+   ]
+  }
+ ]
+}

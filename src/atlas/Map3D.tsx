@@ -67,7 +67,7 @@ function ribbon(points: [number, number][], hw: number, y: number): THREE.Buffer
   return g;
 }
 
-export const Map3D: React.FC<{ world: AtlasWorld; geo: GeoData; t: number; actions: TimedAction[]; pal: SeriesPalette; shot: Shot; lift: Lift }> = ({ world, geo, t, actions, pal, shot, lift }) => {
+export const Map3D: React.FC<{ world: AtlasWorld; geo: GeoData; t: number; actions: TimedAction[]; pal: SeriesPalette; shot: Shot; lift: Lift; see?: boolean }> = ({ world, geo, t, actions, pal, shot, lift, see }) => {
   const h = world.h, hLand = h * 0.28;
   const geos = useMemo(() => {
     const m = new Map<string, Geo>();
@@ -104,21 +104,25 @@ export const Map3D: React.FC<{ world: AtlasWorld; geo: GeoData; t: number; actio
     const evs = actions.filter((a) => (a.type === 'reveal' || a.type === 'conceal') && (a as any).ids.includes(id) && a.t <= t).sort((a, b) => a.t - b.t);
     const last = evs[evs.length - 1];
     if (!last) return f.properties?.hidden ? 0 : 1;
+    if (last.t <= 0.05) return last.type === 'reveal' ? 1 : 0; // frame-0 state: already there
     return last.type === 'reveal' ? ease.back(ramp(t, last.t, 0.6), 1.2) : 1 - ease.in3(ramp(t, last.t + 0.35, 0.5));
   };
 
   const unit = shot.dist * 0.01; // one "screen-constant" world unit, for annotation widths
   return (
     <>
-      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[shot.target[0], 0, shot.target[2]]} receiveShadow>
-        <planeGeometry args={[shot.dist * 40, shot.dist * 40]} />
-        <meshLambertMaterial color={pal.bgGlow} />
-      </mesh>
-      <lineSegments geometry={grat}><lineBasicMaterial color={pal.grid} /></lineSegments>
+      {/* see-through mode: no sea and no graticule, the land floats over the backdrop */}
+      {!see && (
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[shot.target[0], 0, shot.target[2]]} receiveShadow>
+          <planeGeometry args={[shot.dist * 40, shot.dist * 40]} />
+          <meshLambertMaterial color={pal.bgGlow} />
+        </mesh>
+      )}
+      {!see && <lineSegments geometry={grat}><lineBasicMaterial color={pal.grid} /></lineSegments>}
 
       {scenery.map((f) => {
         const id = String(f.id), c = PALETTE.static[id];
-        return <Slab key={id} g={geos.get(id)!} top={c ?? pal.surface} side={shade(c ?? pal.surface, -0.45)} edge={c ? shade(c, -0.6) : pal.surfaceEdge} cast={false} />;
+        return <Slab key={id} g={geos.get(id)!} top={c ?? pal.surface} side={shade(c ?? pal.surface, -0.45)} edge={c ? shade(c, -0.6) : pal.surfaceEdge} cast={false} opacity={see ? 0.5 : 1} />;
       })}
 
       {outline && footprint > 0.01 && (
@@ -142,11 +146,12 @@ export const Map3D: React.FC<{ world: AtlasWorld; geo: GeoData; t: number; actio
       {ghosts.map((g, i) => {
         const f = geo.features.find((x) => x.id === g.id); if (!f) return null;
         const hold = g.hold ?? 3;
-        const o = Math.min(ramp(t, g.t, 0.4), 1 - ramp(t, g.t + hold, 0.5));
+        const o = Math.min(g.t <= 0.05 ? 1 : ramp(t, g.t, 0.4), 1 - ramp(t, g.t + hold, 0.5)); // frame-0 states are already there
         if (t < g.t || o <= 0.01) return null;
         const piece = world.pieces.get(String(f.id))!;
         if ((f.properties as any)?.lines) {
-          return <group key={`g${i}`} position={[0, 0.004, 0]}><lineSegments geometry={geos.get(String(f.id))!.edge}><lineBasicMaterial color="#FFFFFF" transparent opacity={0.9 * o} /></lineSegments></group>;
+          // above the subject pieces, which stand up to ~0.75 h above their own thickness once claimed
+          return <group key={`g${i}`} position={[0, h * 0.95, 0]}><lineSegments geometry={geos.get(String(f.id))!.edge}><lineBasicMaterial color="#FFFFFF" transparent opacity={0.9 * o} /></lineSegments></group>;
         }
         const s = 1 + 0.6 * (1 - ease.out3(ramp(t, g.t, 0.6)));
         const c = piece.centroid;
@@ -171,7 +176,8 @@ export const Map3D: React.FC<{ world: AtlasWorld; geo: GeoData; t: number; actio
         const prog = from + (1 - from) * ease.inOut3(ramp(t, p.t, p.dur ?? 1.4));
         const o = 1 - ramp(t, end, 0.5);
         const hw = unit * ((p.width ?? 7) / 7) * 0.55;
-        const g = ribbon(pts, hw, h * 1.25 + 0.004), gShadow = ribbon(pts, hw * 1.7, h * 1.25);
+        const py = h * ((p as any).height ?? 1.25); // `height` (in piece thicknesses) lifts a ribbon above raised pieces; default unchanged
+        const g = ribbon(pts, hw, py + 0.004), gShadow = ribbon(pts, hw * 1.7, py);
         const n = Math.max(0, Math.floor((pts.length - 1) * clamp01(prog))) * 6;
         g.setDrawRange(0, n); gShadow.setDrawRange(0, n);
         return (

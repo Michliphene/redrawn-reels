@@ -14,7 +14,7 @@ const studio = readJson(path.join(ROOT, 'public/studio.json')).series;
 const slug = (s) => String(s ?? '').toLowerCase().replace(/[^a-z0-9]/g, '');
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 
-const MAP_ACTIONS = new Set(['declare', 'pulse', 'label', 'marker', 'date', 'dissolve', 'allLabels', 'units', 'portrait', 'flagSwap', 'shake', 'ghost', 'path', 'bigNumber', 'archive', 'callout', 'region', 'sticker', 'chapter', 'recolor', 'reveal', 'conceal', 'pointer']);
+const MAP_ACTIONS = new Set(['declare', 'pulse', 'label', 'marker', 'date', 'dissolve', 'allLabels', 'units', 'portrait', 'flagSwap', 'shake', 'ghost', 'path', 'bigNumber', 'archive', 'callout', 'region', 'sticker', 'chapter', 'recolor', 'reveal', 'conceal', 'pointer', 'backdrop']);
 const MONEY_ACTIONS = { product: ['pulse', 'ghost'], grid: ['fill', 'hint', 'rest'], slice: ['cut'], bars: ['big', 'bar'], card: ['stat'], people: ['light'], lines: ['line'] };
 const SAFE = { top: 250, bottom: 1440 };
 
@@ -134,6 +134,7 @@ export function validate(id) {
       for (const code of [a.flag, a.from, a.to].filter((x) => typeof x === 'string')) if (comp === 'Episode' && (a.type !== 'path') && !fs.existsSync(path.join(ROOT, 'public/assets/flags', `${code}.svg`))) Wn(`${where}: flag "${code}" has no public/assets/flags/${code}.svg (it will be skipped)`);
       if (a.type === 'portrait' && !fs.existsSync(path.join(ROOT, 'public/assets/portraits', `${a.key}.jpg`))) Wn(`${where}: portrait "${a.key}" has no image (the card will be skipped)`);
       if (a.emoji && !['json', 'png'].some((x) => fs.existsSync(path.join(ROOT, 'public/assets/emoji', `${a.emoji}.${x}`)))) Wn(`${where}: emoji "${a.emoji}" not in public/assets/emoji (it will be skipped)`);
+      if (a.type === 'backdrop' && !fs.existsSync(path.join(ROOT, 'public', a.src ?? ''))) E(`${where}: backdrop public/${a.src} not found`);
       if (a.type === 'archive' && a.src && !fs.existsSync(path.join(ROOT, 'public', a.src))) Wn(`${where}: image public/${a.src} not found`);
       // layout: DA v2 keeps everything readable inside the platform safe area
       if ((spec.da ?? 1) >= 2 && typeof a.y === 'number' && (a.y < SAFE.top || a.y > SAFE.bottom - 60)) Wn(`${where}: y=${a.y} is outside the safe area (${SAFE.top}–${SAFE.bottom}): the platform interface will cover it`);

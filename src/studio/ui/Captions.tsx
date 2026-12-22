@@ -25,25 +25,59 @@ function paginate(timings: Timings, maxChars: number, maxLines: number, hidden: 
     const total = ws.map((w) => w.w).join(' ').length;
     if (total <= maxChars || ws.length === 1 || maxLines === 1) lines.push(ws);
     else {
-      let best = 1, bestDiff = Infinity;
+      // if no break keeps both lines under maxChars, take the one with the shortest longer line (never a lone word)
+      let best = 1, bestDiff = Infinity, fb = 1, fbMax = Infinity;
       for (let i = 1; i < ws.length; i++) {
         const a = ws.slice(0, i).map((w) => w.w).join(' ').length, b = ws.slice(i).map((w) => w.w).join(' ').length;
         if (a <= maxChars && b <= maxChars && Math.abs(a - b) < bestDiff) { best = i; bestDiff = Math.abs(a - b); }
+        if (Math.max(a, b) < fbMax) { fb = i; fbMax = Math.max(a, b); }
       }
+      if (bestDiff === Infinity) best = fb;
       lines.push(ws.slice(0, best), ws.slice(best));
     }
     pages.push({ words: ws, lines });
   };
-  for (const b of timings.beats) {
-    let cur: Word[] = [];
-    for (const w of b.words.filter((x) => !(hidden[b.id] ?? []).includes(x.w))) {
-      const len = cur.map((x) => x.w).join(' ').length + w.w.length + 1;
-      if (cur.length && len > maxChars * maxLines - 2) { close(cur); cur = []; }
-      cur.push(w);
-      if (/[.,:;!?…—]$/.test(w.w)) { close(cur); cur = []; }
+  const cap = maxChars * maxLines - 2;
+  const chars = (ws: Word[]) => ws.map((x) => x.w).join(' ').length;
+  // 1. clauses (split at punctuation); a clause too long for one page is cut into near-equal parts, so no
+  //    page is a lone orphan word ("Guadalupe / Hidalgo.", "two / hundred million")
+  const chunks: Word[][] = [];
+  let clause: Word[] = []; // a clause may run across a beat boundary ("worth over two | hundred million dollars.")
+  {
+    const flush = () => {
+      if (!clause.length) return;
+      const n = Math.ceil(chars(clause) / cap);
+      if (n <= 1) chunks.push(clause);
+      else {
+        const target = chars(clause) / n;
+        let part: Word[] = [];
+        clause.forEach((w, i) => {
+          if (part.length && chars([...part, w]) > target + 4 && clause.length - i >= 2) { chunks.push(part); part = []; }
+          part.push(w);
+        });
+        chunks.push(part);
+      }
+      clause = [];
+    };
+    for (const b of timings.beats) {
+      for (const w of b.words.filter((x) => !(hidden[b.id] ?? []).includes(x.w))) {
+        clause.push(w);
+        if (/[.,:;!?…—]$/.test(w.w)) flush();
+      }
     }
-    close(cur);
+    flush();
   }
+  // 2. a flash page (one word, or on screen under a second) joins its neighbour when both fit on one page,
+  //    so lists ("Nevada, Utah,", "Los Angeles, San Francisco,") read as one phrase
+  const dur = (ws: Word[]) => ws[ws.length - 1].end - ws[0].start;
+  const short = (ws: Word[]) => ws.length === 1 || dur(ws) < 1.0;
+  const merged: Word[][] = [];
+  for (const c of chunks) {
+    const prev = merged[merged.length - 1];
+    if (prev && (short(prev) || short(c)) && chars([...prev, ...c]) <= cap && c[0].start - prev[prev.length - 1].end < 0.6) prev.push(...c);
+    else merged.push([...c]);
+  }
+  merged.forEach(close);
   return pages;
 }
 

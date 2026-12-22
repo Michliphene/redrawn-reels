@@ -60,7 +60,7 @@ const DESIGN: Record<string, { palette: SeriesPalette; look: Look }> = {
       bg: '#05080F', bgGlow: '#16264A', surface: '#2B3759', surfaceEdge: '#141B30', grid: '#22335C',
       ink: '#F4F1EA', muted: '#8C93A8', accent: '#FFC94D', danger: '#E0565B', warn: '#F2994A',
     },
-    look: { px: 3, levels: 7, dither: 1, outline: 0.8, scan: 0, vignette: 0.62, grain: 0 },
+    look: { px: 1.5, levels: 7, dither: 1, outline: 0.8, scan: 0, vignette: 0.62, grain: 0 }, // px 1.5 since EP 10 (was 3): finer world, same signature
   },
   receipts: {
     palette: {

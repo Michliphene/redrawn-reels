@@ -1,11 +1,11 @@
 import React, { useMemo } from 'react';
-import { AbsoluteFill, Audio, interpolate, staticFile, useCurrentFrame } from 'remotion';
+import { AbsoluteFill, Audio, Img, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import type { GeoProjection } from 'd3-geo';
 import type { EpisodeProps } from '../lib/types';
 import { schedule } from '../lib/schedule';
 import { applySkin, setPalette } from '../lib/theme';
 import { FPS, ZONES, SAFE } from '../studio/tokens';
-import { seriesOf } from '../studio/series';
+import { seriesOf, type Look } from '../studio/series';
 import { FONT, loadFonts } from '../studio/fonts';
 import { drift, ease, ramp, shake } from '../studio/motion';
 import { lerpShot, makeCamera, projector, shotAt, type Shot, type ShotKey } from '../studio/three/rig';
@@ -35,7 +35,7 @@ import { directedShot } from '../studio/direction';
  * Optional v2 fields of episode.json: `da: 2`, `whisper` (quiet line under the title), `keywords` (caption
  * words to highlight), `world: {center, thickness}`, and on a camera: `pitch`, `yaw`, `fov`, `roll`, `cut`.
  */
-export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; cover?: boolean; guides?: boolean }> = ({ episodeId, spec, timings, geo, credits, lottieKeys, cover, guides }) => {
+export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; cover?: boolean; guides?: boolean; look?: Partial<Look>; backdropMode?: 'band' | 'see' }> = ({ episodeId, spec, timings, geo, credits, lottieKeys, cover, guides, look: lookProp, backdropMode }) => {
   loadFonts();
   const frame = useCurrentFrame();
   const t = frame / FPS;
@@ -45,6 +45,8 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
   applySkin({ font: `'${FONT.displayCondensed}', '${FONT.legacy}'`, text: pal.ink, muted: pal.muted, accent: pal.accent, radius: 0, shadow: '10px 10px 0 rgba(0,0,0,0.5)', inset: SAFE.left,
     photo: 'print', photoTones: [pal.bg, pal.surfaceEdge, pal.surface, pal.muted, pal.ink] });
   const sx = spec as any;
+  // `look` (episode.json or render props) overrides the series finish, e.g. {"px": 1.5} for a finer world
+  const look: Look = { ...series.look, ...(sx.look ?? {}), ...(lookProp ?? {}) };
   const audioId = sx.audio ?? episodeId;
 
   const sched = useMemo(() => {
@@ -71,7 +73,9 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
   const crane = (s: Shot, k: number): Shot => ({ ...s, pitch: s.pitch - (s.pitch - 21) * k, yaw: s.yaw + 17 * k, dist: s.dist * (1 - 0.42 * k) });
   const open = crane(keys[0].shot, 1);
   const k0 = cover ? 0 : 1 - ease.inOut3(ramp(t, 0.1, 1.7));
-  let shot = crane(shotAt(t, keys), k0);
+  // cover mode may frame the map its own way (`coverCamera`: {center, span, pitch, yaw}); the video is unaffected
+  const coverShot = cover && sx.coverCamera ? resolveShot(sx.coverCamera, world) : null;
+  let shot = coverShot ?? crane(shotAt(t, keys), k0);
   const back = ease.inOut3(ramp(t, end - 0.62, 0.5));
   if (back > 0) shot = lerpShot(shot, open, back);
   if (sx.direction) shot = directedShot(shotAt(t, keys), keys[0].shot, t, end, sx.direction, cover);
@@ -96,16 +100,27 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
   const headO = cover ? 0 : Math.min(ramp(t, hookEnd, 0.3), 1 - ramp(t, end - 0.5, 0.3)) * (legendOn ? 1 - ramp(t, legendAt!, 0.3) : 1);
   const chapters = useMemo(() => sched.actions.filter((a) => a.type === 'chapter').map((a) => ({ t: a.t, text: (a as any).text as string })), [sched]);
   const musicVol = (f: number) => interpolate(f / FPS, [0, 0.5, end - 3, end], [0.0, 0.22, 0.22, 0.3], { extrapolateRight: 'clamp' });
+  const backdrops = sched.actions.filter((a) => a.type === 'backdrop') as Extract<typeof sched.actions[number], { type: 'backdrop' }>[];
+  // Backdrop layout. "see" (EP 9): the board is see-through, land floats over the image.
+  // "band" (`backdropMode: "band"`): the board stays a whole opaque map (sea, neighbours, graticule) and the image only
+  // shows in the top band, fading into the table — the map never sits on top of faces or objects in the picture.
+  const bandMode = backdrops.length > 0 && (backdropMode ?? sx.backdropMode) === 'band';
+  const see = backdrops.length > 0 && !bandMode;
+  const band: [number, number] = sx.backdropBand ?? [0.14, 0.42];
+  const bandMask = `linear-gradient(180deg, transparent 0%, transparent ${band[0] * 100}%, black ${band[1] * 100}%, black 100%)`;
   const hidden = useMemo(() => Object.fromEntries(spec!.beats.filter((b: any) => b.hideCaptionWords).map((b: any) => [b.id, b.hideCaptionWords])), [spec]);
 
   return (
     <AbsoluteFill style={{ background: pal.bg }}>
-      <PixelStage look={series.look} camera={cam} bg={pal.bg} fog={[shot.dist * 1.12, shot.dist * 3.1]}>
-        <TableLight shot={shot} {...sx.direction?.light} />
-        <Map3D world={world} geo={geo!} t={t} actions={sched.actions} pal={pal} shot={shot} lift={lift} />
-        <Units3D groups={groups} t={t} />
-      </PixelStage>
-      <ReadabilityBands bg={pal.bg} />
+      {backdrops.length > 0 && <Backdrops items={backdrops} t={t} end={end} bg={pal.bg} height={bandMode ? band[1] + 0.06 : 1} />}
+      <AbsoluteFill style={bandMode ? { WebkitMaskImage: bandMask, maskImage: bandMask } : undefined}>
+        <PixelStage look={look} camera={cam} bg={pal.bg} see={see} fog={see ? [shot.dist * 0.92, shot.dist * 1.75] : [shot.dist * 1.12, shot.dist * 3.1]}>
+          <TableLight shot={shot} {...sx.direction?.light} />
+          <Map3D world={world} geo={geo!} t={t} actions={sched.actions} pal={pal} shot={shot} lift={lift} see={see} />
+          <Units3D groups={groups} t={t} />
+        </PixelStage>
+      </AbsoluteFill>
+      <ReadabilityBands bg={pal.bg} top={bandMode ? 0.5 : undefined} />
 
       <GeoTexts t={t} actions={sched.actions} projection={projection} />
       <Labels geo={geo!} projection={projection} t={t} actions={sched.actions} end={end} legend={spec!.legend ?? true} legendTop={ZONES.title.top + 44} legendInset={SAFE.left} declutter legendOut={end - 0.6} />
@@ -127,11 +142,41 @@ export const Atlas: React.FC<EpisodeProps & { credits?: Record<string, Credit>; 
       {!beat?.hideDate && <DateBlock dates={sched.dates} chapters={beat?.hideChapter ? [] : chapters} t={t} series={series} opacity={headO} />}
       {!cover && <Captions timings={timings!} t={t} accent={pal.accent} ink={pal.ink} keywords={sx.keywords ?? []} hidden={hidden} />}
 
-      <Grain amount={series.look.grain} />
+      <Grain amount={look.grain} />
       {guides && <Guides />}
       <Sfx actions={sched.actions} sparse={sx.direction?.sound === 'sparse'} />
       <Audio src={staticFile(`episodes/${audioId}/voice.wav`)} />
       <Audio src={staticFile(`episodes/${audioId}/music.wav`)} volume={musicVol} />
+    </AbsoluteFill>
+  );
+};
+
+/**
+ * Themed illustrations behind the board (cue `backdrop`). Each one cross-fades in over 0.8 s and pushes in slowly
+ * (Ken Burns), dimmed towards the series background so the board and type stay the loudest things on screen.
+ * The first backdrop is already there on frame 0; the reel returns to it in the last half second (loop).
+ */
+const Backdrops: React.FC<{ items: { src: string; t: number; focus?: string; zoom?: [number, number]; dim?: number }[]; t: number; end: number; bg: string; height?: number }> = ({ items, t, end, bg, height = 1 }) => {
+  const sorted = [...items].sort((a, b) => a.t - b.t);
+  const back = ramp(t, end - 0.62, 0.5);
+  return (
+    <AbsoluteFill style={{ height: `${height * 100}%`, overflow: 'hidden' }}>
+      {sorted.map((b, i) => {
+        const next = sorted[i + 1];
+        if (next && t > next.t + 0.9 && !(i === 0 && back > 0)) return null;
+        if (i > 0 && t < b.t) return null;
+        let o = i === 0 ? 1 : ease.inOut3(ramp(t, b.t, 0.8));
+        if (i > 0) o *= 1 - back;
+        const span = (next?.t ?? end) - b.t;
+        const [z0, z1] = b.zoom ?? [1.04, 1.14];
+        const z = z0 + (z1 - z0) * Math.min(1, Math.max(0, (t - b.t) / Math.max(1, span)));
+        return (
+          <AbsoluteFill key={i} style={{ opacity: o }}>
+            <Img src={staticFile(b.src)} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: b.focus ?? '50% 30%', transform: `scale(${z})`, transformOrigin: b.focus ?? '50% 30%' }} />
+            <AbsoluteFill style={{ background: bg, opacity: b.dim ?? 0.35 }} />
+          </AbsoluteFill>
+        );
+      })}
     </AbsoluteFill>
   );
 };

@@ -29,7 +29,7 @@ done
 EP="public/episodes/$ID"
 [ -f "$EP/episode.json" ] || { echo "!! $EP/episode.json not found" >&2; exit 1; }
 step() { echo "== $*"; }
-CHROME="${REMOTION_CHROME:-$(ls -d /opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell 2>/dev/null | head -1)}"
+CHROME="${REMOTION_CHROME:-$(ls -d /opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell 2>/dev/null | head -1 || true)}"
 
 # 1. pre-flight: unknown cue words, missing data, unsourced figures… before any voice credit is spent
 if [ "$VALIDATE" = 1 ]; then step "pre-flight"; node scripts/validate.mjs "$ID"; fi
@@ -44,6 +44,7 @@ sid = ep.get("seriesId") if ep.get("seriesId") in series else next((k for k, v i
 print(ep.get("composition") or (series[sid]["composition"] if sid else "Episode"), ep.get("audio") or sys.argv[1])
 PY
 )
+AUDIO="${AUDIO%$'\r'}"; COMP="${COMP%$'\r'}"  # Windows python prints CRLF
 AEP="public/episodes/$AUDIO"
 
 # 3. voice
