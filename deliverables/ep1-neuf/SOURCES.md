@@ -33,3 +33,6 @@ The film draws exactly 10,600 jasmine flowers and 336 roses (constants JAS and R
 
 ## Made here
 Voices: ElevenLabs (George, Liam, Lily). Music and effects: synthesised by ep1/tools/audio.py. All pictures are drawn in code; no photographs, no AI images.
+
+## raea editions (3D)
+`<ch>-ep1-raea.mp4` use the same words, figures and sound; sources above apply. Built in code in raea/ep1. The flacons (Joy, No. 5, Dior) are stylised models, not scans; the facade, door and house are imagined; Joy's film again draws exactly 10,600 jasmine flowers and 336 roses (JAS, ROS in raea/ep1/compositions/sillage.tsx).
