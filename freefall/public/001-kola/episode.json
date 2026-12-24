@@ -1,0 +1,101 @@
+{
+ "id": "freefall-001-kola",
+ "seriesId": "freefall",
+ "episode": 1,
+ "title": "50 seconds to the bottom",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+  "model": "eleven_multilingual_v2",
+  "maxPause": 0.3,
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.16
+  }
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "say": "This rusty lid covers the deepest hole on Earth."
+  },
+  {
+   "id": "drop",
+   "say": "Drop a flashlight in."
+  },
+  {
+   "id": "size",
+   "say": "It's nine inches wide, and {7.5|seven and a half} miles deep."
+  },
+  {
+   "id": "clock",
+   "say": "No air, nothing in the way: {50|fifty} seconds to the bottom. This is the real speed."
+  },
+  {
+   "id": "soviet",
+   "say": "The Soviets started it in {1970|nineteen seventy}."
+  },
+  {
+   "id": "tower",
+   "say": "You just passed the height of the tallest building on Earth."
+  },
+  {
+   "id": "plate",
+   "say": "Nobody can climb down. And the bottom is not what they expected."
+  },
+  {
+   "id": "cave",
+   "say": "And that was the deepest cave."
+  },
+  {
+   "id": "water",
+   "say": "Then, water. Miles down, where nobody expected any."
+  },
+  {
+   "id": "mine",
+   "say": "This is the deepest mine on Earth. Below this line, no human has ever gone underground."
+  },
+  {
+   "id": "sound",
+   "say": "You're now falling faster than sound."
+  },
+  {
+   "id": "fossil",
+   "say": "Plankton fossils. Two billion years old."
+  },
+  {
+   "id": "speed",
+   "say": "{900|Nine hundred} miles an hour."
+  },
+  {
+   "id": "everest",
+   "say": "Deeper than Everest is tall."
+  },
+  {
+   "id": "hot",
+   "say": "And it's getting hot. Hotter than anyone predicted."
+  },
+  {
+   "id": "ocean",
+   "say": "Past the deepest ocean."
+  },
+  {
+   "id": "bottom",
+   "say": "Bottom. It took them nineteen years to drill this far."
+  },
+  {
+   "id": "heat",
+   "say": "It's {356|three hundred and fifty-six} degrees down here. The rock flows like plastic, and squeezes the hole shut."
+  },
+  {
+   "id": "earth",
+   "say": "And the center of the Earth? You did {0.2%|zero point two percent} of the way."
+  },
+  {
+   "id": "loop",
+   "say": "They never got any deeper. So they sealed it shut."
+  }
+ ]
+}

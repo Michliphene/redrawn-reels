@@ -1,0 +1,4 @@
+.el_*.json
+out/
+*.wav
+__pycache__/
