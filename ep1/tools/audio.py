@@ -2,7 +2,7 @@
 import json, os, re, sys
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); ch = sys.argv[1]; d = os.path.join(R, "public", ch); SR = 48000
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); d = os.path.join(R, "public", sys.argv[1]); ch, _, cut = sys.argv[1].partition("-"); SR = 48000
 T = json.load(open(os.path.join(d, "timings.json"), encoding="utf8")); v, sr = sf.read(os.path.join(d, "voice.wav"), dtype="float32"); assert sr == SR
 N = int(np.ceil(T["duration"] * 30) / 30 * SR); v = np.pad(v, (0, max(0, N - len(v))))[:N]; r = np.random.default_rng(3)
 nm = lambda s: re.sub(r"[^\w%-]", "", s.lower())
@@ -54,7 +54,7 @@ def boom(): t = t_(1.2); return np.sin(2 * np.pi * (42 * t + 5 * (1 - np.exp(-t 
 def bell(f=1320, s=1.4): t = t_(s); return sum(np.sin(2 * np.pi * f * k * t) * np.exp(-t * 3 * k) / k for k in (1, 2.01, 3.02))
 if ch == "redrawn":
     h = at("hook")
-    for a in (h + .75, h + 1.45, h + 2.1, h + 2.7): add(F, whoosh(0.4), a, 0.42); add(F, boom(), a + 0.3, 0.3)
+    for a in ((-.12, .95, 1.8, 2.65) if cut == "tight" else (h + .75, h + 1.45, h + 2.1, h + 2.7)): add(F, whoosh(0.4), a, 0.42); add(F, boom(), a + 0.3, 0.3)
     for b, w in (("b1871", "Germany"), ("b1918", "Germany"), ("b1940", "Nazi"), ("b1944", "Strasbourg")): add(F, whoosh(1.2), at(b, w), 0.45); add(F, boom(), at(b, w) + 0.9, 0.55)
     add(F, clang(), at("b1868") + 0.1, 0.4)
     for b, w in (("b1871", "Broglieplatz."), ("b1918", "sign"), ("b1940", "Adolf-Hitler-Platz."), ("b1944", "sign")): add(F, clang(), at(b, w) + 0.12, 0.4)

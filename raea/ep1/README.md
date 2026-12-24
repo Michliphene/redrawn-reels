@@ -11,3 +11,8 @@ Remotion films are kept: `deliverables/ep1-neuf/<ch>/<ch>-ep1.mp4`. These are `<
 - Large `<Instances>` sets need `allowOverlap`, or raea's clip check runs for more than 10 minutes.
 - raea exits non-zero because tiles, wall and signs touch on purpose; `render.sh` goes on if the film exists.
 - SILLAGE draws 10,600 jasmine flowers (106 sets of 100) and 336 roses (JAS, ROS).
+
+## REDRAWN v2 (24 Dec 2026)
+Tighter cut: border already moving on frame 0, the 1868 sign scene cut from 7 s to 4 s (one spoken line dropped from the same take). 71.7 s.
+`python ep1/tools/tighten.py && python ep1/tools/audio.py redrawn-tight && bash raea/ep1/setup.sh && bash raea/ep1/render.sh redrawn`
+`OUT=D:/folder` sends the render elsewhere. render.sh refuses a film shorter than its timings: raea can panic mid-render and leave a truncated file.

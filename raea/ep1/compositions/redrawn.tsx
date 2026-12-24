@@ -16,8 +16,8 @@ type P2 = [number, number];
 const X = (p: P2): P2 => [(p[0] - 560) / 50, (p[1] - 800) / 50];
 const E = (M.east as P2[]).map(X), Wt = (M.west as P2[]).map(X), HOME: P2 = [X(M.home as P2)[0] - 0.42, X(M.home as P2)[1]];
 // ── border: 0 = the Rhine line of today, 1 = the 1871 line on the Vosges
-const HK = beat("hook").start;
-const MOVES: [number, number, number][] = [[HK + 0.75, 0.42, 1], [HK + 1.45, 0.42, 0], [HK + 2.1, 0.4, 1], [HK + 2.7, 0.4, 0],
+// the hook swings start before frame 0, so the very first frame is already moving; ep1/tools/audio.py has the same times
+const MOVES: [number, number, number][] = [[-0.12, 0.5, 1], [0.95, 0.45, 0], [1.8, 0.42, 1], [2.65, 0.42, 0],
   [at("b1871", "Germany"), 1.25, 1], [at("b1918", "Germany"), 1.3, 0], [at("b1940", "Nazi") + 0.1, 1.2, 1], [at("b1944", "Strasbourg"), 1.1, 0]];
 const border = (t: number) => { let v = 0; for (const [a, d, k] of MOVES) if (t >= a) v = mix(v, k, io(clamp((t - a) / d))); return v; };
 const lineAt = (k: number, i: number): P2 => { const j = clamp(k * 1.25 - 0.25 * (0.5 + 0.5 * Math.sin(i / 21))); return [mix(E[i][0], Wt[i][0], j), mix(E[i][1], Wt[i][1], j)]; };
